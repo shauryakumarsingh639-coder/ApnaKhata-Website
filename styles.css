@@ -267,3 +267,58 @@ html{scroll-behavior:smooth;scroll-padding-top:92px}
 @keyframes dash-section-in{from{opacity:0;transform:translateY(17px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:600px){.dashboard-recreation{margin:0 9px 12px;padding:14px 12px 0;border-radius:16px}.dash-bottom-nav{margin-left:-12px;margin-right:-12px}.dash-balance-card strong,.dash-credit-card strong{font-size:22px}.dash-month-grid{gap:6px}.dash-month-grid>div{padding:7px 5px;column-gap:5px}.dash-section-title b{font-size:10px}.dashboard-preview-open .screen-preview-top{padding:14px 15px 10px}}
 @media(prefers-reduced-motion:reduce){.dashboard-preview-open[open] .screen-preview-shell,.dashboard-preview-open .dashboard-recreation:not([hidden]) *{animation:none!important}}
+
+
+/* Responsive refinements: keep the page at natural device width and fit previews on phones. */
+@media (max-width: 900px) {
+  .site-header { gap: 14px; }
+  .main-nav { min-width: 0; gap: clamp(10px, 2vw, 18px); }
+  .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .hero-visual { min-width: 0; }
+}
+@media (max-width: 650px) {
+  html, body { width: 100%; min-width: 0; }
+  body { overflow-x: clip; }
+  .site-header { padding-left: 14px; padding-right: 14px; gap: 8px; }
+  .brand { flex: 0 0 auto; font-size: 16px; gap: 7px; }
+  .brand-mark { width: 30px; height: 30px; flex-basis: 30px; }
+  .main-nav { flex: 1 1 auto; justify-content: flex-end; min-width: 0; gap: 10px; font-size: 9px; white-space: nowrap; }
+  .main-nav a { flex: 0 0 auto; }
+  .hero { width: 100%; }
+  .hero-visual { width: 100%; max-width: 100%; }
+  .screen-preview-dialog {
+    width: calc(100vw - 20px);
+    max-width: calc(100vw - 20px);
+    max-height: calc(100dvh - 20px);
+    margin: auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+    border-radius: 18px;
+  }
+  .screen-preview-shell {
+    width: 100%;
+    max-height: none;
+    overflow: hidden;
+    border-radius: 17px;
+  }
+  .dashboard-preview-open { width: calc(100vw - 20px); }
+  .dashboard-preview-open .screen-preview-top { padding: 13px 15px 10px; }
+  .dashboard-preview-open .dashboard-recreation {
+    width: calc(100% - 20px);
+    max-width: 420px;
+    margin: 0 auto 10px;
+    padding: 12px 11px 0;
+  }
+  .dashboard-preview-open .dash-bottom-nav { margin-left: -11px; margin-right: -11px; }
+  .dashboard-preview-open .dash-balance-card strong,
+  .dashboard-preview-open .dash-credit-card strong { font-size: 21px; }
+  .dashboard-preview-open .screen-preview-bottom { display: none; }
+}
+@media (max-width: 380px) {
+  .site-header { padding-left: 10px; padding-right: 10px; }
+  .brand { font-size: 14px; }
+  .main-nav { gap: 8px; font-size: 8px; }
+  .hero { padding-left: 17px; padding-right: 17px; }
+  .dashboard-preview-open .dashboard-recreation { width: calc(100% - 12px); padding-left: 9px; padding-right: 9px; }
+  .dashboard-preview-open .dash-bottom-nav { margin-left: -9px; margin-right: -9px; }
+}
