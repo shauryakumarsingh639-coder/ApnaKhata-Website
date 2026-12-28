@@ -204,3 +204,66 @@ html{scroll-behavior:smooth;scroll-padding-top:92px}
 .screen-preview-hint{font-weight:500;color:#9aa8ba}
 @media(max-width:600px){.screen-preview-dialog{width:calc(100% - 20px);border-radius:19px}.screen-preview-shell{border-radius:18px}.screen-preview-top{padding:16px 17px 12px}.screen-preview-image-wrap{margin:0 10px;max-height:76vh}.screen-preview-image-wrap img{max-height:72vh}.screen-preview-bottom{padding:11px 15px 14px;font-size:8px}.screen-preview-hint{display:none}.feature-preview-trigger .feature-link:after{font-size:8px;margin-left:3px}}
 @media(prefers-reduced-motion:reduce){.screen-preview-close{transition:none}}
+
+
+/* Recreated Dashboard feature experience */
+.dashboard-recreation{display:none;max-width:520px;margin:0 auto 18px;padding:18px 19px 0;border:1px solid rgba(190,213,243,.75);border-radius:20px;background:linear-gradient(155deg,#f8fbff,#edf4ff);box-shadow:0 18px 45px rgba(29,75,139,.12);overflow:hidden;color:#142a4b}
+.dashboard-recreation:not([hidden]){display:block}
+.dashboard-preview-open{width:min(760px,calc(100% - 24px))}
+.dashboard-preview-open .screen-preview-shell{padding-bottom:1px}
+.dashboard-preview-open .screen-preview-bottom{display:none}
+.dash-appbar{display:flex;align-items:center;justify-content:space-between;padding:1px 1px 16px;border-bottom:1px solid #dfe9f7}
+.dash-app-brand{display:flex;align-items:center;gap:9px;font:800 14px Manrope,sans-serif}
+.dash-app-brand>span:last-child{display:grid;gap:2px}
+.dash-app-brand small{font:500 8px 'DM Sans',sans-serif;color:#8a9bb2}
+.dash-app-logo{width:31px;height:31px;display:grid;place-items:center;border-radius:10px;color:#fff;background:linear-gradient(145deg,#2788f5,#0754bd);box-shadow:0 5px 13px #176be433}
+.dash-menu{color:#8b9bb0;letter-spacing:2px}
+.dash-welcome{display:flex;justify-content:space-between;align-items:center;margin:17px 1px 13px}
+.dash-welcome small{font-size:8px;letter-spacing:1.1px;color:#91a1b6;font-weight:800}
+.dash-welcome h3{margin:4px 0 0;font:800 19px Manrope;letter-spacing:-.5px}
+.dash-welcome h3 span{font-size:12px;color:#e6a83e}
+.dash-date{padding:6px 9px;border:1px solid #dce7f6;border-radius:9px;background:#fff;color:#7c8da5;font-size:8px;font-weight:700}
+.dash-balance-card,.dash-credit-card{padding:14px 16px;border-radius:15px;color:#fff;background:linear-gradient(120deg,#287fe8,#0b53b7);box-shadow:0 10px 23px rgba(21,91,182,.16)}
+.dash-credit-card{margin-top:10px;background:linear-gradient(120deg,#192f56,#315c91);box-shadow:0 9px 20px rgba(27,55,94,.12)}
+.dash-card-label{display:flex;justify-content:space-between;align-items:center;color:#dceaff;font-size:10px;font-weight:700}
+.dash-round-icon,.dash-credit-icon{width:25px;height:25px;display:grid;place-items:center;border-radius:8px;background:#ffffff24;font-size:12px;font-weight:800}
+.dash-balance-card strong,.dash-credit-card strong{display:block;margin:7px 0 2px;font:800 25px Manrope;letter-spacing:-.6px}
+.dash-balance-card small,.dash-credit-card small{font-size:8px;color:#d1e4ff}
+.dash-mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.dash-mini-card{display:grid;gap:5px;padding:12px;border:1px solid #dce7f5;border-radius:13px;background:#fff}
+.dash-stat-icon{width:25px;height:25px;display:grid;place-items:center;border-radius:8px;background:#eaf2ff;color:#2675d5;font-size:13px}
+.dash-stat-icon.due-icon{background:#fff0f1;color:#d64e60}
+.dash-mini-card small,.dash-month-grid small{font-size:8px;color:#8797ac}
+.dash-mini-card b{font:800 16px Manrope;color:#1b3152}
+.dash-month,.dash-recent{margin-top:17px;padding:13px;border:1px solid #dce7f5;border-radius:14px;background:#ffffffc9}
+.dash-section-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:11px}
+.dash-section-title b{font:800 11px Manrope;color:#1b3152}
+.dash-section-title>span{font-size:8px;color:#91a0b4}
+.dash-month-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dash-month-grid>div{display:grid;grid-template-columns:25px 1fr;column-gap:7px;align-items:center;padding:9px;border-radius:10px;background:#f5f8fd}
+.dash-month-icon{grid-row:span 2;width:24px;height:24px;display:grid;place-items:center;border-radius:8px;font-size:12px;font-weight:800}
+.dash-month-icon.received{background:#e6f8ef;color:#15966b}.dash-month-icon.added{background:#fff1e7;color:#d77a35}
+.dash-month-grid b{font:800 12px Manrope;color:#1b3152}
+.dash-empty{display:grid;justify-items:center;gap:4px;padding:12px 8px 14px;border:1px dashed #d6e2f2;border-radius:11px;background:#f8fbff}
+.dash-empty>span{width:25px;height:25px;display:grid;place-items:center;border-radius:50%;background:#e8f7f0;color:#15966b;font-weight:900}
+.dash-empty b{font:700 9px Manrope;color:#516783}.dash-empty small{font-size:8px;color:#94a2b5}
+.dash-bottom-nav{display:flex;justify-content:space-around;margin:16px -19px 0;padding:10px 8px 11px;border-top:1px solid #dce7f5;background:#fff}
+.dash-bottom-nav>span{display:grid;justify-items:center;gap:3px;color:#8c9bb0;font-size:15px}
+.dash-bottom-nav small{font-size:7px;font-weight:700}
+.dash-bottom-nav .dash-nav-active{color:#176be4}
+.dashboard-preview-open .screen-preview-image-wrap[hidden]{display:none}
+.dashboard-feature{border-color:rgba(72,139,222,.32)}
+@keyframes dashboard-enter{0%{opacity:0;transform:translate3d(90px,0,0) scale(.88);filter:blur(5px)}65%{opacity:1;transform:translate3d(-7px,0,0) scale(1.025);filter:blur(0)}100%{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+.dashboard-preview-open[open] .screen-preview-shell{animation:dashboard-enter .95s cubic-bezier(.16,1,.3,1) both}
+.dashboard-preview-open .dashboard-recreation:not([hidden]) .dash-appbar,
+.dashboard-preview-open .dashboard-recreation:not([hidden]) .dash-welcome,
+.dashboard-preview-open .dashboard-recreation:not([hidden]) .dash-balance-card,
+.dashboard-preview-open .dashboard-recreation:not([hidden]) .dash-credit-card,
+.dashboard-preview-open .dashboard-recreation:not([hidden]) .dash-mini-stats,
+.dashboard-preview-open .dashboard-recreation:not([hidden]) .dash-month,
+.dashboard-preview-open .dashboard-recreation:not([hidden]) .dash-recent,
+.dashboard-preview-open .dashboard-recreation:not([hidden]) .dash-bottom-nav{animation:dash-section-in .72s cubic-bezier(.16,1,.3,1) both}
+.dashboard-preview-open .dash-welcome{animation-delay:.10s!important}.dashboard-preview-open .dash-balance-card{animation-delay:.18s!important}.dashboard-preview-open .dash-credit-card{animation-delay:.25s!important}.dashboard-preview-open .dash-mini-stats{animation-delay:.32s!important}.dashboard-preview-open .dash-month{animation-delay:.40s!important}.dashboard-preview-open .dash-recent{animation-delay:.48s!important}.dashboard-preview-open .dash-bottom-nav{animation-delay:.56s!important}
+@keyframes dash-section-in{from{opacity:0;transform:translateY(17px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){.dashboard-recreation{margin:0 9px 12px;padding:14px 12px 0;border-radius:16px}.dash-bottom-nav{margin-left:-12px;margin-right:-12px}.dash-balance-card strong,.dash-credit-card strong{font-size:22px}.dash-month-grid{gap:6px}.dash-month-grid>div{padding:7px 5px;column-gap:5px}.dash-section-title b{font-size:10px}.dashboard-preview-open .screen-preview-top{padding:14px 15px 10px}}
+@media(prefers-reduced-motion:reduce){.dashboard-preview-open[open] .screen-preview-shell,.dashboard-preview-open .dashboard-recreation:not([hidden]) *{animation:none!important}}
