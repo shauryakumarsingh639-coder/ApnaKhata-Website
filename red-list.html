@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071b43">
+<meta name="description" content="Explore the ApnaKhata Red List and learn how to review customers with pending dues.">
+<title>Red List — ApnaKhata</title>
+<link rel="icon" href="assets/apnakhata-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=3">
+<style>
+.red-hero{position:relative;overflow:hidden;padding:70px 28px 65px;background:linear-gradient(135deg,#fff0f1,#fbfbff 58%,#edf5ff);border-bottom:1px solid #f0e2e7}
+.red-hero:before{content:"";position:absolute;width:460px;height:460px;right:6%;top:-275px;border-radius:50%;background:#f5a8b455;filter:blur(8px)}
+.red-hero-inner{position:relative;max-width:1120px;margin:auto;display:grid;grid-template-columns:1fr .95fr;gap:55px;align-items:center}
+.red-back{display:inline-flex;gap:8px;color:#3978c8;font-size:11px;font-weight:800;margin-bottom:25px}
+.red-tag{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #f1d5dc;border-radius:30px;background:#ffffffa8;color:#a45a6a;font-size:9px;font-weight:800;letter-spacing:1px}
+.red-tag i{width:7px;height:7px;border-radius:50%;background:#df6475;box-shadow:0 0 0 4px #df647520}
+.red-hero h1{margin:14px 0 17px;font:800 clamp(42px,6vw,65px)/1.1 Manrope;letter-spacing:-3px;color:#102447}
+.red-hero h1 span,.red-heading h2 span{background:linear-gradient(100deg,#dc586b,#8c79dc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.red-lead{max-width:520px;color:#667895;font-size:14px;line-height:1.9;margin:0}
+.red-preview-wrap{max-width:445px;width:100%;margin:auto;padding:15px;border:1px solid #fff;border-radius:25px;background:#ffffffb8;box-shadow:0 28px 75px #8d3c5020;backdrop-filter:blur(18px);animation:red-float 6s ease-in-out infinite}
+.red-app{overflow:hidden;border:1px solid #e9e4eb;border-radius:19px;background:linear-gradient(155deg,#fff,#f8f7fc);color:#142a4b;padding:17px 16px 15px;box-shadow:0 18px 45px #1d4b8b12}
+.red-appbar{display:flex;justify-content:space-between;align-items:center;padding-bottom:13px;border-bottom:1px solid #ece8f0}
+.red-brand{display:flex;align-items:center;gap:8px;font:800 13px Manrope}.red-brand-icon{display:grid;place-items:center;width:29px;height:29px;border-radius:9px;background:linear-gradient(145deg,#2788f5,#0754bd);color:#fff}
+.red-appbar small{color:#91a1b6;font-size:8px}.red-title{display:flex;justify-content:space-between;align-items:center;margin:17px 2px 5px}.red-title b{font:800 15px Manrope}.red-count{padding:5px 9px;border-radius:20px;background:#fff0f1;color:#cf5365;font-size:8px;font-weight:800}
+.red-subtitle{margin:0 2px 13px;color:#8b98aa;font-size:8px}
+.red-customer{display:flex;align-items:center;gap:9px;padding:11px;margin:8px 0;border:1px solid #eee8ef;border-radius:12px;background:#fff}
+.red-avatar{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#fff0f1;color:#ca5366;font:800 10px Manrope}
+.red-copy{flex:1;min-width:0}.red-copy b{display:block;font:800 10px Manrope}.red-copy small{display:block;margin-top:3px;color:#91a0b4;font-size:7px}
+.red-amount{text-align:right}.red-amount b{display:block;color:#d45668;font:800 11px Manrope}.red-amount small{display:block;margin-top:3px;color:#a1aabb;font-size:7px}
+.red-customer:nth-of-type(4) .red-avatar{background:#fff5e8;color:#c78b36}.red-customer:nth-of-type(5) .red-avatar{background:#edf0ff;color:#6c6bc4}
+.red-hint{display:flex;gap:8px;align-items:flex-start;margin-top:13px;padding:11px;border-radius:11px;background:#fff5f5;color:#9b6872;font-size:8px;line-height:1.6}.red-hint span{font-size:12px}
+.red-content{max-width:1120px;margin:auto;padding:76px 28px 90px}
+.red-heading{text-align:center;max-width:650px;margin:0 auto 40px}.red-heading h2{margin:12px 0;font:800 clamp(29px,4vw,40px)/1.2 Manrope;letter-spacing:-1.7px}.red-heading p{margin:0;color:#71819a;font-size:12px;line-height:1.9}
+.red-parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.red-part{min-height:175px;padding:24px;border:1px solid #fff;border-radius:20px;background:#ffffffb8;box-shadow:0 16px 45px #28558d0d;opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1),box-shadow .25s}
+.red-part.visible{opacity:1;transform:translateY(0)}.red-part:hover{box-shadow:0 22px 55px #28558d18}
+.red-part em{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#fff0f1;color:#d45668;font:800 10px Manrope;font-style:normal}
+.red-part h3{margin:16px 0 7px;font:800 15px Manrope}.red-part p{margin:0;color:#71819a;font-size:11px;line-height:1.85}
+.red-part:nth-child(2) em{background:#e9f2ff;color:#176be4}.red-part:nth-child(3) em{background:#e8f8f1;color:#15966b}.red-part:nth-child(4) em{background:#edf0ff;color:#725bd1}
+.red-flow{margin-top:65px;padding:36px;border:1px solid #fff;border-radius:25px;background:linear-gradient(130deg,#fff0f1,#f8faff 58%,#f1f0ff);box-shadow:0 20px 55px #28558d0c}
+.red-flow h2{margin:0 0 9px;font:800 25px Manrope;letter-spacing:-1px}.red-flow>p{margin:0;color:#71819a;font-size:11px;line-height:1.8}
+.red-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:27px}.red-step{display:flex;gap:12px;align-items:flex-start}
+.red-step b{flex:0 0 30px;width:30px;height:30px;display:grid;place-items:center;border-radius:10px;background:#fff;color:#d45668;font:800 10px Manrope;box-shadow:0 5px 14px #2a65a018}
+.red-step strong{display:block;margin:1px 0 4px;font:700 11px Manrope}.red-step span{display:block;color:#77879e;font-size:10px;line-height:1.7}
+.red-note{margin-top:22px;padding:15px 17px;border:1px solid #f0dce1;border-radius:13px;background:#ffffffb5;color:#6f8099;font-size:10px;line-height:1.8}
+.red-cta{margin-top:55px;text-align:center}.red-cta h2{margin:0 0 10px;font:800 27px Manrope;letter-spacing:-1px}.red-cta p{max-width:490px;margin:0 auto 20px;color:#71819a;font-size:11px;line-height:1.8}.red-cta .button{margin:5px}
+@keyframes red-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media(max-width:760px){.red-hero{padding:48px 19px 42px}.red-hero-inner{grid-template-columns:1fr;gap:34px}.red-hero h1{font-size:44px;letter-spacing:-2px}.red-lead{font-size:12px}.red-preview-wrap{max-width:390px;padding:11px}.red-content{padding:58px 18px 70px}.red-parts{grid-template-columns:1fr;gap:13px}.red-part{min-height:0;padding:22px}.red-flow{margin-top:45px;padding:25px 20px}.red-steps{grid-template-columns:1fr;gap:17px}.red-cta{margin-top:45px}.red-cta h2{font-size:24px}}
+@media(prefers-reduced-motion:reduce){.red-preview-wrap{animation:none}.red-part{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html" aria-label="ApnaKhata home"><img class="brand-mark" src="assets/apnakhata-icon.svg" alt="" width="37" height="37"><span>ApnaKhata</span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html#home">Home</a><a href="index.html#features" class="active">Features</a><a href="index.html#how-it-works">How it works</a><a href="contact.html">Support</a></nav><a class="header-cta" href="index.html#features">All features <span aria-hidden="true">↗</span></a></header>
+<main>
+<section class="red-hero"><div class="red-hero-inner"><div><a class="red-back" href="index.html#features">← Back to all features</a><div class="red-tag"><i></i> APNAKHATA · FEATURE GUIDE</div><h1>Pending dues,<br><span>in clear view.</span></h1><p class="red-lead">The Red List helps you bring customers with outstanding dues into one place, so you can quickly review which accounts still need attention.</p></div>
+<div class="red-preview-wrap"><div class="red-app" aria-label="Illustrative Red List preview"><div class="red-appbar"><div class="red-brand"><span class="red-brand-icon">A</span> ApnaKhata</div><small>ACCOUNT OVERVIEW</small></div><div class="red-title"><b>Red List</b><span class="red-count">PENDING DUES</span></div><p class="red-subtitle">Customers with an outstanding balance</p>
+<div class="red-customer"><span class="red-avatar">RK</span><span class="red-copy"><b>Customer account</b><small>Outstanding balance</small></span><span class="red-amount"><b>₹ —</b><small>Due amount</small></span></div>
+<div class="red-customer"><span class="red-avatar">AS</span><span class="red-copy"><b>Customer account</b><small>Outstanding balance</small></span><span class="red-amount"><b>₹ —</b><small>Due amount</small></span></div>
+<div class="red-customer"><span class="red-avatar">MP</span><span class="red-copy"><b>Customer account</b><small>Outstanding balance</small></span><span class="red-amount"><b>₹ —</b><small>Due amount</small></span></div>
+<div class="red-hint"><span>!</span><span>Illustrative preview only. Customer names and amounts are sample placeholders, not real account data.</span></div>
+</div></div></div></section>
+<section class="red-content"><div class="red-heading"><div class="eyebrow">RED LIST · PENDING ACCOUNT REVIEW</div><h2>See pending accounts. <span>Stay organised.</span></h2><p>Use the Red List as a focused view of customers who have an outstanding amount recorded in their account.</p></div>
+<div class="red-parts">
+<article class="red-part"><em>01</em><h3>Bring pending dues into focus</h3><p>Review customers whose accounts still have an outstanding balance without searching through every customer record one by one.</p></article>
+<article class="red-part"><em>02</em><h3>Check the customer account</h3><p>Use the customer entry as a starting point to review the account and understand the recorded transactions behind the due.</p></article>
+<article class="red-part"><em>03</em><h3>Keep track of received payments</h3><p>When a payment is received, record it in the customer's account so the outstanding balance can be reviewed with updated information.</p></article>
+<article class="red-part"><em>04</em><h3>Review with care</h3><p>Confirm the customer and amount before discussing or updating any pending account. The list is there to help you keep your records in view.</p></article>
+</div>
+<section class="red-flow"><div class="eyebrow">HOW TO USE IT</div><h2>A clear way to review pending dues.</h2><p>Use the list to find an account, then check the customer history before taking action.</p>
+<div class="red-steps"><div class="red-step"><b>01</b><div><strong>Open the Red List</strong><span>Go to the Red List section to see customers with pending dues.</span></div></div><div class="red-step"><b>02</b><div><strong>Select a customer</strong><span>Open the relevant account and review its transaction history and balance.</span></div></div><div class="red-step"><b>03</b><div><strong>Update the account</strong><span>When payment is received, record it against the correct customer.</span></div></div></div>
+<div class="red-note"><strong>Remember:</strong> The Red List is an account-review aid. It does not automatically contact customers or collect payments. Keep transaction entries accurate and verify the account before acting.</div>
+</section>
+<div class="red-cta"><h2>Keep your records protected, too.</h2><p>Next, explore Backup &amp; Restore and learn how to keep a copy of your business records.</p><a class="button button-primary" href="index.html#features">Explore all features <span>→</span></a><a class="button button-glass" href="index.html">Back to homepage <span>↗</span></a></div>
+</section></main>
+<footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="index.html"><img class="brand-mark" src="assets/apnakhata-icon.svg" alt="" width="37" height="37"><span>ApnaKhata</span></a><p>Your Khata. Your Control.</p><div class="footer-links"><a href="index.html#features">Features</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="contact.html">Contact &amp; Support</a></div></div><div class="footer-bottom"><span>© <span id="year">2026</span> ApnaKhata. All rights reserved.</span><span>Made to keep your khata clear.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+(()=>{const cards=document.querySelectorAll('.red-part');if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver'in window)){cards.forEach(x=>x.classList.add('visible'));return}const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.14,rootMargin:'0px 0px -5% 0px'});cards.forEach((card,i)=>{card.style.transitionDelay=(i%2)*90+'ms';observer.observe(card)})})();
+</script></body></html>
