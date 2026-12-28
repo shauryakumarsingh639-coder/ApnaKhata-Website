@@ -158,8 +158,7 @@ a:focus-visible{outline:3px solid #72adff;outline-offset:4px;border-radius:8px}
 /* Smooth page navigation and subtle on-scroll motion */
 html{scroll-behavior:smooth;scroll-padding-top:92px}
 #home,#features,#how-it-works{scroll-margin-top:92px}
-.scroll-reveal{opacity:0;transform:translate3d(0,24px,0);transition:opacity .72s cubic-bezier(.2,.7,.2,1),transform .72s cubic-bezier(.2,.7,.2,1);transition-delay:var(--reveal-delay,0ms);will-change:opacity,transform}
-.scroll-reveal.is-visible{opacity:1;transform:translate3d(0,0,0)}
-.feature-card.scroll-reveal{transition-duration:.68s}
-.step-item.scroll-reveal{transition-duration:.62s}
+.scroll-reveal{opacity:0;transform:translate3d(0,38px,0) scale(.985);transition:opacity 1.15s cubic-bezier(.16,1,.3,1),transform 1.15s cubic-bezier(.16,1,.3,1);transition-delay:var(--reveal-delay,0ms);will-change:opacity,transform}
+.scroll-reveal.is-visible{opacity:1;transform:translate3d(0,0,0) scale(1)}
+.feature-card.scroll-reveal,.step-item.scroll-reveal{transition-duration:1.15s}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scroll-reveal{opacity:1;transform:none;transition:none;will-change:auto}}
