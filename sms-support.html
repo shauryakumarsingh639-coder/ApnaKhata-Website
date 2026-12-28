@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071b43">
+<meta name="description" content="Learn how ApnaKhata SMS support can help you share transaction-related updates with customers.">
+<title>SMS Support — ApnaKhata</title>
+<link rel="icon" href="assets/apnakhata-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=3">
+<style>
+.sms-hero{position:relative;overflow:hidden;padding:70px 28px 65px;background:linear-gradient(135deg,#edf5ff,#f9fbff 58%,#effaff);border-bottom:1px solid #e1ebf8}
+.sms-hero:before{content:"";position:absolute;width:440px;height:440px;right:7%;top:-270px;border-radius:50%;background:#9cc5ff55;filter:blur(8px)}
+.sms-hero-inner{position:relative;max-width:1120px;margin:auto;display:grid;grid-template-columns:1fr .95fr;gap:55px;align-items:center}
+.sms-back{display:inline-flex;gap:8px;color:#3978c8;font-size:11px;font-weight:800;margin-bottom:25px}
+.sms-tag{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #cfe1f8;border-radius:30px;background:#ffffff9c;color:#4777b1;font-size:9px;font-weight:800;letter-spacing:1px}
+.sms-tag i{width:7px;height:7px;border-radius:50%;background:#25b987;box-shadow:0 0 0 4px #25b98720}
+.sms-hero h1{margin:14px 0 17px;font:800 clamp(42px,6vw,65px)/1.1 Manrope;letter-spacing:-3px;color:#102447}
+.sms-hero h1 span,.sms-heading h2 span{background:linear-gradient(100deg,#176be4,#31b9d2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sms-lead{max-width:520px;color:#667895;font-size:14px;line-height:1.9;margin:0}
+.sms-preview-wrap{max-width:405px;width:100%;margin:auto;padding:15px;border:1px solid #fff;border-radius:27px;background:#ffffffa8;box-shadow:0 28px 75px #28558d20;backdrop-filter:blur(18px);animation:sms-float 6s ease-in-out infinite}
+.sms-phone{overflow:hidden;border:7px solid #182b49;border-radius:27px;background:#f5f8fd;color:#142a4b;box-shadow:0 18px 45px #1d4b8b18}
+.sms-phone-top{height:20px;display:flex;justify-content:center;align-items:center;background:#182b49}.sms-notch{width:62px;height:7px;border-radius:8px;background:#09172d}
+.sms-message-head{display:flex;align-items:center;gap:10px;padding:15px 14px;background:#fff;border-bottom:1px solid #e4ebf4}
+.sms-back-arrow{font-size:19px;color:#2875d5}.sms-contact-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#2788f5,#0754bd);color:white;font-weight:800}
+.sms-contact-copy{flex:1}.sms-contact-copy b{display:block;font:800 11px Manrope}.sms-contact-copy small{display:block;margin-top:3px;color:#91a0b4;font-size:8px}
+.sms-chat{min-height:245px;padding:18px 13px 15px;background:linear-gradient(180deg,#f4f8ff,#edf3fc)}
+.sms-date{text-align:center;margin:0 0 16px;color:#94a2b5;font-size:8px;font-weight:700;letter-spacing:.5px}
+.sms-bubble{max-width:88%;padding:12px 13px;border:1px solid #dce7f5;border-radius:14px 14px 14px 4px;background:#fff;box-shadow:0 5px 14px #234b7c0a;color:#536781;font-size:9px;line-height:1.75}
+.sms-bubble strong{color:#19375e}.sms-bubble small{display:block;margin-top:7px;color:#9aa8ba;font-size:7px;text-align:right}
+.sms-compose{display:flex;align-items:center;gap:8px;padding:11px;background:#fff;border-top:1px solid #e4ebf4}
+.sms-compose span:first-child{flex:1;padding:10px 12px;border:1px solid #e2eaf4;border-radius:18px;color:#a0adbd;font-size:8px}
+.sms-send{display:grid;place-items:center;width:31px;height:31px;border-radius:50%;background:linear-gradient(135deg,#2589f5,#0758c4);color:white;font-size:12px}
+.sms-content{max-width:1120px;margin:auto;padding:76px 28px 90px}
+.sms-heading{text-align:center;max-width:650px;margin:0 auto 40px}.sms-heading h2{margin:12px 0;font:800 clamp(29px,4vw,40px)/1.2 Manrope;letter-spacing:-1.7px}.sms-heading p{margin:0;color:#71819a;font-size:12px;line-height:1.9}
+.sms-parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.sms-part{min-height:175px;padding:24px;border:1px solid #fff;border-radius:20px;background:#ffffffb8;box-shadow:0 16px 45px #28558d0d;opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1),box-shadow .25s}
+.sms-part.visible{opacity:1;transform:translateY(0)}.sms-part:hover{box-shadow:0 22px 55px #28558d18}
+.sms-part em{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#e9f2ff;color:#176be4;font:800 10px Manrope;font-style:normal}
+.sms-part h3{margin:16px 0 7px;font:800 15px Manrope}.sms-part p{margin:0;color:#71819a;font-size:11px;line-height:1.85}
+.sms-part:nth-child(2) em{background:#e8f8f1;color:#15966b}.sms-part:nth-child(3) em{background:#fff0f1;color:#d64e60}.sms-part:nth-child(4) em{background:#edf0ff;color:#725bd1}
+.sms-flow{margin-top:65px;padding:36px;border:1px solid #fff;border-radius:25px;background:linear-gradient(130deg,#edf5ff,#f8faff 58%,#effaff);box-shadow:0 20px 55px #28558d0c}
+.sms-flow h2{margin:0 0 9px;font:800 25px Manrope;letter-spacing:-1px}.sms-flow>p{margin:0;color:#71819a;font-size:11px;line-height:1.8}
+.sms-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:27px}.sms-step{display:flex;gap:12px;align-items:flex-start}
+.sms-step b{flex:0 0 30px;width:30px;height:30px;display:grid;place-items:center;border-radius:10px;background:#fff;color:#176be4;font:800 10px Manrope;box-shadow:0 5px 14px #2a65a018}
+.sms-step strong{display:block;margin:1px 0 4px;font:700 11px Manrope}.sms-step span{display:block;color:#77879e;font-size:10px;line-height:1.7}
+.sms-note{margin-top:22px;padding:15px 17px;border:1px solid #dce8f7;border-radius:13px;background:#ffffffa6;color:#6f8099;font-size:10px;line-height:1.8}
+.sms-cta{margin-top:55px;text-align:center}.sms-cta h2{margin:0 0 10px;font:800 27px Manrope;letter-spacing:-1px}.sms-cta p{max-width:490px;margin:0 auto 20px;color:#71819a;font-size:11px;line-height:1.8}.sms-cta .button{margin:5px}
+@keyframes sms-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media(max-width:760px){.sms-hero{padding:48px 19px 42px}.sms-hero-inner{grid-template-columns:1fr;gap:34px}.sms-hero h1{font-size:44px;letter-spacing:-2px}.sms-lead{font-size:12px}.sms-preview-wrap{max-width:350px;padding:11px}.sms-content{padding:58px 18px 70px}.sms-parts{grid-template-columns:1fr;gap:13px}.sms-part{min-height:0;padding:22px}.sms-flow{margin-top:45px;padding:25px 20px}.sms-steps{grid-template-columns:1fr;gap:17px}.sms-cta{margin-top:45px}.sms-cta h2{font-size:24px}}
+@media(prefers-reduced-motion:reduce){.sms-preview-wrap{animation:none}.sms-part{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html" aria-label="ApnaKhata home"><img class="brand-mark" src="assets/apnakhata-icon.svg" alt="" width="37" height="37"><span>ApnaKhata</span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html#home">Home</a><a href="index.html#features" class="active">Features</a><a href="index.html#how-it-works">How it works</a><a href="contact.html">Support</a></nav><a class="header-cta" href="index.html#features">All features <span aria-hidden="true">↗</span></a></header>
+<main>
+<section class="sms-hero"><div class="sms-hero-inner"><div><a class="sms-back" href="index.html#features">← Back to all features</a><div class="sms-tag"><i></i> APNAKHATA · FEATURE GUIDE</div><h1>Keep customers<br><span>in the loop.</span></h1><p class="sms-lead">Use ApnaKhata's SMS support to share transaction-related updates with customers. Clear communication can make it easier to keep customer accounts in sync with your records.</p></div>
+<div class="sms-preview-wrap"><div class="sms-phone" aria-label="Illustrative SMS conversation preview"><div class="sms-phone-top"><span class="sms-notch"></span></div><div class="sms-message-head"><span class="sms-back-arrow">‹</span><span class="sms-contact-icon">A</span><span class="sms-contact-copy"><b>Customer</b><small>SMS conversation · Preview</small></span><span style="color:#8294ac">•••</span></div><div class="sms-chat"><div class="sms-date">SAMPLE MESSAGE</div><div class="sms-bubble"><strong>ApnaKhata update</strong><br>Your account has a new transaction entry. Please check with the shop for the latest khata details.<small>Illustrative message preview</small></div></div><div class="sms-compose"><span>Message preview</span><b class="sms-send">➤</b></div></div></div>
+</div></section>
+<section class="sms-content"><div class="sms-heading"><div class="eyebrow">SIMPLE CUSTOMER COMMUNICATION</div><h2>Useful updates, <span>shared clearly.</span></h2><p>SMS support complements your customer records by helping you communicate transaction-related information when needed.</p></div>
+<div class="sms-parts">
+<article class="sms-part"><em>01</em><h3>Share transaction updates</h3><p>Use the available SMS feature to share a message related to a customer's credit or payment entry.</p></article>
+<article class="sms-part"><em>02</em><h3>Keep the message relevant</h3><p>Make sure the message relates to the correct customer and the transaction you want to communicate.</p></article>
+<article class="sms-part"><em>03</em><h3>Review before sending</h3><p>Check the recipient and message content carefully before you send, so the information is accurate and intended for that customer.</p></article>
+<article class="sms-part"><em>04</em><h3>Support clearer follow-ups</h3><p>Use a timely message as a communication aid when following up on customer account activity.</p></article>
+</div>
+<section class="sms-flow"><div class="eyebrow">A CAREFUL MESSAGE FLOW</div><h2>Take a moment to check before you send.</h2><p>Good customer communication starts with accurate account information and the right recipient.</p>
+<div class="sms-steps"><div class="sms-step"><b>01</b><div><strong>Open the customer record</strong><span>Make sure you are working with the intended customer's account.</span></div></div><div class="sms-step"><b>02</b><div><strong>Choose the relevant SMS option</strong><span>Use the SMS feature available for the transaction or customer context.</span></div></div><div class="sms-step"><b>03</b><div><strong>Verify and send</strong><span>Review the message and recipient, then complete sending using the available phone flow.</span></div></div></div>
+<div class="sms-note"><strong>Please note:</strong> This page describes SMS support at a feature level. Message delivery can depend on your device, network, SMS permissions and service availability. Your mobile operator may charge standard SMS rates. Always check the recipient and message before sending.</div>
+</section>
+<div class="sms-cta"><h2>Your khata, with clearer communication.</h2><p>Explore the other ApnaKhata tools designed to help keep customer records organised.</p><a class="button button-primary" href="index.html#features">Explore all features <span>→</span></a><a class="button button-glass" href="index.html">Back to homepage <span>↗</span></a></div>
+</section></main>
+<footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="index.html"><img class="brand-mark" src="assets/apnakhata-icon.svg" alt="" width="37" height="37"><span>ApnaKhata</span></a><p>Your Khata. Your Control.</p><div class="footer-links"><a href="index.html#features">Features</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="contact.html">Contact &amp; Support</a></div></div><div class="footer-bottom"><span>© <span id="year">2026</span> ApnaKhata. All rights reserved.</span><span>Made to keep your khata clear.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+(()=>{const cards=document.querySelectorAll('.sms-part');if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver'in window)){cards.forEach(x=>x.classList.add('visible'));return}const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.14,rootMargin:'0px 0px -5% 0px'});cards.forEach((card,i)=>{card.style.transitionDelay=(i%2)*90+'ms';observer.observe(card)})})();
+</script></body></html>
