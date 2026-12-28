@@ -48,7 +48,7 @@ a:focus-visible{outline:3px solid #72adff;outline-offset:4px;border-radius:8px}
 .preview-window{position:relative;z-index:2;width:min(355px,78%);padding:19px 20px 18px;border-radius:23px;transform:rotate(-2deg);animation:float-window 6s ease-in-out infinite}
 .preview-top,.preview-brand,.balance-top,.activity-heading,.activity-item{display:flex;align-items:center;justify-content:space-between}
 .preview-brand{justify-content:flex-start;gap:9px;font-size:11px}
-.preview-logo{width:25px;height:25px;display:grid;place-items:center;border-radius:8px;color:white;background:linear-gradient(145deg,#3191fb,#0753c2);font:800 13px Manrope;box-shadow:0 4px 10px #176be433}
+.preview-logo{width:25px;height:25px;display:block;flex:0 0 25px;object-fit:contain;border-radius:6px;box-shadow:0 4px 10px #176be433}
 .preview-menu{color:#9eacc0;letter-spacing:2px}
 .preview-greeting{display:grid;gap:5px;margin:20px 0 13px}
 .preview-greeting small,.preview-balance small{font-size:8px;letter-spacing:1px;color:#91a0b5;font-weight:800}
@@ -106,8 +106,7 @@ a:focus-visible{outline:3px solid #72adff;outline-offset:4px;border-radius:8px}
 .closing-section{position:relative;isolation:isolate;overflow:hidden;margin:85px auto 90px;max-width:1120px;min-height:350px;padding:55px 65px;border-radius:30px;color:white;background:linear-gradient(120deg,#073c91,#1266d0 58%,#4c70d5);box-shadow:0 28px 70px rgba(24,81,163,.2)}
 .closing-glow{position:absolute;z-index:-1;width:440px;height:440px;right:3%;top:-200px;border-radius:50%;background:rgba(151,199,255,.22);filter:blur(5px)}
 .closing-content{position:relative;z-index:2;max-width:520px}
-.closing-mark{width:45px;height:45px;display:grid;place-items:center;margin-bottom:20px;border:1px solid rgba(255,255,255,.35);border-radius:15px;background:rgba(255,255,255,.14);font:800 22px Manrope}
-.closing-mark span{font-size:10px}.closing-section .eyebrow{color:#b9d9ff}
+.closing-mark{width:45px;height:45px;display:block;object-fit:contain;margin-bottom:20px;border-radius:11px;box-shadow:0 8px 20px rgba(0,25,70,.16)}.closing-section .eyebrow{color:#b9d9ff}
 .closing-section h2{margin:12px 0;font:800 clamp(29px,4vw,40px)/1.2 Manrope;letter-spacing:-1.5px}
 .closing-section p{max-width:460px;margin:0;color:#dceaff;font-size:12px;line-height:1.8}
 .button-light{margin-top:24px;color:#1457b5;background:white;box-shadow:0 10px 24px rgba(0,25,70,.16)}
