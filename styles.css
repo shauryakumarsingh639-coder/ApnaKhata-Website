@@ -162,3 +162,24 @@ html{scroll-behavior:smooth;scroll-padding-top:92px}
 .scroll-reveal.is-visible{opacity:1;transform:translate3d(0,0,0) scale(1)}
 .feature-card.scroll-reveal,.step-item.scroll-reveal{transition-duration:1.15s}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scroll-reveal{opacity:1;transform:none;transition:none;will-change:auto}}
+
+
+/* Real ApnaKhata interface gallery */
+.app-showcase{max-width:1200px;margin:0 auto;padding:92px 30px 105px}
+.app-showcase .section-heading{margin-bottom:42px}
+.showcase-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+.showcase-card{display:flex;flex-direction:column;overflow:hidden;min-width:0;border:1px solid rgba(255,255,255,.92);border-radius:23px;background:rgba(255,255,255,.68);box-shadow:0 20px 55px rgba(35,83,145,.10),inset 0 1px 0 white;backdrop-filter:blur(18px)}
+.showcase-card.showcase-wide{grid-column:1/-1;display:grid;grid-template-columns:.8fr 1fr;align-items:center;gap:28px;padding:22px 26px}
+.showcase-copy{padding:23px 23px 8px}
+.showcase-wide .showcase-copy{padding:20px 10px 20px 18px}
+.showcase-kicker{font-size:9px;letter-spacing:1.4px;font-weight:800;color:#4382d2}
+.showcase-copy h3{margin:8px 0 7px;font:800 19px Manrope,sans-serif;letter-spacing:-.5px;color:#102447}
+.showcase-copy p{margin:0;color:#71819a;font-size:11px;line-height:1.8}
+.showcase-card img{display:block;width:100%;height:auto;max-height:690px;object-fit:contain;object-position:top center;background:linear-gradient(180deg,#edf4ff,#f7faff);border-top:1px solid rgba(201,219,242,.6)}
+.showcase-wide img{max-height:600px;border:1px solid rgba(197,216,240,.7);border-radius:15px;box-shadow:0 12px 35px rgba(33,80,140,.12)}
+.sample-due{display:flex;align-items:center;gap:10px;margin-top:17px;padding:12px;border:1px solid rgba(231,93,109,.16);border-radius:13px;background:linear-gradient(110deg,#fff3f3,#fffafa)}
+.sample-alert{width:29px;height:29px;display:grid;place-items:center;border-radius:9px;background:#ffe1e4;color:#c83e51;font-weight:900}
+.sample-due span:nth-child(2){display:grid;gap:1px;flex:1}
+.sample-due b{font-size:10px;color:#243955}.sample-due small{font-size:8px;color:#8d98a9}
+.sample-due strong{font-size:11px;color:#c43d50}
+@media(max-width:700px){.app-showcase{padding:68px 18px 75px}.showcase-grid{grid-template-columns:1fr;gap:15px}.showcase-card.showcase-wide{grid-column:auto;display:flex;gap:0;padding:0}.showcase-wide .showcase-copy{padding:22px 20px 12px}.showcase-card img{max-height:720px}.showcase-wide img{width:100%;border:0;border-radius:0 0 20px 20px}.showcase-copy{padding:21px 20px 11px}}
