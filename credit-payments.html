@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071b43">
+<meta name="description" content="Explore how ApnaKhata records customer credit, payments and outstanding balances.">
+<title>Credit &amp; Payments — ApnaKhata</title>
+<link rel="icon" href="assets/apnakhata-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=3">
+<style>
+.money-hero{position:relative;overflow:hidden;padding:70px 28px 65px;background:linear-gradient(135deg,#edf5ff,#f9fbff 58%,#f0f0ff);border-bottom:1px solid #e1ebf8}
+.money-hero:before{content:"";position:absolute;width:460px;height:460px;right:6%;top:-275px;border-radius:50%;background:#9cc5ff55;filter:blur(8px)}
+.money-hero-inner{position:relative;max-width:1120px;margin:auto;display:grid;grid-template-columns:1fr .95fr;gap:55px;align-items:center}
+.money-back{display:inline-flex;gap:8px;color:#3978c8;font-size:11px;font-weight:800;margin-bottom:25px}
+.money-tag{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #cfe1f8;border-radius:30px;background:#ffffff9c;color:#4777b1;font-size:9px;font-weight:800;letter-spacing:1px}
+.money-tag i{width:7px;height:7px;border-radius:50%;background:#25b987;box-shadow:0 0 0 4px #25b98720}
+.money-hero h1{margin:14px 0 17px;font:800 clamp(42px,6vw,65px)/1.1 Manrope;letter-spacing:-3px;color:#102447}
+.money-hero h1 span,.money-heading h2 span{background:linear-gradient(100deg,#176be4,#9879e9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.money-lead{max-width:520px;color:#667895;font-size:14px;line-height:1.9;margin:0}
+.money-preview-wrap{max-width:445px;width:100%;margin:auto;padding:15px;border:1px solid #fff;border-radius:25px;background:#ffffffa8;box-shadow:0 28px 75px #28558d20;backdrop-filter:blur(18px);animation:money-float 6s ease-in-out infinite}
+.money-app{overflow:hidden;border:1px solid #dce7f5;border-radius:19px;background:linear-gradient(155deg,#f9fbff,#edf4ff);color:#142a4b;padding:17px 16px 0;box-shadow:0 18px 45px #1d4b8b12}
+.money-appbar{display:flex;justify-content:space-between;align-items:center;padding-bottom:13px;border-bottom:1px solid #dfe9f7}
+.money-brand{display:flex;align-items:center;gap:8px;font:800 13px Manrope}
+.money-brand-icon{display:grid;place-items:center;width:29px;height:29px;border-radius:9px;background:linear-gradient(145deg,#2788f5,#0754bd);color:#fff}
+.money-appbar small{color:#91a1b6;font-size:8px}
+.money-customer{display:flex;align-items:center;gap:10px;margin:16px 0 13px;padding:11px;border:1px solid #dce7f5;border-radius:12px;background:#fff}
+.money-avatar{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#eaf2ff;color:#2875d5;font:800 11px Manrope}
+.money-customer strong{display:block;font:800 11px Manrope}.money-customer small{display:block;margin-top:3px;color:#91a0b4;font-size:8px}
+.money-due{margin-left:auto;text-align:right}.money-due b{display:block;color:#d45c67;font:800 14px Manrope}.money-due small{color:#91a0b4;font-size:7px}
+.money-history-title{display:flex;justify-content:space-between;margin:15px 2px 9px;font:800 10px Manrope}.money-history-title span{color:#8b9bb0;font-size:8px;font-weight:600}
+.money-entry{display:flex;align-items:center;gap:9px;padding:10px;border:1px solid #e1eaf5;border-radius:11px;background:#fff;margin:7px 0}
+.money-entry-icon{width:28px;height:28px;display:grid;place-items:center;border-radius:9px;font-size:13px;font-weight:900}
+.money-entry.credit .money-entry-icon{background:#fff0f1;color:#d64e60}.money-entry.payment .money-entry-icon{background:#e7f8ef;color:#15966b}
+.money-entry-copy{flex:1}.money-entry-copy b{display:block;font:700 9px Manrope}.money-entry-copy small{display:block;margin-top:3px;color:#91a0b4;font-size:7px}
+.money-entry>strong{font:800 10px Manrope}.money-entry.credit>strong{color:#d64e60}.money-entry.payment>strong{color:#15966b}
+.money-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:13px 0 0}.money-action{padding:11px 5px;border-radius:10px;text-align:center;color:#fff;font-size:9px;font-weight:800}.money-action.credit{background:linear-gradient(110deg,#e36b78,#c83e58)}.money-action.payment{background:linear-gradient(110deg,#28b98a,#138c69)}
+.money-nav{display:flex;justify-content:space-around;margin:14px -16px 0;padding:10px;background:#fff;border-top:1px solid #dce7f5;color:#8999af;font-size:8px;font-weight:700}.money-nav b{color:#176be4}
+.money-content{max-width:1120px;margin:auto;padding:76px 28px 90px}
+.money-heading{text-align:center;max-width:650px;margin:0 auto 40px}.money-heading h2{margin:12px 0;font:800 clamp(29px,4vw,40px)/1.2 Manrope;letter-spacing:-1.7px}.money-heading p{margin:0;color:#71819a;font-size:12px;line-height:1.9}
+.money-parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.money-part{min-height:175px;padding:24px;border:1px solid #fff;border-radius:20px;background:#ffffffb8;box-shadow:0 16px 45px #28558d0d;opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1),box-shadow .25s}
+.money-part.visible{opacity:1;transform:translateY(0)}.money-part:hover{box-shadow:0 22px 55px #28558d18}
+.money-part em{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#e9f2ff;color:#176be4;font:800 10px Manrope;font-style:normal}
+.money-part h3{margin:16px 0 7px;font:800 15px Manrope}.money-part p{margin:0;color:#71819a;font-size:11px;line-height:1.85}
+.money-part:nth-child(2) em{background:#e8f8f1;color:#15966b}.money-part:nth-child(3) em{background:#fff0f1;color:#d64e60}.money-part:nth-child(4) em{background:#edf0ff;color:#725bd1}
+.money-flow{margin-top:65px;padding:36px;border:1px solid #fff;border-radius:25px;background:linear-gradient(130deg,#edf5ff,#f8faff 58%,#f1f0ff);box-shadow:0 20px 55px #28558d0c}
+.money-flow h2{margin:0 0 9px;font:800 25px Manrope;letter-spacing:-1px}.money-flow>p{margin:0;color:#71819a;font-size:11px;line-height:1.8}
+.money-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:27px}.money-step{display:flex;gap:12px;align-items:flex-start}
+.money-step b{flex:0 0 30px;width:30px;height:30px;display:grid;place-items:center;border-radius:10px;background:#fff;color:#176be4;font:800 10px Manrope;box-shadow:0 5px 14px #2a65a018}
+.money-step strong{display:block;margin:1px 0 4px;font:700 11px Manrope}.money-step span{display:block;color:#77879e;font-size:10px;line-height:1.7}
+.money-note{margin-top:22px;padding:15px 17px;border:1px solid #dce8f7;border-radius:13px;background:#ffffffa6;color:#6f8099;font-size:10px;line-height:1.8}
+.money-cta{margin-top:55px;text-align:center}.money-cta h2{margin:0 0 10px;font:800 27px Manrope;letter-spacing:-1px}.money-cta p{max-width:490px;margin:0 auto 20px;color:#71819a;font-size:11px;line-height:1.8}.money-cta .button{margin:5px}
+@keyframes money-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media(max-width:760px){.money-hero{padding:48px 19px 42px}.money-hero-inner{grid-template-columns:1fr;gap:34px}.money-hero h1{font-size:44px;letter-spacing:-2px}.money-lead{font-size:12px}.money-preview-wrap{max-width:390px;padding:11px}.money-content{padding:58px 18px 70px}.money-parts{grid-template-columns:1fr;gap:13px}.money-part{min-height:0;padding:22px}.money-flow{margin-top:45px;padding:25px 20px}.money-steps{grid-template-columns:1fr;gap:17px}.money-cta{margin-top:45px}.money-cta h2{font-size:24px}}
+@media(prefers-reduced-motion:reduce){.money-preview-wrap{animation:none}.money-part{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html" aria-label="ApnaKhata home"><img class="brand-mark" src="assets/apnakhata-icon.svg" alt="" width="37" height="37"><span>ApnaKhata</span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html#home">Home</a><a href="index.html#features" class="active">Features</a><a href="index.html#how-it-works">How it works</a><a href="contact.html">Support</a></nav><a class="header-cta" href="index.html#features">All features <span aria-hidden="true">↗</span></a></header>
+<main>
+<section class="money-hero"><div class="money-hero-inner"><div><a class="money-back" href="index.html#features">← Back to all features</a><div class="money-tag"><i></i> APNAKHATA · FEATURE GUIDE</div><h1>Every entry,<br><span>clearly tracked.</span></h1><p class="money-lead">Record customer credit and payments in one place. ApnaKhata keeps the entries connected to the customer's account, helping you follow the balance and understand what is still due.</p></div>
+<div class="money-preview-wrap"><div class="money-app" aria-label="Illustrative customer credit and payment preview"><div class="money-appbar"><div class="money-brand"><span class="money-brand-icon">A</span> ApnaKhata</div><small>ACCOUNT ACTIVITY</small></div>
+<div class="money-customer"><span class="money-avatar">A</span><span><strong>Customer Account</strong><small>Transaction history</small></span><span class="money-due"><b>₹ —</b><small>Current due</small></span></div>
+<div class="money-history-title">Account history <span>Latest entries</span></div>
+<div class="money-entry credit"><span class="money-entry-icon">↗</span><span class="money-entry-copy"><b>Credit added</b><small>Recorded transaction</small></span><strong>+ ₹ —</strong></div>
+<div class="money-entry payment"><span class="money-entry-icon">↙</span><span class="money-entry-copy"><b>Payment received</b><small>Recorded transaction</small></span><strong>− ₹ —</strong></div>
+<div class="money-entry credit"><span class="money-entry-icon">↗</span><span class="money-entry-copy"><b>Credit added</b><small>Recorded transaction</small></span><strong>+ ₹ —</strong></div>
+<div class="money-actions"><div class="money-action credit">＋ Add Credit</div><div class="money-action payment">✓ Add Payment</div></div>
+<div class="money-nav"><span>⌂ &nbsp; Home</span><b>♙ &nbsp; Customer</b><span>＋ &nbsp; Add</span><span>☰ &nbsp; More</span></div></div></div>
+</div></section>
+<section class="money-content"><div class="money-heading"><div class="eyebrow">CREDIT &amp; PAYMENT TRACKING</div><h2>Know what came in. <span>Know what's due.</span></h2><p>Keep customer-wise credit and payment entries together, with a clear view of the resulting account balance.</p></div>
+<div class="money-parts">
+<article class="money-part"><em>01</em><h3>Record credit</h3><p>When a customer takes goods or services on credit, add the amount to that customer's account so the entry is part of their khata history.</p></article>
+<article class="money-part"><em>02</em><h3>Record a payment</h3><p>When a customer pays, record the received amount in their account to keep the payment visible alongside earlier entries.</p></article>
+<article class="money-part"><em>03</em><h3>Follow the balance</h3><p>Review the customer's current due after recorded credits and payments, helping you keep track of the pending amount.</p></article>
+<article class="money-part"><em>04</em><h3>Review transaction history</h3><p>See the customer's entries in a chat-like chronological history, with credit and payment entries visually distinguished for easier reading.</p></article>
+</div>
+<section class="money-flow"><div class="eyebrow">HOW IT WORKS</div><h2>A simple customer-wise transaction flow.</h2><p>Record each movement against the correct customer account to keep the khata clear.</p>
+<div class="money-steps"><div class="money-step"><b>01</b><div><strong>Open a customer account</strong><span>Select the customer whose credit or payment you need to record.</span></div></div><div class="money-step"><b>02</b><div><strong>Choose the transaction type</strong><span>Add credit when an amount is due, or add payment when money is received.</span></div></div><div class="money-step"><b>03</b><div><strong>Review the updated history</strong><span>Check the recorded entry and the customer's current outstanding balance.</span></div></div></div>
+<div class="money-note"><strong>Keep entries accurate:</strong> Always choose the correct customer and transaction type, and verify the amount before saving it. ApnaKhata records the information you enter; it does not itself collect customer payments.</div>
+</section>
+<div class="money-cta"><h2>Next, explore the Red List.</h2><p>Learn how to keep customers with pending dues in view and review outstanding accounts.</p><a class="button button-primary" href="index.html#features">Explore all features <span>→</span></a><a class="button button-glass" href="index.html">Back to homepage <span>↗</span></a></div>
+</section></main>
+<footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="index.html"><img class="brand-mark" src="assets/apnakhata-icon.svg" alt="" width="37" height="37"><span>ApnaKhata</span></a><p>Your Khata. Your Control.</p><div class="footer-links"><a href="index.html#features">Features</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="contact.html">Contact &amp; Support</a></div></div><div class="footer-bottom"><span>© <span id="year">2026</span> ApnaKhata. All rights reserved.</span><span>Made to keep your khata clear.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+(()=>{const cards=document.querySelectorAll('.money-part');if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver'in window)){cards.forEach(x=>x.classList.add('visible'));return}const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.14,rootMargin:'0px 0px -5% 0px'});cards.forEach((card,i)=>{card.style.transitionDelay=(i%2)*90+'ms';observer.observe(card)})})();
+</script></body></html>
