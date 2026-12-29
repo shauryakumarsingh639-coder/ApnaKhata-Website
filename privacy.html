@@ -71,8 +71,10 @@
         </section>
 
         <section class="privacy-clause"><h2><span>03</span> How app records are stored</h2>
-          <p>ApnaKhata is designed to keep its customer and transaction records in app data on the device where the app is installed. The app's current local-record design uses device storage rather than requiring a central ApnaKhata account for ordinary khata entries.</p>
-          <p>When you use Backup &amp; Restore, a backup file may be created or restored in the folder or storage location you select. The file may contain the business and customer information included in the app's backup. Anyone who obtains access to that file may be able to read its contents; protect the file and the storage location accordingly.</p>
+          <p>ApnaKhata stores its working customer, shop and transaction records in app-specific data on your Android device. Ordinary khata entries do not require you to create a central ApnaKhata account, and the app does not provide account-based cloud synchronisation.</p>
+          <p>The app also supports scheduled offline backups through Android's background-work system. After you choose a backup folder/location, the app can create backup files there automatically as well as when you use the backup feature. Backup files may include shop and owner details, preferences, customer records and transaction history. The app's ability to write to the selected location depends on the access you grant through Android's file picker.</p>
+          <p><strong>Android device backup:</strong> the current app manifest permits Android backup (<code>allowBackup="true"</code>). Depending on your Android version, device manufacturer and Google/device backup settings, some app data may therefore also be included in an operating-system-managed device backup. This is separate from ApnaKhata's own offline backup feature and is governed by your device/platform settings.</p>
+          <p>Anyone who obtains access to an exported or scheduled backup file, or to a device backup containing app data, may be able to access its contents. Protect your device, backup folder and backup copies accordingly.</p>
         </section>
 
         <section class="privacy-clause"><h2><span>04</span> Purposes for using information</h2>
@@ -81,14 +83,15 @@
         </section>
 
         <section class="privacy-clause"><h2><span>05</span> SMS and device features</h2>
-          <p>If you choose to use an SMS feature, the message and recipient details you provide are handled through the messaging capability available on your device and your mobile network operator. Your carrier may process the phone number and message content and may charge you for the SMS. Delivery and retention are subject to the carrier's practices.</p>
-          <p>Review the recipient and message before sending. ApnaKhata does not control mobile network delivery and cannot guarantee that a message will be delivered or read.</p>
+          <p>When you use the app's SMS feature, ApnaKhata uses Android's SMS capability to send the message to the customer number associated with the transaction. The recipient's phone number and SMS content are transmitted through your mobile network operator. Your carrier may process the number and message content and may charge you for the SMS. Delivery, carrier-side retention and charges are subject to the carrier's practices.</p>
+          <p>Review the recipient and message before sending. SMS delivery is not controlled by ApnaKhata, and the app cannot guarantee that a message will be delivered or read. You are responsible for having an appropriate basis and permission to contact the recipient.</p>
         </section>
 
         <section class="privacy-clause"><h2><span>06</span> Internet connections and third-party providers</h2>
-          <p>The app may connect to GitHub to check for published software updates. Such requests are handled by GitHub and may involve technical request information, such as network or device-related metadata, under GitHub's own policies.</p>
+          <p>The app uses an internet connection for its software-update function, including checking GitHub for published release information and downloading an update when you choose to obtain one. GitHub may process technical request information such as your IP address, request details and standard server logs under its own policies. The update function is not intended to upload your customer ledger or transaction records to GitHub.</p>
+          <p>The app may request Android's package-installation capability when an update APK is opened for installation. Installation is subject to Android's security prompts and the permissions/settings on your device.</p>
           <p>The website is hosted using GitHub Pages. When you visit it, GitHub may process technical information needed to deliver and protect the website. Please refer to <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub's Privacy Statement</a> for details.</p>
-          <p>Other third-party services, such as an app store, mobile carrier or storage provider, may process information when you choose to use their services. Their own terms and privacy policies apply. If future app versions introduce advertising, analytics, cloud synchronisation or additional SDKs, this Policy should be revised to describe the relevant providers and data practices before those features are made available.</p>
+          <p>Other third-party services, such as an app store, mobile carrier or your device's backup/storage provider, may process information when you choose to use their services. Their own terms and privacy policies apply. The current app dependency configuration reviewed for this Policy did not list advertising or analytics SDKs. If future versions add advertising, analytics, cloud synchronisation or additional SDKs, this Policy must be revised to describe the relevant providers and data practices before those features are made available.</p>
         </section>
 
         <section class="privacy-clause"><h2><span>07</span> Sharing and disclosure</h2>
@@ -102,7 +105,7 @@
         </section>
 
         <section class="privacy-clause"><h2><span>09</span> Retention, deletion and backups</h2>
-          <p>Locally stored app records generally remain on the device until they are deleted by the user, removed with app data or affected by events such as device loss or failure. Backup files may remain in the storage location you selected even after records are changed or removed from the app. You must manage and securely delete backup copies that you no longer need.</p>
+          <p>Working app records generally remain in the app's data on the device until you delete them, clear app data, uninstall the app or they are affected by device loss or failure. Scheduled and manually created backup files may remain in the folder/location selected for backups even after records are changed or deleted in the app. You must manage and securely delete backup copies you no longer need. Android-managed device backups, if enabled on your device, are managed separately through your device/platform backup settings.</p>
           <p>Uninstalling the app, clearing its data, changing devices or restoring an older backup may result in loss or replacement of records. Create and verify a current backup before taking any such action.</p>
         </section>
 
@@ -123,7 +126,7 @@
           <p>For questions, concerns or privacy-related requests, contact <a href="mailto:shauryakumarsingh639@gmail.com">shauryakumarsingh639@gmail.com</a> or use the <a href="contact.html">ApnaKhata Help &amp; Support page</a>. Please describe your request clearly and avoid sending passwords, backup files or unnecessary sensitive information by email.</p>
         </section>
 
-        <div class="privacy-endnote"><strong>Important notice:</strong> This Policy is a product-facing draft based on the currently described app design. Before public release, it should be checked against the final APK/AAB, Android permissions, all bundled SDKs, advertising and analytics settings, backup behaviour and actual data flows. It is not a substitute for advice from an Indian privacy-law professional.</div>
+        <div class="privacy-endnote"><strong>Scope of this review:</strong> This Policy has been aligned with the Android project source and dependency/manifest details available for review, including local app storage, SMS, scheduled offline backups, Android backup configuration and GitHub-based updates. Actual behaviour can vary with Android version, device settings and the permissions you grant. This document is not a security certification or legal opinion; consider an Indian privacy-law review before commercial/public distribution.</div>
       </article>
     </div>
   </main>
