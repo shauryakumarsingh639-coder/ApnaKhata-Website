@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shauryakumarsingh639-coder.github.io/ApnaKhata-Website/sitemap.xml
