@@ -9,6 +9,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=6">
+<style>
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: apna-page-out .22s ease both; }
+::view-transition-new(root) { animation: apna-page-in .38s cubic-bezier(.2,.75,.25,1) both; }
+@keyframes apna-page-out { to { opacity:0; transform:translateY(-7px) scale(.995); } }
+@keyframes apna-page-in { from { opacity:0; transform:translateY(12px) scale(.992); } to { opacity:1; transform:translateY(0) scale(1); } }
+@media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none!important}}
+</style>
 </head>
 <body>
 <header class="site-header">
