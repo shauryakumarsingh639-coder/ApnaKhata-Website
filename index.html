@@ -202,7 +202,7 @@
     @media(max-width:390px){.visitor-journey-grid{grid-template-columns:1fr}.visitor-journey-card:last-child{grid-column:auto}.visitor-journey-card{padding:17px}}
     @media(prefers-reduced-motion:reduce){.visitor-journey-card,.visitor-journey-link b{transition:none}}
   </style>
-\n
+
   <style id="google-play-launch-cta-styles">
     .play-store-cta{display:inline-flex;align-items:center;gap:12px;min-width:255px;margin:22px 0 3px;padding:11px 13px;border:1px solid #ffffff35;border-radius:13px;background:linear-gradient(135deg,#ffffff16,#ffffff0b);box-shadow:0 10px 28px #00163824}
     .play-store-badge{display:grid;place-items:center;width:35px;height:35px;flex:0 0 35px;border-radius:9px;background:#fff}
@@ -213,7 +213,53 @@
     .play-store-coming{padding:7px 9px;border:1px solid #e9c77b66;border-radius:7px;background:#e9c77b1a;color:#ffdc91;font-size:8px;font-weight:900;letter-spacing:.65px;white-space:nowrap}
     @media(max-width:650px){.play-store-cta{min-width:0;width:min(100%,300px);margin-top:19px}}
   </style>
-\n</head>
+  <style id="top-search-polish">
+    .top-search-strip{
+      position:relative;
+      z-index:8;
+      padding:18px 24px 16px;
+      background:linear-gradient(105deg,#f5f9ff 0%,#edf5ff 52%,#f7faff 100%);
+      border-top:1px solid #e8eff9;
+      border-bottom:1px solid #e2ebf7;
+    }
+    .top-search-strip .site-search{
+      width:min(100%,900px);
+      max-width:900px;
+      margin:0 auto;
+      text-align:left;
+    }
+    .top-search-strip .site-search-label{
+      margin:0 0 8px 3px;
+      color:#6b83a1;
+      font-size:9px;
+      letter-spacing:1.25px;
+    }
+    .top-search-strip .site-search-box{
+      min-height:54px;
+      padding:6px 9px 6px 18px;
+      border-radius:17px;
+      border-color:#d2e1f3;
+      box-shadow:0 9px 25px rgba(31,82,143,.08),inset 0 1px 0 #fff;
+    }
+    .top-search-strip .site-search-box:focus-within{
+      border-color:#79aee9;
+      box-shadow:0 0 0 4px rgba(210,230,255,.72),0 13px 30px rgba(31,82,143,.11);
+    }
+    .top-search-strip .site-search-box input{font-size:13px}
+    .top-search-strip .site-search-hint{
+      margin:7px 0 0 3px;
+      color:#8a9bb1;
+      font-size:9px;
+    }
+    @media(max-width:650px){
+      .top-search-strip{padding:14px 17px 13px}
+      .top-search-strip .site-search{width:100%;max-width:100%}
+      .top-search-strip .site-search-box{min-height:49px;border-radius:15px;padding-left:14px}
+      .top-search-strip .site-search-label{font-size:8px;margin-bottom:7px}
+      .top-search-strip .site-search-hint{font-size:8px;line-height:1.5}
+    }
+  </style>
+</head>
 <body>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="ApnaKhata home">
