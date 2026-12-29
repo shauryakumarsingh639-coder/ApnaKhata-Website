@@ -1,15 +1,137 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b63ce"><title>Privacy Policy — ApnaKhata</title><link rel="icon" href="assets/apnakhata-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=3"></head>
-<body><header class="site-header"><a class="brand" href="index.html"><img class="brand-mark" src="assets/apnakhata-icon.svg" alt="" width="37" height="37"><span>ApnaKhata</span></a><nav><a href="index.html#features">Features</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></nav><a class="nav-cta" href="index.html">Home ↗</a></header>
-<main class="legal-wrap"><div class="eyebrow">YOUR INFORMATION MATTERS</div><h1>Privacy Policy</h1><p class="intro">This page explains the intended privacy practices for the ApnaKhata mobile application and this website.</p><p><strong>Last updated:</strong> 28 December 2026</p>
-<h2>1. Information you enter</h2><p>ApnaKhata is designed to help shopkeepers maintain customer and account records. Information you enter may include shop details, personal profile details, customer names and contact details, credit entries, payment entries and related notes.</p>
-<h2>2. Where app records are stored</h2><p>Business records are intended to be stored locally on your device. If you use the app's backup feature, a backup file may be written to the folder or storage location you select. Keep your device and backup files secure. Anyone with access to an unprotected backup may be able to view its contents.</p>
-<h2>3. SMS features</h2><p>If you choose to send an SMS from the app, the message is handled through the messaging functionality available on your device and your mobile network provider. Your carrier may charge for SMS. Check the message and recipient before sending. ApnaKhata does not control delivery by mobile networks.</p>
-<h2>4. Internet and third-party services</h2><p>The app may connect to GitHub to check for published app updates. This can involve sending standard network request information to GitHub. If advertising, analytics, cloud backup or other third-party SDKs are added in a future version, this policy should be updated to identify those services and the data they process before that version is released.</p>
-<h2>5. Sharing and disclosure</h2><p>We do not intend to sell your customer or business records. Do not share customer information or backup files with people who are not authorised to access them. Information may be processed by service providers when you use their services, such as your mobile carrier or GitHub for update checks.</p>
-<h2>6. Data security and retention</h2><p>You are responsible for protecting access to your device and backup location. Deleting the app, clearing its data or losing the device may affect locally stored records. Maintain a current backup before changing devices or uninstalling the app.</p>
-<h2>7. Children's privacy</h2><p>ApnaKhata is a business record-keeping tool and is not designed specifically for children. Please do not use it to knowingly collect personal information from children in a manner that violates applicable law.</p>
-<h2>8. Changes to this policy</h2><p>This policy may be updated when app features or legal requirements change. The latest version will be published on this page with an updated date.</p>
-<h2>9. Contact</h2><p>For privacy questions or requests, email <a href="mailto:shauryakumarsingh639@gmail.com">shauryakumarsingh639@gmail.com</a> or use the <a href="contact.html">ApnaKhata Help &amp; Support page</a>.</p>
-<p><em>Important: This is an initial website policy draft. Before publishing the app or enabling ads, it must be checked against the exact permissions, SDKs and data practices in the final app build.</em></p></main>
-<footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark">A<span>+</span></span><span>ApnaKhata</span></a><span class="footer-tagline">Your Khata. Your Control.</span><div class="footer-links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></div><small>© 2026 ApnaKhata. All rights reserved.</small></footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b63ce">
+  <meta name="description" content="Privacy Policy explaining how ApnaKhata handles app, customer, transaction and website information.">
+  <title>Privacy Policy — ApnaKhata</title>
+  <link rel="icon" href="assets/apnakhata-icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=5">
+  <style>
+    .privacy-page{min-height:70vh;padding:64px 22px 90px;background:linear-gradient(180deg,#f1f6ff 0,#f8fbff 360px,#fff 100%)}
+    .privacy-shell{max-width:900px;margin:0 auto}
+    .privacy-hero{padding:34px 38px 30px;border:1px solid #dce8f8;border-radius:24px;background:linear-gradient(135deg,#fff,#f4f8ff);box-shadow:0 18px 48px #173f7410}
+    .privacy-kicker{display:inline-flex;align-items:center;gap:9px;color:#2674c9;font-size:10px;font-weight:800;letter-spacing:1.7px}
+    .privacy-kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:#28a9c3;box-shadow:0 0 0 5px #28a9c31a}
+    .privacy-hero h1{margin:13px 0 10px;color:#11294d;font:800 clamp(34px,5vw,48px)/1.12 Manrope,sans-serif;letter-spacing:-1.8px}
+    .privacy-hero p{max-width:690px;margin:0;color:#657891;font-size:14px;line-height:1.85}
+    .privacy-meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+    .privacy-meta span{padding:7px 11px;border:1px solid #e0e9f6;border-radius:9px;background:#fff;color:#6c7f99;font-size:10px;font-weight:600}
+    .privacy-body{margin-top:24px;padding:34px 38px;border:1px solid #e3ebf6;border-radius:22px;background:#fff;box-shadow:0 16px 44px #173f7409}
+    .privacy-intro{margin:0 0 26px;padding:16px 18px;border-left:3px solid #2b83df;border-radius:0 12px 12px 0;background:#f3f8ff;color:#526984;font-size:13px;line-height:1.8}
+    .privacy-clause{padding:23px 0;border-top:1px solid #edf1f7}
+    .privacy-clause:first-of-type{border-top:0;padding-top:0}
+    .privacy-clause h2{display:flex;gap:12px;align-items:flex-start;margin:0 0 11px;color:#183354;font:800 17px/1.45 Manrope,sans-serif;letter-spacing:-.25px}
+    .privacy-clause h2 span{display:inline-grid;place-items:center;flex:0 0 29px;width:29px;height:29px;border-radius:9px;background:#edf5ff;color:#2675ca;font:800 10px Manrope}
+    .privacy-clause p,.privacy-clause li{color:#64758c;font-size:13px;line-height:1.9}
+    .privacy-clause p{margin:0 0 10px}.privacy-clause p:last-child{margin-bottom:0}
+    .privacy-clause ul{margin:8px 0 0;padding-left:20px}.privacy-clause li{padding:2px 0}
+    .privacy-clause a{color:#176ac5;text-decoration:none;font-weight:700}.privacy-clause a:hover{text-decoration:underline}
+    .privacy-endnote{margin-top:22px;padding:18px 20px;border:1px solid #dce8f8;border-radius:14px;background:#f6f9ff;color:#667a94;font-size:11px;line-height:1.8}
+    .privacy-endnote strong{color:#28466d}
+    @media(max-width:600px){.privacy-page{padding:35px 14px 58px}.privacy-hero{padding:25px 21px 23px;border-radius:19px}.privacy-hero h1{font-size:35px}.privacy-hero p{font-size:12px}.privacy-body{padding:24px 20px;border-radius:18px}.privacy-clause{padding:19px 0}.privacy-clause h2{font-size:15px}.privacy-clause p,.privacy-clause li{font-size:12px;line-height:1.85}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="ApnaKhata home"><img class="brand-mark" src="assets/apnakhata-icon.svg" alt="" width="37" height="37"><span>ApnaKhata</span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html#features">Features</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></nav>
+    <a class="header-cta" href="index.html">Home <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="privacy-page">
+    <div class="privacy-shell">
+      <section class="privacy-hero">
+        <div class="privacy-kicker">APNAKHATA · PRIVACY</div>
+        <h1>Privacy Policy</h1>
+        <p>This Privacy Policy describes how the ApnaKhata mobile application and its website are intended to handle information, including business records entered by shopkeepers and information associated with use of the services.</p>
+        <div class="privacy-meta"><span>Effective date: 29 December 2026</span><span>Applies to: App and website</span></div>
+      </section>
+
+      <article class="privacy-body">
+        <p class="privacy-intro">ApnaKhata is designed to help shopkeepers maintain customer and account records. This policy explains what information may be handled, why it is used, where it is stored and what choices are available to users. Please read it together with the <a href="terms.html">Terms of Use</a>.</p>
+
+        <section class="privacy-clause"><h2><span>01</span> Information covered by this Policy</h2>
+          <p>This Policy applies to information handled through the ApnaKhata Android application and information associated with visits to the ApnaKhata website. It does not govern independent services operated by third parties, which have their own privacy policies and practices.</p>
+        </section>
+
+        <section class="privacy-clause"><h2><span>02</span> Information you choose to enter</h2>
+          <p>Depending on the features you use, information entered into the app may include:</p>
+          <ul>
+            <li>shop and profile details, such as a shop name and contact information;</li>
+            <li>customer names, phone numbers and other details you choose to record;</li>
+            <li>credit, payment, balance, transaction date and related account notes; and</li>
+            <li>information included in backup files created through the app.</li>
+          </ul>
+          <p>Please enter only information that is relevant to your business records and that you are authorised to use.</p>
+        </section>
+
+        <section class="privacy-clause"><h2><span>03</span> How app records are stored</h2>
+          <p>ApnaKhata is designed to keep its customer and transaction records in app data on the device where the app is installed. The app's current local-record design uses device storage rather than requiring a central ApnaKhata account for ordinary khata entries.</p>
+          <p>When you use Backup &amp; Restore, a backup file may be created or restored in the folder or storage location you select. The file may contain the business and customer information included in the app's backup. Anyone who obtains access to that file may be able to read its contents; protect the file and the storage location accordingly.</p>
+        </section>
+
+        <section class="privacy-clause"><h2><span>04</span> Purposes for using information</h2>
+          <p>Information entered into ApnaKhata is used to provide the functions you request, including organising customer records, calculating and displaying account balances from recorded entries, showing transaction history, preparing backups and supporting restoration of records.</p>
+          <p>Technical information associated with an online request may also be processed by the relevant service provider to deliver the requested connection or maintain its security and operation.</p>
+        </section>
+
+        <section class="privacy-clause"><h2><span>05</span> SMS and device features</h2>
+          <p>If you choose to use an SMS feature, the message and recipient details you provide are handled through the messaging capability available on your device and your mobile network operator. Your carrier may process the phone number and message content and may charge you for the SMS. Delivery and retention are subject to the carrier's practices.</p>
+          <p>Review the recipient and message before sending. ApnaKhata does not control mobile network delivery and cannot guarantee that a message will be delivered or read.</p>
+        </section>
+
+        <section class="privacy-clause"><h2><span>06</span> Internet connections and third-party providers</h2>
+          <p>The app may connect to GitHub to check for published software updates. Such requests are handled by GitHub and may involve technical request information, such as network or device-related metadata, under GitHub's own policies.</p>
+          <p>The website is hosted using GitHub Pages. When you visit it, GitHub may process technical information needed to deliver and protect the website. Please refer to <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub's Privacy Statement</a> for details.</p>
+          <p>Other third-party services, such as an app store, mobile carrier or storage provider, may process information when you choose to use their services. Their own terms and privacy policies apply. If future app versions introduce advertising, analytics, cloud synchronisation or additional SDKs, this Policy should be revised to describe the relevant providers and data practices before those features are made available.</p>
+        </section>
+
+        <section class="privacy-clause"><h2><span>07</span> Sharing and disclosure</h2>
+          <p>ApnaKhata is not designed to publish your customer or transaction records to other users. We do not intend to sell customer or business records. Information may nevertheless be handled by third parties when you initiate a service that depends on them, such as sending an SMS, checking for an update or visiting the hosted website.</p>
+          <p>Information may also need to be disclosed where required by applicable law or a valid legal process. You are responsible for deciding whether and with whom to share exported records or backup files.</p>
+        </section>
+
+        <section class="privacy-clause"><h2><span>08</span> Data security</h2>
+          <p>Reasonable care should be taken to protect information stored on your device and in backup locations. Use your device's screen lock, keep your operating system and app updated, restrict access to backup files and avoid sending records through channels you do not trust.</p>
+          <p>No method of electronic storage or transmission can be guaranteed to be completely secure. We therefore cannot promise absolute security or that data will never be lost, accessed without permission or affected by device failure.</p>
+        </section>
+
+        <section class="privacy-clause"><h2><span>09</span> Retention, deletion and backups</h2>
+          <p>Locally stored app records generally remain on the device until they are deleted by the user, removed with app data or affected by events such as device loss or failure. Backup files may remain in the storage location you selected even after records are changed or removed from the app. You must manage and securely delete backup copies that you no longer need.</p>
+          <p>Uninstalling the app, clearing its data, changing devices or restoring an older backup may result in loss or replacement of records. Create and verify a current backup before taking any such action.</p>
+        </section>
+
+        <section class="privacy-clause"><h2><span>10</span> Your responsibilities and choices</h2>
+          <p>You control the business information you choose to enter and should ensure that you have a lawful basis and any required permission to record customer details and contact customers. You should keep information accurate, limit access to people who need it for legitimate business purposes and respond appropriately to requests from individuals whose information you hold.</p>
+          <p>You can manage locally stored records through the app's available functions and manage backup files through the storage location in which you saved them. Requests concerning information processed by a third-party provider may need to be directed to that provider.</p>
+        </section>
+
+        <section class="privacy-clause"><h2><span>11</span> Children's privacy</h2>
+          <p>ApnaKhata is a business record-keeping tool and is not designed for children to use independently. Shopkeepers must not enter or use a child's personal information unless they have a lawful basis and have met any applicable requirements relating to children and parental or guardian consent.</p>
+        </section>
+
+        <section class="privacy-clause"><h2><span>12</span> Changes to this Policy</h2>
+          <p>This Policy may be updated when app features, service providers or applicable legal requirements change. The revised version will be published on this page with a new effective date. Please review it periodically, particularly after installing a major app update.</p>
+        </section>
+
+        <section class="privacy-clause"><h2><span>13</span> Contact and privacy requests</h2>
+          <p>For questions, concerns or privacy-related requests, contact <a href="mailto:shauryakumarsingh639@gmail.com">shauryakumarsingh639@gmail.com</a> or use the <a href="contact.html">ApnaKhata Help &amp; Support page</a>. Please describe your request clearly and avoid sending passwords, backup files or unnecessary sensitive information by email.</p>
+        </section>
+
+        <div class="privacy-endnote"><strong>Important notice:</strong> This Policy is a product-facing draft based on the currently described app design. Before public release, it should be checked against the final APK/AAB, Android permissions, all bundled SDKs, advertising and analytics settings, backup behaviour and actual data flows. It is not a substitute for advice from an Indian privacy-law professional.</div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main"><a class="brand footer-brand" href="index.html"><img class="brand-mark" src="assets/apnakhata-icon.svg" alt="" width="37" height="37"><span>ApnaKhata</span></a><p>Your Khata. Your Control.</p><div class="footer-links"><a href="index.html#features">Features</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="contact.html">Contact &amp; Support</a></div></div>
+    <div class="footer-bottom"><span>© <span id="privacyYear">2026</span> ApnaKhata. All rights reserved.</span><span>Made to keep your khata clear.</span></div>
+  </footer>
+  <script>document.getElementById('privacyYear').textContent=new Date().getFullYear();</script>
+</body>
+</html>
