@@ -51,6 +51,27 @@
     .play-count-foot{position:relative;margin:17px 0 0;padding-top:14px;border-top:1px solid #b5d6ff20;color:#91aaca;font-size:9px;line-height:1.65;text-align:center}
     .play-launch-bottom{display:flex;align-items:center;gap:9px;margin-top:22px;color:#9eb8da;font-size:10px}.play-launch-bottom i{display:grid;place-items:center;width:23px;height:23px;border-radius:7px;background:#ffffff12;color:#8de5d0;font-style:normal}
     @media(max-width:760px){.play-launch-section{padding:65px 18px}.play-launch-inner{grid-template-columns:minmax(0,1fr);gap:30px}.play-launch-copy h2{font-size:clamp(36px,10vw,48px);letter-spacing:-1.5px}.play-launch-copy>p{font-size:12px}.play-launch-visual{padding:19px;border-radius:20px}.play-count-unit{padding:15px 3px 12px}.play-count-unit strong{font-size:clamp(23px,7vw,31px)}.play-count-unit span{font-size:7px}}
+
+    .privacy-home{position:relative;isolation:isolate;overflow:hidden;padding:88px 26px;background:linear-gradient(135deg,#edf5ff 0%,#f8fbff 48%,#eaf3ff 100%);border-top:1px solid #e2ecf8;border-bottom:1px solid #e2ecf8}
+    .privacy-home-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,.86fr);align-items:center;gap:60px}
+    .privacy-home-copy{max-width:560px}.privacy-home-copy h2{margin:15px 0;color:#10264a;font:800 clamp(34px,4.4vw,52px)/1.12 Manrope,sans-serif;letter-spacing:-2px}.privacy-home-copy h2 span{background:linear-gradient(100deg,#176be4,#20a8bd);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .privacy-home-copy>p{margin:0;color:#6c7f99;font-size:14px;line-height:1.9}.privacy-home-points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}
+    .privacy-home-point{display:flex;align-items:flex-start;gap:10px;padding:14px;border:1px solid #dce8f7;border-radius:14px;background:#ffffffb8;box-shadow:0 8px 25px #174a8508}
+    .privacy-home-point i{display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;border-radius:9px;background:#e8f2ff;color:#176be4;font-size:15px;font-style:normal}
+    .privacy-home-point b{display:block;color:#193657;font:800 11px Manrope}.privacy-home-point small{display:block;margin-top:4px;color:#8291a6;font-size:9px;line-height:1.55}
+    .privacy-home-visual{position:relative;display:grid;place-items:center;min-height:350px}
+    .privacy-home-orbit{position:absolute;width:285px;height:285px;border:1px solid #b9d4f4;border-radius:50%;box-shadow:0 0 0 25px #dceaff55,0 0 0 50px #e7f1ff80}
+    .privacy-phone{position:relative;z-index:1;width:210px;padding:12px;border:1px solid #fff;border-radius:29px;background:linear-gradient(155deg,#fff,#eaf2ff);box-shadow:0 25px 65px #174a852b}
+    .privacy-phone-screen{overflow:hidden;padding:17px 14px 15px;border-radius:20px;background:linear-gradient(160deg,#0d2b5d,#0b4a91);color:#fff;text-align:center}
+    .privacy-phone-notch{width:48px;height:5px;margin:0 auto 17px;border-radius:9px;background:#ffffff55}
+    .privacy-shield{display:grid;place-items:center;width:72px;height:72px;margin:0 auto 13px;border:1px solid #9acbff55;border-radius:22px;background:#ffffff12;color:#9ed0ff;font-size:35px;box-shadow:0 0 35px #2c91f855}
+    .privacy-phone-screen b{display:block;font:800 14px Manrope}.privacy-phone-screen small{display:block;margin-top:5px;color:#bad5f5;font-size:9px}
+    .privacy-device-chip{position:absolute;z-index:2;display:flex;align-items:center;gap:8px;padding:11px 13px;border:1px solid #fff;border-radius:13px;background:#ffffffed;box-shadow:0 12px 30px #174a851c;color:#31577f;font-size:9px;font-weight:800}
+    .privacy-device-chip i{display:grid;place-items:center;width:23px;height:23px;border-radius:7px;background:#e8f8f1;color:#15966b;font-style:normal}
+    .privacy-chip-one{top:43px;right:-2px}.privacy-chip-two{bottom:42px;left:-4px}
+    .privacy-home-note{margin-top:17px;color:#8b99ab;font-size:9px;line-height:1.65}
+    @media(max-width:760px){.privacy-home{padding:66px 19px}.privacy-home-inner{grid-template-columns:minmax(0,1fr);gap:24px}.privacy-home-copy h2{font-size:clamp(34px,9vw,46px);letter-spacing:-1.5px}.privacy-home-copy>p{font-size:12px}.privacy-home-points{gap:9px}.privacy-home-point{padding:11px;gap:8px}.privacy-home-point small{font-size:8px}.privacy-home-visual{min-height:305px}.privacy-home-orbit{width:230px;height:230px;box-shadow:0 0 0 19px #dceaff55,0 0 0 38px #e7f1ff80}.privacy-phone{width:185px}.privacy-chip-one{right:0;top:25px}.privacy-chip-two{left:0;bottom:25px}}
+    @media(max-width:390px){.privacy-home-points{grid-template-columns:1fr}.privacy-home-visual{min-height:285px}}
   </style>
 
 </head>
@@ -154,6 +175,30 @@
       </div>
     </section>
 
+
+
+    <section class="privacy-home" id="privacy-first" aria-labelledby="privacyHomeTitle">
+      <div class="privacy-home-inner">
+        <div class="privacy-home-copy">
+          <div class="eyebrow">YOUR DATA DESERVES PRIVACY</div>
+          <h2 id="privacyHomeTitle">Your Data.<br><span>Your Phone. Your Control.</span></h2>
+          <p>ApnaKhata is designed to keep your customer and khata records stored locally on your device. You don't need an OTP-based cloud account to use your khata, and your records aren't automatically synced to a cloud account.</p>
+          <div class="privacy-home-points">
+            <div class="privacy-home-point"><i>⌂</i><span><b>Stored on your device</b><small>Your customer and transaction records stay in the app's local storage.</small></span></div>
+            <div class="privacy-home-point"><i>☁</i><span><b>No cloud account required</b><small>No OTP sign-in or automatic cloud account sync for khata records.</small></span></div>
+            <div class="privacy-home-point"><i>↗</i><span><b>Backup on your terms</b><small>You choose when and where to create or restore a backup file.</small></span></div>
+            <div class="privacy-home-point"><i>▣</i><span><b>You stay in control</b><small>Keep your backup file private and share it only when you choose.</small></span></div>
+          </div>
+          <p class="privacy-home-note">Privacy note: Local storage reduces routine cloud exposure, but it cannot guarantee that a device or manually shared backup is completely risk-free. Keep your phone and backup files secure.</p>
+        </div>
+        <div class="privacy-home-visual" aria-label="Illustration showing khata records protected on your phone">
+          <div class="privacy-home-orbit"></div>
+          <div class="privacy-phone"><div class="privacy-phone-screen"><div class="privacy-phone-notch"></div><div class="privacy-shield">♢</div><b>Private by design</b><small>Your khata stays on your device</small></div></div>
+          <div class="privacy-device-chip privacy-chip-one"><i>✓</i> On-device records</div>
+          <div class="privacy-device-chip privacy-chip-two"><i>⌑</i> User-controlled backup</div>
+        </div>
+      </div>
+    </section>
 
     <section class="home-updates" aria-labelledby="homeUpdatesTitle">
       <div class="home-updates-inner">
