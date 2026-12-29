@@ -359,3 +359,22 @@ body {
     overflow-wrap: anywhere;
   }
 }
+
+
+/* Premium glass hamburger navigation */
+.menu-toggle{display:none;position:relative;z-index:32;width:46px;height:46px;flex:0 0 46px;align-items:center;justify-content:center;flex-direction:column;gap:5px;border:1px solid rgba(255,255,255,.92);border-radius:15px;background:linear-gradient(145deg,rgba(255,255,255,.78),rgba(226,239,255,.48));box-shadow:0 8px 24px rgba(31,91,158,.12),inset 0 1px 0 rgba(255,255,255,.95);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);cursor:pointer;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.menu-toggle:hover{transform:translateY(-2px);border-color:#9fc6f5;box-shadow:0 12px 28px rgba(31,91,158,.18),inset 0 1px 0 #fff}
+.menu-toggle span{display:block;width:19px;height:2px;border-radius:3px;background:linear-gradient(90deg,#176be4,#26a3bd);transition:transform .25s ease,opacity .2s ease,width .2s ease}
+.menu-toggle span:nth-child(2){width:14px;margin-left:5px}
+.menu-toggle.is-open span:first-child{transform:translateY(7px) rotate(45deg)}
+.menu-toggle.is-open span:nth-child(2){opacity:0;width:0}
+.menu-toggle.is-open span:last-child{transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{position:absolute;z-index:31;top:calc(100% + 10px);right:18px;width:min(285px,calc(100vw - 36px));padding:10px;border:1px solid rgba(255,255,255,.88);border-radius:21px;background:rgba(246,250,255,.82);box-shadow:0 22px 55px rgba(22,67,125,.2),inset 0 1px 0 #fff;backdrop-filter:blur(25px);-webkit-backdrop-filter:blur(25px);transform-origin:top right;animation:glass-menu-in .22s cubic-bezier(.2,.8,.2,1)}
+.mobile-menu[hidden]{display:none}
+.mobile-menu a{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:12px 13px;border-radius:12px;color:#315477;font-size:12px;font-weight:800;transition:background .18s ease,color .18s ease,transform .18s ease}
+.mobile-menu a+a{margin-top:2px}
+.mobile-menu a span{color:#6e9ed7;font-size:15px}
+.mobile-menu a:hover,.mobile-menu a:focus-visible{background:rgba(218,235,255,.78);color:#176be4;transform:translateX(2px)}
+@keyframes glass-menu-in{from{opacity:0;transform:translateY(-7px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:650px){.main-nav{display:none}.menu-toggle{display:flex}.site-header{position:sticky}}
+@media(prefers-reduced-motion:reduce){.menu-toggle,.menu-toggle span,.mobile-menu a{transition:none}.mobile-menu{animation:none}}
