@@ -126,6 +126,24 @@
     .explore-hub{padding:66px 24px 72px;background:linear-gradient(145deg,#f7faff,#edf5ff 55%,#f8fbff);border-top:1px solid #e2ebf7;border-bottom:1px solid #e2ebf7}
     .explore-hub-inner{max-width:1080px;margin:auto}.explore-heading{margin-bottom:27px}
     .explore-heading h2 span{background:linear-gradient(100deg,#176be4,#20a8bd);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .site-search{position:relative;max-width:700px;margin:0 auto 27px;text-align:left}
+    .site-search-label{display:block;margin:0 0 9px 4px;color:#65809f;font-size:9px;font-weight:900;letter-spacing:1.1px}
+    .site-search-box{display:flex;align-items:center;gap:11px;padding:5px 8px 5px 17px;border:1px solid #cbdcf1;border-radius:16px;background:#fff;box-shadow:0 12px 32px #174a8510;transition:border-color .2s,box-shadow .2s}
+    .site-search-box:focus-within{border-color:#6ca5e5;box-shadow:0 0 0 4px #dcecff,0 14px 34px #174a8514}
+    .site-search-icon{color:#2876cf;font-size:25px;line-height:1}
+    .site-search-box input{width:100%;min-width:0;padding:12px 0;border:0;outline:0;background:transparent;color:#193657;font:600 13px "DM Sans",sans-serif}
+    .site-search-box input::placeholder{color:#9aa9bc}
+    .site-search-box button{width:34px;height:34px;flex:0 0 34px;border:0;border-radius:10px;background:#edf4fd;color:#52769f;font-size:22px;cursor:pointer}
+    .site-search-results{position:absolute;z-index:5;top:100%;left:0;right:0;display:grid;gap:5px;max-height:300px;overflow:auto;margin-top:8px;padding:8px;border:1px solid #d8e5f5;border-radius:15px;background:#fff;box-shadow:0 18px 45px #12365c20}
+    .site-search-results[hidden]{display:none}
+    .site-search-result{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 12px;border-radius:10px;color:#193657;text-decoration:none;transition:background .18s}
+    .site-search-result:hover,.site-search-result:focus-visible{background:#eef5ff;outline:0}
+    .site-search-result span{display:grid;gap:3px;min-width:0}
+    .site-search-result b{font:800 11px Manrope,sans-serif}
+    .site-search-result small{color:#7c8da4;font-size:9px;line-height:1.45}
+    .site-search-result i{color:#2876cf;font-style:normal}
+    .site-search-empty{padding:14px;color:#71839b;font-size:11px;text-align:center}
+    .site-search-hint{margin:8px 3px 0;color:#8a9ab0;font-size:9px}
     .explore-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
     .explore-card{display:flex;align-items:center;gap:12px;min-width:0;padding:17px 16px;border:1px solid #dce8f7;border-radius:16px;background:linear-gradient(145deg,#fff,#f8fbff);box-shadow:0 9px 24px #174a8509;color:#1b3b60;text-decoration:none;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
     .explore-card:hover{transform:translateY(-3px);border-color:#a9c9ed;box-shadow:0 15px 30px #174a8515}
@@ -133,6 +151,7 @@
     .explore-blue{background:#e8f2ff;color:#176be4}.explore-green{background:#e7f8f0;color:#15966b}.explore-purple{background:#f0ecff;color:#805bd9}.explore-orange{background:#fff2e6;color:#d47a32}.explore-cyan{background:#e5f8fb;color:#168da5}
     .explore-card>span:nth-child(2){display:grid;gap:4px;flex:1;min-width:0}.explore-card b{font:800 11px Manrope}.explore-card small{color:#8292a7;font-size:9px;line-height:1.5}.explore-card>i{color:#4384ce;font-size:17px;font-style:normal;transition:transform .2s}.explore-card:hover>i{transform:translateX(4px)}
     @media(max-width:760px){.explore-hub{padding:54px 18px 60px}.explore-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.explore-card{gap:9px;padding:13px 11px}.explore-icon{flex-basis:34px;width:34px;height:34px;border-radius:10px;font-size:16px}.explore-card b{font-size:10px}.explore-card small{font-size:8px}}
+    @media(max-width:760px){.site-search{margin-bottom:22px}.site-search-box{padding-left:13px}.site-search-box input{font-size:12px}.site-search-result{padding:10px}}
     @media(max-width:390px){.explore-grid{grid-template-columns:1fr}.explore-card{padding:13px}}
     @media(prefers-reduced-motion:reduce){.explore-card,.explore-card>i{transition:none}}
 
@@ -337,6 +356,16 @@
           <div class="eyebrow">EXPLORE APNAKHATA</div>
           <h2 id="exploreTitle">Everything else, <span>one tap away.</span></h2>
           <p>Quick access to guides, privacy details, updates and support.</p>
+        <div class="site-search" role="search">
+          <label class="site-search-label" for="siteSearchInput">WHAT ARE YOU LOOKING FOR?</label>
+          <div class="site-search-box">
+            <span class="site-search-icon" aria-hidden="true">⌕</span>
+            <input id="siteSearchInput" type="search" placeholder="Search features, backup, privacy, updates..." autocomplete="off" aria-label="Search ApnaKhata website" aria-controls="siteSearchResults">
+            <button id="siteSearchClear" type="button" aria-label="Clear search" hidden>×</button>
+          </div>
+          <div class="site-search-results" id="siteSearchResults" aria-live="polite" hidden></div>
+          <p class="site-search-hint">Try “backup”, “payments”, “privacy” or “launch”.</p>
+        </div>
         </div>
         <div class="explore-grid">
           <a class="explore-card" href="why-apnakhata.html"><span class="explore-icon explore-green">✦</span><span><b>Why ApnaKhata?</b><small>See how it helps shopkeepers</small></span><i>→</i></a>
@@ -345,7 +374,7 @@
           <a class="explore-card" href="privacy-security.html"><span class="explore-icon explore-green">⌑</span><span><b>Privacy &amp; Security</b><small>Understand local-first records</small></span><i>→</i></a>
           <a class="explore-card" href="data-safety.html"><span class="explore-icon explore-purple">✓</span><span><b>Data Safety</b><small>Storage, backup and internet use</small></span><i>→</i></a>
           <a class="explore-card" href="faq.html"><span class="explore-icon explore-orange">?</span><span><b>FAQs</b><small>Clear answers to common questions</small></span><i>→</i></a>
-          <a class="explore-card" href="help-centre.html"><span class="explore-icon explore-cyan">⌕</span><span><b>Smart Help Centre</b><small>Search guides and step-by-step answers</small></span><i>→</i></a>
+          
           <a class="explore-card" href="updates.html"><span class="explore-icon explore-cyan">↻</span><span><b>What's New</b><small>Latest app release and changes</small></span><i>→</i></a>
           <a class="explore-card" href="contact.html"><span class="explore-icon explore-blue">✉</span><span><b>Help &amp; Support</b><small>Get help when you need it</small></span><i>→</i></a>
           <a class="explore-card" href="launch-roadmap.html"><span class="explore-icon explore-purple">◷</span><span><b>Launch Roadmap</b><small>Follow our journey to Google Play</small></span><i>→</i></a>
@@ -528,6 +557,80 @@
       });
     })();
 
+
+    // Search across the main ApnaKhata website pages and feature guides.
+    (() => {
+      const input = document.getElementById('siteSearchInput');
+      const results = document.getElementById('siteSearchResults');
+      const clear = document.getElementById('siteSearchClear');
+      if (!input || !results || !clear) return;
+      const pages = [
+        {title:'Dashboard',detail:'Business overview, balances and recent activity',url:'dashboard.html',terms:'home overview balance credit customer dues'},
+        {title:'Customer Management',detail:'Customer details and account history',url:'customers.html',terms:'customer add edit list account history'},
+        {title:'Credit & Payments',detail:'Record credit, payments and outstanding balances',url:'credit-payments.html',terms:'credit udhaar payment received transaction balance'},
+        {title:'Red List',detail:'Review customers with pending dues',url:'red-list.html',terms:'red list pending due outstanding unpaid'},
+        {title:'Backup & Restore',detail:'Create and restore a backup of your records',url:'backup-restore.html',terms:'backup restore export import transfer data'},
+        {title:'Reports & Insights',detail:'Review business summaries and transactions',url:'reports-insights.html',terms:'reports insights summary monthly analytics'},
+        {title:'SMS Support',detail:'Learn about transaction-related SMS features',url:'sms-support.html',terms:'sms message customer notification'},
+        {title:'How ApnaKhata Works',detail:'Understand the everyday app workflow',url:'how-it-works.html',terms:'how works getting started guide'},
+        {title:'Privacy & Security',detail:'Learn how local records and privacy work',url:'privacy-security.html',terms:'privacy security local device data safe'},
+        {title:'Data Safety',detail:'Understand storage, backup and internet use',url:'data-safety.html',terms:'data safety storage internet permissions'},
+        {title:'FAQs',detail:'Answers to common ApnaKhata questions',url:'faq.html',terms:'faq questions answers help'},
+        {title:'What’s New',detail:'Latest app updates and release notes',url:'updates.html',terms:'updates version release changes new'},
+        {title:'Why ApnaKhata?',detail:'See how it helps everyday shopkeeping',url:'why-apnakhata.html',terms:'benefits reasons shopkeepers paper digital'},
+        {title:'Interactive Demo',detail:'Try a sample shop workspace',url:'interactive-demo.html',terms:'demo try sample customers payments'},
+        {title:'Launch Roadmap',detail:'Follow the planned Google Play launch',url:'launch-roadmap.html',terms:'launch play store roadmap date countdown'},
+        {title:'Contact & Support',detail:'Get in touch with the ApnaKhata team',url:'contact.html',terms:'contact support email assistance'}
+      ];
+      const render = () => {
+        const query = input.value.trim().toLowerCase();
+        clear.hidden = !query;
+        if (!query) { results.hidden = true; results.replaceChildren(); return; }
+        const words = query.split(/\\s+/).filter(Boolean);
+        const matches = pages.map(page => {
+          const haystack = (page.title+' '+page.detail+' '+page.terms).toLowerCase();
+          const score = words.reduce((sum,word) => sum + (page.title.toLowerCase().includes(word) ? 4 : page.terms.includes(word) ? 2 : page.detail.toLowerCase().includes(word) ? 1 : 0),0);
+          return {page,score,haystack};
+        }).filter(item => item.score > 0).sort((a,b) => b.score-a.score).slice(0,7);
+        results.replaceChildren();
+        if (!matches.length) {
+          const empty = document.createElement('div');
+          empty.className = 'site-search-empty';
+          empty.textContent = 'No matching page found. Try another keyword.';
+          results.append(empty);
+        } else {
+          matches.forEach(({page}) => {
+            const link = document.createElement('a');
+            link.className = 'site-search-result';
+            link.href = page.url;
+            const copy = document.createElement('span');
+            const title = document.createElement('b');
+            title.textContent = page.title;
+            const detail = document.createElement('small');
+            detail.textContent = page.detail;
+            copy.append(title,detail);
+            const arrow = document.createElement('i');
+            arrow.textContent = '↗';
+            link.append(copy,arrow);
+            results.append(link);
+          });
+        }
+        results.hidden = false;
+      };
+      input.addEventListener('input',render);
+      clear.addEventListener('click',() => { input.value=''; render(); input.focus(); });
+      document.addEventListener('click',event => {
+        if (!event.target.closest('.site-search')) results.hidden = true;
+      });
+      input.addEventListener('focus',render);
+      input.addEventListener('keydown',event => {
+        if (event.key === 'Escape') { results.hidden=true; input.blur(); }
+        if (event.key === 'Enter') {
+          const first = results.querySelector('.site-search-result');
+          if (first) window.location.href = first.href;
+        }
+      });
+    })();
 
     // Gentle scroll reveals for the main landing page.
     (() => {
