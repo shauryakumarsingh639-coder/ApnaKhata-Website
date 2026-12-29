@@ -378,3 +378,30 @@ body {
 @keyframes glass-menu-in{from{opacity:0;transform:translateY(-7px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
 @media(max-width:650px){.main-nav{display:none}.menu-toggle{display:flex}.site-header{position:sticky}}
 @media(prefers-reduced-motion:reduce){.menu-toggle,.menu-toggle span,.mobile-menu a{transition:none}.mobile-menu{animation:none}}
+
+
+
+/* Data safety and privacy trust section */
+.data-trust-section{position:relative;isolation:isolate;overflow:hidden;padding:92px 24px 96px;background:linear-gradient(145deg,#f8fbff 0%,#edf5ff 52%,#f4f3ff 100%);border-top:1px solid #e1ebf8;border-bottom:1px solid #e1ebf8}
+.data-trust-section:before,.data-trust-section:after{content:"";position:absolute;z-index:-1;width:330px;height:330px;border-radius:50%;filter:blur(8px);pointer-events:none}
+.data-trust-section:before{top:-190px;left:-130px;background:#bcdcff66}
+.data-trust-section:after{right:-170px;bottom:-210px;background:#d7d0ff66}
+.data-trust-inner{max-width:1080px;margin:auto}
+.data-trust-heading{margin-bottom:38px}
+.data-trust-heading h2 span{background:linear-gradient(100deg,#176be4,#20a8bd);-webkit-background-clip:text;background-clip:text;color:transparent}
+.data-trust-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.data-trust-card{position:relative;min-height:250px;padding:23px 19px 21px;border:1px solid rgba(194,215,241,.85);border-radius:19px;background:linear-gradient(150deg,rgba(255,255,255,.96),rgba(247,250,255,.92));box-shadow:0 14px 36px rgba(31,83,145,.07),inset 0 1px 0 #fff;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.data-trust-card:hover{transform:translateY(-5px);border-color:#a8c9ef;box-shadow:0 20px 42px rgba(31,83,145,.12),inset 0 1px 0 #fff}
+.data-trust-icon{display:grid;place-items:center;width:43px;height:43px;margin-bottom:21px;border-radius:14px;font-size:21px;font-weight:800}
+.trust-blue{background:#e8f2ff;color:#176be4}.trust-green{background:#e7f8f0;color:#15966b}.trust-purple{background:#f0ecff;color:#805bd9}.trust-orange{background:#fff2e6;color:#d47a32}
+.data-trust-step{display:block;margin-bottom:8px;color:#8a9bb2;font-size:8px;font-weight:800;letter-spacing:1.1px}
+.data-trust-card h3{margin:0 0 9px;color:#193657;font:800 14px/1.35 Manrope,sans-serif}
+.data-trust-card p{margin:0;color:#71829a;font-size:10px;line-height:1.8}
+.data-trust-note{display:flex;align-items:flex-start;gap:13px;margin:23px 0 0;padding:17px 19px;border:1px solid #d6e5f7;border-radius:15px;background:rgba(255,255,255,.82);box-shadow:0 8px 24px rgba(31,83,145,.05)}
+.data-note-icon{display:grid;place-items:center;flex:0 0 25px;width:25px;height:25px;border-radius:50%;background:#e8f2ff;color:#176be4;font:800 13px Manrope}
+.data-trust-note p{margin:0;color:#6c7f99;font-size:10px;line-height:1.8}.data-trust-note strong{color:#294b73}
+.data-trust-link{display:inline-flex;align-items:center;gap:10px;margin-top:20px;color:#176be4;font-size:11px;font-weight:800}
+.data-trust-link span{font-size:17px;transition:transform .2s ease}.data-trust-link:hover span{transform:translateX(4px)}
+@media(max-width:900px){.data-trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.data-trust-card{min-height:220px}}
+@media(max-width:600px){.data-trust-section{padding:68px 18px 72px}.data-trust-heading{margin-bottom:28px}.data-trust-grid{gap:10px}.data-trust-card{min-height:0;padding:17px 14px;border-radius:16px}.data-trust-icon{width:37px;height:37px;margin-bottom:15px;border-radius:12px;font-size:18px}.data-trust-step{font-size:7px;letter-spacing:.7px}.data-trust-card h3{font-size:12px}.data-trust-card p{font-size:9px;line-height:1.7}.data-trust-note{padding:14px;gap:10px}.data-trust-note p{font-size:9px}.data-trust-link{font-size:10px;line-height:1.6}}
+@media(prefers-reduced-motion:reduce){.data-trust-card,.data-trust-link span{transition:none}}
