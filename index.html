@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=9">  <style id="download-layout-fix">
+  <link rel="stylesheet" href="styles.css?v=10">  <style id="download-layout-fix">
     .download-section{position:relative;isolation:isolate;overflow:hidden;padding:92px 28px;background:linear-gradient(135deg,#edf5ff 0%,#f8fbff 52%,#e9f2ff 100%);border-top:1px solid #e1ebf8;border-bottom:1px solid #e1ebf8}
     .download-inner{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(280px,.85fr);align-items:center;gap:64px;max-width:1120px;margin:auto}
     .download-copy{max-width:570px}.download-copy h2{margin:15px 0 17px;color:#10264a;font:800 clamp(34px,4.2vw,53px)/1.12 Manrope,sans-serif;letter-spacing:-2px}.download-copy h2 span{background:linear-gradient(100deg,#176be4,#22a8c1);-webkit-background-clip:text;background-clip:text;color:transparent}.download-copy>p{max-width:520px;margin:0;color:#70819a;font-size:15px;line-height:1.85}
@@ -121,7 +121,22 @@
     .faq-more a:hover{text-decoration:underline}
     @media(max-width:650px){.faq-section{padding:66px 18px 70px}.faq-heading{margin-bottom:25px}.faq-item summary{padding:16px;font-size:11px;gap:12px}.faq-answer{padding:0 16px 16px}.faq-answer p{font-size:10px}}
     @media(prefers-reduced-motion:reduce){.faq-item,.faq-item summary i{transition:none}}
-</style>
+
+    /* Compact homepage explore hub: detailed information lives on its own page. */
+    .explore-hub{padding:66px 24px 72px;background:linear-gradient(145deg,#f7faff,#edf5ff 55%,#f8fbff);border-top:1px solid #e2ebf7;border-bottom:1px solid #e2ebf7}
+    .explore-hub-inner{max-width:1080px;margin:auto}.explore-heading{margin-bottom:27px}
+    .explore-heading h2 span{background:linear-gradient(100deg,#176be4,#20a8bd);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .explore-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+    .explore-card{display:flex;align-items:center;gap:12px;min-width:0;padding:17px 16px;border:1px solid #dce8f7;border-radius:16px;background:linear-gradient(145deg,#fff,#f8fbff);box-shadow:0 9px 24px #174a8509;color:#1b3b60;text-decoration:none;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+    .explore-card:hover{transform:translateY(-3px);border-color:#a9c9ed;box-shadow:0 15px 30px #174a8515}
+    .explore-icon{display:grid;place-items:center;flex:0 0 39px;width:39px;height:39px;border-radius:12px;font-size:18px;font-weight:800}
+    .explore-blue{background:#e8f2ff;color:#176be4}.explore-green{background:#e7f8f0;color:#15966b}.explore-purple{background:#f0ecff;color:#805bd9}.explore-orange{background:#fff2e6;color:#d47a32}.explore-cyan{background:#e5f8fb;color:#168da5}
+    .explore-card>span:nth-child(2){display:grid;gap:4px;flex:1;min-width:0}.explore-card b{font:800 11px Manrope}.explore-card small{color:#8292a7;font-size:9px;line-height:1.5}.explore-card>i{color:#4384ce;font-size:17px;font-style:normal;transition:transform .2s}.explore-card:hover>i{transform:translateX(4px)}
+    @media(max-width:760px){.explore-hub{padding:54px 18px 60px}.explore-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.explore-card{gap:9px;padding:13px 11px}.explore-icon{flex-basis:34px;width:34px;height:34px;border-radius:10px;font-size:16px}.explore-card b{font-size:10px}.explore-card small{font-size:8px}}
+    @media(max-width:390px){.explore-grid{grid-template-columns:1fr}.explore-card{padding:13px}}
+    @media(prefers-reduced-motion:reduce){.explore-card,.explore-card>i{transition:none}}
+
+  </style>
 
 </head>
 <body>
@@ -132,9 +147,9 @@
     <nav class="main-nav" aria-label="Main navigation">
       <a class="active" href="#home">Home</a>
       <a href="#features">Features</a>
-      <a href="#how-it-works">How it works</a>
-      <a href="#data-safety">Data Safety</a>
-      <a href="#faq">FAQs</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="data-safety.html">Data Safety</a>
+      <a href="faq.html">FAQs</a>
       <a href="updates.html">What's New</a>
       <a href="contact.html">Support</a>
     </nav>
@@ -144,10 +159,10 @@
     <nav class="mobile-menu glass-panel" id="mobileMenu" aria-label="Mobile navigation" hidden>
       <a href="#home">Home <span>↗</span></a>
       <a href="#features">Features <span>↗</span></a>
-      <a href="#how-it-works">How it works <span>↗</span></a>
-      <a href="#privacy-first">Privacy &amp; Security <span>↗</span></a>
-      <a href="#data-safety">Data Safety <span>↗</span></a>
-      <a href="#faq">FAQs <span>↗</span></a>
+      <a href="how-it-works.html">How it works <span>↗</span></a>
+      <a href="privacy-security.html">Privacy &amp; Security <span>↗</span></a>
+      <a href="data-safety.html">Data Safety <span>↗</span></a>
+      <a href="faq.html">FAQs <span>↗</span></a>
       <a href="updates.html">What's New <span>↗</span></a>
       <a href="contact.html">Support <span>↗</span></a>
     </nav>
@@ -223,143 +238,25 @@
       </div>
     </section>
 
-    <section class="how-section" id="how-it-works">
-      <div class="how-inner">
-        <div class="how-copy">
-          <div class="eyebrow">SIMPLE FROM THE START</div>
-          <h2>Your khata routine,<br><span>made simpler.</span></h2>
-          <p>ApnaKhata brings the everyday steps of customer account keeping into one straightforward app experience.</p>
-          <a class="inline-link" href="contact.html">Questions? Visit support <span>→</span></a>
+    
+    <section class="explore-hub" id="explore" aria-labelledby="exploreTitle">
+      <div class="explore-hub-inner">
+        <div class="section-heading explore-heading">
+          <div class="eyebrow">EXPLORE APNAKHATA</div>
+          <h2 id="exploreTitle">Everything else, <span>one tap away.</span></h2>
+          <p>Quick access to guides, privacy details, updates and support.</p>
         </div>
-        <div class="steps-list">
-          <article class="step-item"><span class="step-number">01</span><div><h3>Add a customer</h3><p>Save customer details to create an organised account record.</p></div><span class="step-check">✓</span></article>
-          <article class="step-item"><span class="step-number">02</span><div><h3>Record credit or payment</h3><p>Add transactions to keep the customer's account history up to date.</p></div><span class="step-check">✓</span></article>
-          <article class="step-item"><span class="step-number">03</span><div><h3>Review and back up</h3><p>Check your records and keep a backup in your selected location.</p></div><span class="step-check">✓</span></article>
-        </div>
-      </div>
-    </section>
-
-
-
-    <section class="privacy-home" id="privacy-first" aria-labelledby="privacyHomeTitle">
-      <div class="privacy-home-inner">
-        <div class="privacy-home-copy">
-          <div class="eyebrow">YOUR DATA DESERVES PRIVACY</div>
-          <h2 id="privacyHomeTitle">Your Data.<br><span>Your Phone. Your Control.</span></h2>
-          <p>ApnaKhata is designed to keep your customer and khata records stored locally on your device. You don't need an OTP-based cloud account to use your khata, and your records aren't automatically synced to a cloud account.</p>
-          <div class="privacy-home-points">
-            <div class="privacy-home-point"><i>⌂</i><span><b>Stored on your device</b><small>Your customer and transaction records stay in the app's local storage.</small></span></div>
-            <div class="privacy-home-point"><i>☁</i><span><b>No cloud account required</b><small>No OTP sign-in or automatic cloud account sync for khata records.</small></span></div>
-            <div class="privacy-home-point"><i>↗</i><span><b>Backup on your terms</b><small>You choose when and where to create or restore a backup file.</small></span></div>
-            <div class="privacy-home-point"><i>▣</i><span><b>You stay in control</b><small>Keep your backup file private and share it only when you choose.</small></span></div>
-          </div>
-          <a class="privacy-discover-cta" href="privacy-security.html"><span class="privacy-cta-icon">✦</span><span><b>Curious how ApnaKhata protects your khata?</b><small>Explore the privacy approach and see how the storage models compare.</small></span><strong>Discover how it works <i>↗</i></strong></a>
-          <p class="privacy-home-note">Your records are designed to stay on your device. Local storage reduces routine cloud exposure, but device security and backup handling still matter.</p>
-        </div>
-        <div class="privacy-home-visual" aria-label="Illustration showing khata records protected on your phone">
-          <div class="privacy-home-orbit"></div>
-          <div class="privacy-phone"><div class="privacy-phone-screen"><div class="privacy-phone-notch"></div><div class="privacy-shield">♢</div><b>Private by design</b><small>Your khata stays on your device</small></div></div>
-          <div class="privacy-device-chip privacy-chip-one"><i>✓</i> On-device records</div>
-          <div class="privacy-device-chip privacy-chip-two"><i>⌑</i> User-controlled backup</div>
+        <div class="explore-grid">
+          <a class="explore-card" href="how-it-works.html"><span class="explore-icon explore-blue">↗</span><span><b>How it works</b><small>See the simple daily workflow</small></span><i>→</i></a>
+          <a class="explore-card" href="privacy-security.html"><span class="explore-icon explore-green">⌑</span><span><b>Privacy &amp; Security</b><small>Understand local-first records</small></span><i>→</i></a>
+          <a class="explore-card" href="data-safety.html"><span class="explore-icon explore-purple">✓</span><span><b>Data Safety</b><small>Storage, backup and internet use</small></span><i>→</i></a>
+          <a class="explore-card" href="faq.html"><span class="explore-icon explore-orange">?</span><span><b>FAQs</b><small>Clear answers to common questions</small></span><i>→</i></a>
+          <a class="explore-card" href="updates.html"><span class="explore-icon explore-cyan">↻</span><span><b>What's New</b><small>Latest app release and changes</small></span><i>→</i></a>
+          <a class="explore-card" href="contact.html"><span class="explore-icon explore-blue">✉</span><span><b>Help &amp; Support</b><small>Get help when you need it</small></span><i>→</i></a>
         </div>
       </div>
     </section>
-
-    <section class="home-updates" aria-labelledby="homeUpdatesTitle">
-      <div class="home-updates-inner">
-        <div class="home-updates-copy"><div class="eyebrow">LATEST APP RELEASE</div><h2 id="homeUpdatesTitle">ApnaKhata <span>v1.0.5</span></h2><p>Explore the latest dashboard, navigation and backup improvements in our newest Android release.</p></div>
-        <a class="button button-primary" href="updates.html">See what's new <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-
-
-    <section class="play-launch-section" id="play-store" aria-labelledby="playLaunchTitle">
-      <div class="play-launch-inner">
-        <div class="play-launch-copy">
-          <div class="play-launch-kicker"><span class="play-launch-pulse"></span> COMING SOON ON GOOGLE PLAY</div>
-          <h2 id="playLaunchTitle">ApnaKhata is<br><span>coming to Play Store.</span></h2>
-          <p>Your everyday khata companion is getting ready for its official Google Play debut. A simpler way to manage customer records, credit and payments is on the way.</p>
-          <div class="play-launch-date"><span class="play-launch-date-icon">▦</span><span><small>PLANNED LAUNCH DATE</small><b>20 March 2027</b></span></div>
-          <div class="play-launch-bottom"><i>✓</i> Official Play Store link will appear here after publication.</div>
-        </div>
-        <div class="play-launch-visual" aria-label="Countdown to the planned ApnaKhata Google Play launch">
-          <div class="play-launch-visual-head">
-            <div class="play-launch-brand"><img src="assets/apnakhata-icon.svg" alt=""><span><b>ApnaKhata</b><small>Your Khata. Your Control.</small></span></div>
-            <span class="play-launch-status">COMING SOON</span>
-          </div>
-          <p class="play-countdown-label">LAUNCH COUNTDOWN</p>
-          <div class="play-countdown" role="timer" aria-live="off">
-            <div class="play-count-unit"><strong id="launchDays">--</strong><span>DAYS</span></div>
-            <div class="play-count-unit"><strong id="launchHours">--</strong><span>HOURS</span></div>
-            <div class="play-count-unit"><strong id="launchMinutes">--</strong><span>MINUTES</span></div>
-            <div class="play-count-unit"><strong id="launchSeconds">--</strong><span>SECONDS</span></div>
-          </div>
-          <p class="play-count-foot" id="launchCountdownMessage">Counting down to 20 March 2027. The official listing will be shared here once it is live.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="data-trust-section" id="data-safety" aria-labelledby="dataTrustTitle">
-      <div class="data-trust-inner">
-        <div class="section-heading data-trust-heading">
-          <div class="eyebrow">YOUR RECORDS. YOUR CONTROL.</div>
-          <h2 id="dataTrustTitle">A clearer way to keep your <span>business data.</span></h2>
-          <p>ApnaKhata is designed around local-first khata records, with backup choices kept in your hands.</p>
-        </div>
-        <div class="data-trust-grid">
-          <article class="data-trust-card">
-            <span class="data-trust-icon trust-blue" aria-hidden="true">⌂</span>
-            <span class="data-trust-step">01 / ON YOUR DEVICE</span>
-            <h3>Local-first records</h3>
-            <p>Customer details and khata transactions are stored locally on the phone you use. They are not automatically synced to a cloud account.</p>
-          </article>
-          <article class="data-trust-card">
-            <span class="data-trust-icon trust-green" aria-hidden="true">✓</span>
-            <span class="data-trust-step">02 / NO OTP ACCOUNT</span>
-            <h3>Use without cloud sign-in</h3>
-            <p>The khata workflow does not require an OTP-based cloud account. Your records remain available in the app on your device.</p>
-          </article>
-          <article class="data-trust-card">
-            <span class="data-trust-icon trust-purple" aria-hidden="true">⇧</span>
-            <span class="data-trust-step">03 / YOUR BACKUP</span>
-            <h3>You choose where to keep it</h3>
-            <p>Create a backup file and store or transfer it where you choose. Keep it private because it can contain customer and business information.</p>
-          </article>
-          <article class="data-trust-card">
-            <span class="data-trust-icon trust-orange" aria-hidden="true">↻</span>
-            <span class="data-trust-step">04 / HONEST BY DESIGN</span>
-            <h3>Clear about internet use</h3>
-            <p>Some separate functions, such as checking for app updates, may use the internet. Local khata records are not automatically cloud-synced.</p>
-          </article>
-        </div>
-        <div class="data-trust-note">
-          <span class="data-note-icon" aria-hidden="true">i</span>
-          <p><strong>Good to know:</strong> Local storage is not a guarantee against every risk. Keep your phone locked and updated, protect backup files, and make regular backups. Anyone with access to an unlocked or compromised device may be able to access its data.</p>
-        </div>
-        <a class="data-trust-link" href="privacy-security.html">Explore how ApnaKhata handles privacy and security <span aria-hidden="true">→</span></a>
-      </div>
-    </section>
-
-    <section class="faq-section" id="faq" aria-labelledby="faqTitle">
-      <div class="faq-inner">
-        <div class="section-heading faq-heading">
-          <div class="eyebrow">GOOD TO KNOW</div>
-          <h2 id="faqTitle">Questions? <span>We've got answers.</span></h2>
-          <p>Quick, clear answers about using ApnaKhata and keeping your khata records in your control.</p>
-        </div>
-        <div class="faq-list">
-          <details class="faq-item"><summary><span>Where is my customer and khata data stored?</span><i aria-hidden="true">+</i></summary><div class="faq-answer"><p>ApnaKhata is designed to store customer details and transaction records locally on the phone where you use the app. Khata records are not automatically synced to a cloud account.</p></div></details>
-          <details class="faq-item"><summary><span>Do I need an OTP or online account to use ApnaKhata?</span><i aria-hidden="true">+</i></summary><div class="faq-answer"><p>No OTP-based cloud account is required for the khata workflow. Your records are kept in the app's local storage on your device.</p></div></details>
-          <details class="faq-item"><summary><span>How can I back up or move my records?</span><i aria-hidden="true">+</i></summary><div class="faq-answer"><p>You can create a backup file and keep it in a location you choose. To move records to another phone, securely transfer the backup and use the app's restore process. Keep the file private because it may contain business and customer information.</p></div></details>
-          <details class="faq-item"><summary><span>What happens if I lose or change my phone?</span><i aria-hidden="true">+</i></summary><div class="faq-answer"><p>Local records on the old phone may not be available on a new device unless you have a usable backup. Create backups regularly and store them somewhere secure that you can access later.</p></div></details>
-          <details class="faq-item"><summary><span>Does ApnaKhata ever use the internet?</span><i aria-hidden="true">+</i></summary><div class="faq-answer"><p>Some separate functions, such as checking for app updates, may use an internet connection. That is different from automatically uploading your khata records to a cloud account.</p></div></details>
-          <details class="faq-item"><summary><span>Does local storage mean my data can never be exposed?</span><i aria-hidden="true">+</i></summary><div class="faq-answer"><p>No app can promise zero risk. Someone with access to an unlocked or compromised phone, or to a backup file you have shared, may be able to access its contents. Protect your phone and keep backup files secure.</p></div></details>
-        </div>
-        <p class="faq-more">Still need help? <a href="contact.html">Contact ApnaKhata Support ↗</a></p>
-      </div>
-    </section>
-
-    <section class="closing-section">
+<section class="closing-section">
       <div class="closing-glow"></div>
       <div class="closing-content">
         <img class="closing-mark" src="assets/apnakhata-icon.svg" alt="ApnaKhata app icon" width="45" height="45">
