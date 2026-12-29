@@ -22,7 +22,20 @@
     .faq-more a:hover{text-decoration:underline}
     @media(max-width:650px){.faq-section{padding:66px 18px 70px}.faq-heading{margin-bottom:25px}.faq-item summary{padding:16px;font-size:11px;gap:12px}.faq-answer{padding:0 16px 16px}.faq-answer p{font-size:10px}}
 
-</style></head><body><header class="page-top"><a class="page-brand" href="index.html"><img src="assets/apnakhata-icon.svg" alt="">ApnaKhata</a><a class="page-back" href="index.html#explore">← Back to Explore</a></header><main><section class="faq-section" id="faq-page" aria-labelledby="faqTitle">
+
+    /* Smooth cross-page navigation where the browser supports View Transitions. */
+    @view-transition { navigation: auto; }
+    ::view-transition-old(root) { animation: apna-page-out .22s ease both; }
+    ::view-transition-new(root) { animation: apna-page-in .38s cubic-bezier(.2,.75,.25,1) both; }
+    @keyframes apna-page-out { to { opacity: 0; transform: translateY(-7px) scale(.995); } }
+    @keyframes apna-page-in { from { opacity: 0; transform: translateY(12px) scale(.992); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    .explore-card:active { transform: translateY(-1px) scale(.985); }
+    @media (prefers-reduced-motion: reduce) {
+      ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; }
+      .explore-card:active { transform: none; }
+    }
+
+  </style></head><body><header class="page-top"><a class="page-brand" href="index.html"><img src="assets/apnakhata-icon.svg" alt="">ApnaKhata</a><a class="page-back" href="index.html#explore">← Back to Explore</a></header><main><section class="faq-section" id="faq-page" aria-labelledby="faqTitle">
       <div class="faq-inner">
         <div class="section-heading faq-heading">
           <div class="eyebrow">GOOD TO KNOW</div>
