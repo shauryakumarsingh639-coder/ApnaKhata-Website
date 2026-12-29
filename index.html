@@ -21,6 +21,11 @@
     .download-status{display:flex;align-items:center;gap:12px;max-width:510px;margin:25px 0 22px;padding:15px 16px;border:1px solid #d9e6f7;border-radius:15px;background:#ffffffc9;box-shadow:0 12px 32px #174a8510}.download-status-dot{width:10px;height:10px;flex:0 0 10px;border-radius:50%;background:#e5a23b;box-shadow:0 0 0 5px #e5a23b1c}.download-status>span:nth-child(2){display:grid;gap:4px;flex:1}.download-status b{color:#1a3458;font:800 12px Manrope}.download-status small{color:#8493a8;font-size:10px;line-height:1.5}.download-status em{padding:6px 8px;border-radius:7px;background:#fff4df;color:#a86a13;font-size:8px;font-style:normal;font-weight:800;letter-spacing:.5px;white-space:nowrap}
     .download-support-button{display:inline-flex}.download-art{position:relative;display:grid;place-items:center;min-height:340px}.download-art-orbit{position:absolute;width:280px;height:280px;border:1px solid #b9d3f4;border-radius:50%;box-shadow:0 0 0 30px #dceaff55,0 0 0 60px #e7f1ff80}.download-app-tile{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;width:235px;padding:30px 20px 25px;border:1px solid #fff;border-radius:27px;background:linear-gradient(155deg,#fff,#f1f6ff);box-shadow:0 24px 65px #174a8524,inset 0 1px 0 #fff}.download-app-tile img{width:74px;height:74px;filter:drop-shadow(0 9px 14px #176be426)}.download-app-tile b{color:#152d52;font:800 20px Manrope}.download-app-tile>span{color:#8494aa;font-size:10px}.download-app-tile i{margin-top:7px;padding:7px 10px;border-radius:20px;background:#eaf2ff;color:#3275c6;font-size:9px;font-style:normal;font-weight:700}.download-float{position:absolute;z-index:2;padding:10px 13px;border:1px solid #fff;border-radius:12px;background:#ffffffeb;box-shadow:0 10px 28px #174a8518;color:#35577f;font-size:10px;font-weight:700}.download-float-top{top:35px;right:0}.download-float-bottom{bottom:35px;left:0}.download-glow{position:absolute;z-index:-1;width:260px;height:260px;border-radius:50%;filter:blur(2px);background:#bcd8ff55}.download-glow-one{top:-130px;left:-100px}.download-glow-two{right:-110px;bottom:-150px;background:#b5e9f455}
     @media(max-width:760px){.download-section{padding:66px 20px}.download-inner{grid-template-columns:minmax(0,1fr);gap:25px}.download-copy h2{font-size:clamp(34px,9vw,46px);letter-spacing:-1.5px}.download-copy>p{font-size:13px}.download-art{min-height:285px}.download-art-orbit{width:220px;height:220px;box-shadow:0 0 0 22px #dceaff55,0 0 0 44px #e7f1ff80}.download-app-tile{width:205px;padding:24px 16px 20px}.download-float-top{top:20px;right:2px}.download-float-bottom{bottom:20px;left:0}.download-status{gap:9px;padding:12px}.download-status small{font-size:9px}.download-status em{font-size:7px}}
+
+    .home-updates{padding:35px 24px;background:linear-gradient(100deg,#f2f7ff,#fff);border-top:1px solid #e5edf8;border-bottom:1px solid #e5edf8}
+    .home-updates-inner{max-width:1080px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .home-updates-copy .eyebrow{margin-bottom:7px}.home-updates-copy h2{margin:0;color:#153153;font:800 23px Manrope,sans-serif;letter-spacing:-.6px}.home-updates-copy h2 span{color:#2676ce}.home-updates-copy p{margin:7px 0 0;color:#71839b;font-size:12px;line-height:1.7}
+    @media(max-width:620px){.home-updates{padding:27px 18px}.home-updates-inner{align-items:flex-start;flex-direction:column;gap:16px}.home-updates-copy h2{font-size:21px}.home-updates-inner>.button{width:100%;justify-content:center}}
   </style>
 
 </head>
@@ -33,6 +38,7 @@
       <a class="active" href="#home">Home</a>
       <a href="#features">Features</a>
       <a href="#how-it-works">How it works</a>
+      <a href="updates.html">What's New</a>
       <a href="contact.html">Support</a>
     </nav>
     <a class="header-cta" href="#download">Download app <span aria-hidden="true">↗</span></a>
@@ -124,6 +130,14 @@
       </div>
     </section>
 
+
+    <section class="home-updates" aria-labelledby="homeUpdatesTitle">
+      <div class="home-updates-inner">
+        <div class="home-updates-copy"><div class="eyebrow">LATEST APP RELEASE</div><h2 id="homeUpdatesTitle">ApnaKhata <span>v1.0.5</span></h2><p>Explore the latest dashboard, navigation and backup improvements in our newest Android release.</p></div>
+        <a class="button button-primary" href="updates.html">See what's new <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
     <section class="download-section" id="download" aria-labelledby="downloadTitle">
       <div class="download-glow download-glow-one"></div><div class="download-glow download-glow-two"></div>
       <div class="download-inner">
@@ -182,7 +196,7 @@
     <div class="footer-main">
       <a class="brand footer-brand" href="index.html"><img class="brand-mark" src="assets/apnakhata-icon.svg" alt="" width="37" height="37"><span>ApnaKhata</span></a>
       <p>Your Khata. Your Control.</p>
-      <div class="footer-links"><a href="index.html#features">Features</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="contact.html">Contact &amp; Support</a></div>
+      <div class="footer-links"><a href="index.html#features">Features</a><a href="updates.html">What's New</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="contact.html">Contact &amp; Support</a></div>
     </div>
     <div class="footer-bottom"><span>© <span id="year">2026</span> ApnaKhata. All rights reserved.</span><span>Made to keep your khata clear.</span></div>
   </footer>
