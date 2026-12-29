@@ -99,6 +99,28 @@
     @keyframes privacy-cta-ring{0%{opacity:.8;transform:scale(.985)}100%{opacity:0;transform:scale(1.035)}}
     @media(max-width:760px){.privacy-discover-cta{grid-template-columns:36px minmax(0,1fr);gap:10px;padding:14px}.privacy-cta-icon{width:36px;height:36px}.privacy-discover-cta b{font-size:11px}.privacy-discover-cta small{font-size:9px}.privacy-discover-cta>strong{font-size:9px}}
     @media(prefers-reduced-motion:reduce){.privacy-phone,.privacy-shield,.privacy-device-chip,.privacy-discover-cta:after{animation:none!important}.privacy-discover-cta{transition:none}}
+
+    .faq-section{position:relative;overflow:hidden;padding:92px 24px 96px;background:linear-gradient(180deg,#f7faff 0%,#edf5ff 100%)}
+    .faq-section:before{content:"";position:absolute;width:430px;height:430px;right:-220px;top:40px;border-radius:50%;background:#c9e2ff66;filter:blur(8px);pointer-events:none}
+    .faq-inner{position:relative;max-width:900px;margin:0 auto}
+    .faq-heading{margin-bottom:34px}
+    .faq-heading h2 span{color:#2876cf}
+    .faq-list{display:grid;gap:12px}
+    .faq-item{overflow:hidden;border:1px solid #dce8f7;border-radius:16px;background:#ffffffd9;box-shadow:0 8px 24px #174a8509;transition:border-color .22s ease,box-shadow .22s ease,transform .22s ease}
+    .faq-item:hover{border-color:#a9c9ed;box-shadow:0 12px 28px #174a8514;transform:translateY(-1px)}
+    .faq-item[open]{border-color:#8db9eb;box-shadow:0 14px 32px #176be417}
+    .faq-item summary{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:19px 21px;cursor:pointer;list-style:none;color:#193b60;font:800 13px Manrope, sans-serif}
+    .faq-item summary::-webkit-details-marker{display:none}
+    .faq-item summary:focus-visible{outline:3px solid #6aa8eb;outline-offset:-4px;border-radius:14px}
+    .faq-item summary i{display:grid;place-items:center;flex:0 0 27px;width:27px;height:27px;border-radius:9px;background:#eaf3ff;color:#176be4;font-style:normal;font-size:19px;transition:transform .2s ease,background .2s ease}
+    .faq-item[open] summary i{transform:rotate(45deg);background:#dcecff}
+    .faq-answer{padding:0 21px 18px}
+    .faq-answer p{max-width:760px;margin:0;color:#6b7f98;font-size:11px;line-height:1.85}
+    .faq-more{margin:25px 0 0;text-align:center;color:#75869c;font-size:11px}
+    .faq-more a{color:#176be4;font-weight:900;text-decoration:none}
+    .faq-more a:hover{text-decoration:underline}
+    @media(max-width:650px){.faq-section{padding:66px 18px 70px}.faq-heading{margin-bottom:25px}.faq-item summary{padding:16px;font-size:11px;gap:12px}.faq-answer{padding:0 16px 16px}.faq-answer p{font-size:10px}}
+    @media(prefers-reduced-motion:reduce){.faq-item,.faq-item summary i{transition:none}}
 </style>
 
 </head>
@@ -110,7 +132,7 @@
     <nav class="main-nav" aria-label="Main navigation">
       <a class="active" href="#home">Home</a>
       <a href="#features">Features</a>
-      <a href="#how-it-works">How it works</a>
+      <a href="#how-it-works">How it works</a>\n      <a href="#faq">FAQs</a>
       <a href="updates.html">What's New</a>
       <a href="contact.html">Support</a>
     </nav>
@@ -259,6 +281,25 @@
           </div>
           <p class="play-count-foot" id="launchCountdownMessage">Counting down to 20 March 2027. The official listing will be shared here once it is live.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq" aria-labelledby="faqTitle">
+      <div class="faq-inner">
+        <div class="section-heading faq-heading">
+          <div class="eyebrow">GOOD TO KNOW</div>
+          <h2 id="faqTitle">Questions? <span>We've got answers.</span></h2>
+          <p>Quick, clear answers about using ApnaKhata and keeping your khata records in your control.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary><span>Where is my customer and khata data stored?</span><i aria-hidden="true">+</i></summary><div class="faq-answer"><p>ApnaKhata is designed to store customer details and transaction records locally on the phone where you use the app. Khata records are not automatically synced to a cloud account.</p></div></details>
+          <details class="faq-item"><summary><span>Do I need an OTP or online account to use ApnaKhata?</span><i aria-hidden="true">+</i></summary><div class="faq-answer"><p>No OTP-based cloud account is required for the khata workflow. Your records are kept in the app's local storage on your device.</p></div></details>
+          <details class="faq-item"><summary><span>How can I back up or move my records?</span><i aria-hidden="true">+</i></summary><div class="faq-answer"><p>You can create a backup file and keep it in a location you choose. To move records to another phone, securely transfer the backup and use the app's restore process. Keep the file private because it may contain business and customer information.</p></div></details>
+          <details class="faq-item"><summary><span>What happens if I lose or change my phone?</span><i aria-hidden="true">+</i></summary><div class="faq-answer"><p>Local records on the old phone may not be available on a new device unless you have a usable backup. Create backups regularly and store them somewhere secure that you can access later.</p></div></details>
+          <details class="faq-item"><summary><span>Does ApnaKhata ever use the internet?</span><i aria-hidden="true">+</i></summary><div class="faq-answer"><p>Some separate functions, such as checking for app updates, may use an internet connection. That is different from automatically uploading your khata records to a cloud account.</p></div></details>
+          <details class="faq-item"><summary><span>Does local storage mean my data can never be exposed?</span><i aria-hidden="true">+</i></summary><div class="faq-answer"><p>No app can promise zero risk. Someone with access to an unlocked or compromised phone, or to a backup file you have shared, may be able to access its contents. Protect your phone and keep backup files secure.</p></div></details>
+        </div>
+        <p class="faq-more">Still need help? <a href="contact.html">Contact ApnaKhata Support ↗</a></p>
       </div>
     </section>
 
