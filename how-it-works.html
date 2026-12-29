@@ -1,7 +1,20 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#071b43"><meta name="description" content="See the simple everyday workflow for managing customers, credit, payments and backups."><title>How ApnaKhata Works — ApnaKhata</title><link rel="icon" href="assets/apnakhata-icon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=10"><style>
 .page-top{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:17px max(20px,calc((100vw - 1080px)/2));background:#fff;border-bottom:1px solid #e4edf8}.page-brand{display:flex;align-items:center;gap:9px;color:#18385e;text-decoration:none;font:800 15px Manrope}.page-brand img{width:34px;height:34px}.page-back{padding:10px 14px;border:1px solid #d6e5f7;border-radius:11px;background:#f4f8ff;color:#246dc1;text-decoration:none;font-size:10px;font-weight:800}.page-bottom{max-width:1080px;margin:0 auto;padding:0 22px 45px}.page-bottom a{color:#176be4;font-size:11px;font-weight:800;text-decoration:none}@media(max-width:600px){.page-top{padding:13px 16px}}
-</style></head><body><header class="page-top"><a class="page-brand" href="index.html"><img src="assets/apnakhata-icon.svg" alt="">ApnaKhata</a><a class="page-back" href="index.html#explore">← Back to Explore</a></header><main><section class="how-section" id="how-it-works-page">
+
+    /* Smooth cross-page navigation where the browser supports View Transitions. */
+    @view-transition { navigation: auto; }
+    ::view-transition-old(root) { animation: apna-page-out .22s ease both; }
+    ::view-transition-new(root) { animation: apna-page-in .38s cubic-bezier(.2,.75,.25,1) both; }
+    @keyframes apna-page-out { to { opacity: 0; transform: translateY(-7px) scale(.995); } }
+    @keyframes apna-page-in { from { opacity: 0; transform: translateY(12px) scale(.992); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    .explore-card:active { transform: translateY(-1px) scale(.985); }
+    @media (prefers-reduced-motion: reduce) {
+      ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; }
+      .explore-card:active { transform: none; }
+    }
+
+  </style></head><body><header class="page-top"><a class="page-brand" href="index.html"><img src="assets/apnakhata-icon.svg" alt="">ApnaKhata</a><a class="page-back" href="index.html#explore">← Back to Explore</a></header><main><section class="how-section" id="how-it-works-page">
       <div class="how-inner">
         <div class="how-copy">
           <div class="eyebrow">SIMPLE FROM THE START</div>
