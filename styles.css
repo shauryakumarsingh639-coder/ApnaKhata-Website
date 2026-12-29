@@ -369,7 +369,7 @@ body {
 .menu-toggle.is-open span:first-child{transform:translateY(7px) rotate(45deg)}
 .menu-toggle.is-open span:nth-child(2){opacity:0;width:0}
 .menu-toggle.is-open span:last-child{transform:translateY(-7px) rotate(-45deg)}
-.mobile-menu{position:absolute;z-index:31;top:calc(100% + 10px);right:18px;width:min(285px,calc(100vw - 36px));padding:10px;border:1px solid rgba(255,255,255,.98);border-radius:21px;background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(239,246,255,.97));box-shadow:0 24px 60px rgba(22,67,125,.22),0 5px 16px rgba(22,67,125,.08),inset 0 1px 0 #fff;backdrop-filter:blur(30px) saturate(145%);-webkit-backdrop-filter:blur(30px) saturate(145%);transform-origin:top right;animation:glass-menu-in .22s cubic-bezier(.2,.8,.2,1)}
+.mobile-menu{position:absolute;z-index:31;top:calc(100% + 10px);right:18px;width:min(285px,calc(100vw - 36px));padding:10px;border:1px solid #d8e6f7;border-radius:21px;background:#f7faff;box-shadow:0 24px 60px rgba(22,67,125,.24),0 5px 16px rgba(22,67,125,.09),inset 0 1px 0 #fff;transform-origin:top right;animation:glass-menu-in .22s cubic-bezier(.2,.8,.2,1)}
 .mobile-menu[hidden]{display:none}
 .mobile-menu a{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:12px 13px;border-radius:12px;color:#315477;font-size:12px;font-weight:800;transition:background .18s ease,color .18s ease,transform .18s ease}
 .mobile-menu a+a{margin-top:2px}
