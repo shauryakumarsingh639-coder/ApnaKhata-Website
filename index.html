@@ -151,7 +151,34 @@
 
   </style>
 
-</head>
+
+  <style id="visitor-journey-styles">
+    .visitor-journey{position:relative;isolation:isolate;overflow:hidden;padding:76px 24px 78px;background:linear-gradient(145deg,#f7faff 0%,#edf5ff 55%,#f8fbff 100%);border-top:1px solid #e3edf9;border-bottom:1px solid #e3edf9}
+    .visitor-journey:before{content:"";position:absolute;z-index:-1;width:390px;height:390px;top:-250px;right:-120px;border-radius:50%;background:#c8e1ff88;filter:blur(12px);pointer-events:none}
+    .visitor-journey-inner{max-width:1080px;margin:0 auto}
+    .visitor-journey-heading{max-width:680px;margin:0 auto 34px;text-align:center}
+    .visitor-journey-kicker{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #c9dcf4;border-radius:30px;background:#ffffffc9;color:#3975b8;font-size:9px;font-weight:900;letter-spacing:1.1px}
+    .visitor-journey-kicker span{width:7px;height:7px;border-radius:50%;background:#22a5b8;box-shadow:0 0 0 4px #22a5b81c}
+    .visitor-journey-heading h2{margin:15px 0 10px;color:#10264a;font:800 clamp(30px,4vw,43px)/1.15 Manrope,sans-serif;letter-spacing:-1.6px}
+    .visitor-journey-heading h2 span{background:linear-gradient(100deg,#176be4,#20a8bd);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .visitor-journey-heading>p{max-width:550px;margin:0 auto;color:#71839b;font-size:12px;line-height:1.8}
+    .visitor-journey-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:13px}
+    .visitor-journey-card{position:relative;grid-column:span 2;display:flex;min-width:0;flex-direction:column;align-items:flex-start;padding:20px 19px 18px;border:1px solid #dce8f7;border-radius:17px;background:linear-gradient(150deg,#fff,#f9fbff);box-shadow:0 9px 26px #174a8509; color:inherit;text-decoration:none;transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease}
+    .visitor-journey-card:nth-child(4){grid-column:2/span 2}.visitor-journey-card:nth-child(5){grid-column:4/span 2}
+    .visitor-journey-card:hover{transform:translateY(-4px);border-color:#a9c9ed;box-shadow:0 16px 34px #174a8515}
+    .visitor-journey-number{position:absolute;top:18px;right:18px;color:#a0b1c6;font:800 10px Manrope;letter-spacing:.7px}
+    .visitor-journey-icon{display:grid;place-items:center;width:39px;height:39px;margin-bottom:15px;border-radius:12px;font-size:19px;font-weight:800}
+    .journey-blue{background:#e8f2ff;color:#176be4}.journey-cyan{background:#e5f8fb;color:#1595aa}.journey-purple{background:#f0ecff;color:#805bd9}.journey-green{background:#e8f8f0;color:#15966b}.journey-orange{background:#fff2e6;color:#d47a32}
+    .visitor-journey-card h3{margin:0 0 8px;color:#193657;font:800 13px/1.4 Manrope,sans-serif}
+    .visitor-journey-card>p{flex:1;margin:0;color:#71829a;font-size:10px;line-height:1.8}
+    .visitor-journey-link{display:flex;align-items:center;gap:7px;margin-top:15px;color:#176be4;font-size:9px;font-weight:900}
+    .visitor-journey-link b{font-size:13px;transition:transform .2s ease}.visitor-journey-card:hover .visitor-journey-link b{transform:translate(2px,-2px)}
+    .visitor-journey-foot{display:flex;align-items:center;justify-content:center;gap:8px;margin:22px 0 0;color:#8292a7;font-size:10px;text-align:center}.visitor-journey-foot span{display:grid;place-items:center;width:19px;height:19px;border-radius:50%;background:#e5f7ee;color:#15966b;font-weight:900}
+    @media(max-width:760px){.visitor-journey{padding:62px 18px 65px}.visitor-journey-heading{margin-bottom:25px}.visitor-journey-heading h2{font-size:clamp(29px,8vw,38px);letter-spacing:-1px}.visitor-journey-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.visitor-journey-card,.visitor-journey-card:nth-child(4),.visitor-journey-card:nth-child(5){grid-column:auto;padding:16px 14px;border-radius:15px}.visitor-journey-card:last-child{grid-column:1/-1}.visitor-journey-card h3{font-size:11px}.visitor-journey-card>p{font-size:9px;line-height:1.7}.visitor-journey-link{font-size:8px}}
+    @media(max-width:390px){.visitor-journey-grid{grid-template-columns:1fr}.visitor-journey-card:last-child{grid-column:auto}.visitor-journey-card{padding:17px}}
+    @media(prefers-reduced-motion:reduce){.visitor-journey-card,.visitor-journey-link b{transition:none}}
+  </style>
+\n</head>
 <body>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="ApnaKhata home">
@@ -226,6 +253,45 @@
         <div class="float-card float-card-bottom glass-panel"><span class="float-icon green-icon">✓</span><span><b>Stay organised</b><small>Your records, in one place</small></span></div>
       </div>
       <div class="hero-bottom-fade"></div>
+    </section>
+
+
+    <section class="visitor-journey" id="visitor-30-seconds" aria-labelledby="visitorJourneyTitle">
+      <div class="visitor-journey-inner">
+        <div class="visitor-journey-heading">
+          <span class="visitor-journey-kicker"><span></span> NEW TO APNAKHATA? START HERE</span>
+          <h2 id="visitorJourneyTitle">Understand ApnaKhata<br><span>in just 30 seconds.</span></h2>
+          <p>Five quick answers to help you understand what the app does, how it helps and where to go next.</p>
+        </div>
+        <div class="visitor-journey-grid">
+          <a class="visitor-journey-card" href="how-it-works.html">
+            <span class="visitor-journey-number">01</span><span class="visitor-journey-icon journey-blue" aria-hidden="true">▣</span>
+            <h3>What is ApnaKhata?</h3><p>A digital khata companion that helps shopkeepers organise customer accounts, credit and payments in one place.</p>
+            <span class="visitor-journey-link">See how it works <b aria-hidden="true">↗</b></span>
+          </a>
+          <a class="visitor-journey-card" href="how-it-works.html">
+            <span class="visitor-journey-number">02</span><span class="visitor-journey-icon journey-cyan" aria-hidden="true">≋</span>
+            <h3>What problem does it solve?</h3><p>It brings everyday account records together, making customer balances and transaction history easier to review.</p>
+            <span class="visitor-journey-link">Explore the workflow <b aria-hidden="true">↗</b></span>
+          </a>
+          <a class="visitor-journey-card" href="#features">
+            <span class="visitor-journey-number">03</span><span class="visitor-journey-icon journey-purple" aria-hidden="true">✣</span>
+            <h3>What can I do with it?</h3><p>Manage customers, record credit and payments, review pending dues, check reports and create backups.</p>
+            <span class="visitor-journey-link">Explore app features <b aria-hidden="true">↗</b></span>
+          </a>
+          <a class="visitor-journey-card" href="privacy-security.html">
+            <span class="visitor-journey-number">04</span><span class="visitor-journey-icon journey-green" aria-hidden="true">⌑</span>
+            <h3>How are my records handled?</h3><p>Khata records are stored on your device. You control when to create and restore a backup; protect your device and backup files.</p>
+            <span class="visitor-journey-link">Understand privacy &amp; security <b aria-hidden="true">↗</b></span>
+          </a>
+          <a class="visitor-journey-card visitor-journey-download" href="#play-store">
+            <span class="visitor-journey-number">05</span><span class="visitor-journey-icon journey-orange" aria-hidden="true">↓</span>
+            <h3>How can I get the app?</h3><p>ApnaKhata is preparing for its planned Google Play launch on 20 March 2027. The official listing link will appear here after publication.</p>
+            <span class="visitor-journey-link">View launch countdown <b aria-hidden="true">↗</b></span>
+          </a>
+        </div>
+        <p class="visitor-journey-foot"><span aria-hidden="true">✓</span> Need more detail? Every card takes you to the relevant guide or section.</p>
+      </div>
     </section>
 
     <section class="trust-strip" aria-label="ApnaKhata highlights">
