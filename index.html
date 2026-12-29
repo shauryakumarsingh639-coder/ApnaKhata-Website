@@ -72,7 +72,34 @@
     .privacy-home-note{margin-top:17px;color:#8b99ab;font-size:9px;line-height:1.65}
     @media(max-width:760px){.privacy-home{padding:66px 19px}.privacy-home-inner{grid-template-columns:minmax(0,1fr);gap:24px}.privacy-home-copy h2{font-size:clamp(34px,9vw,46px);letter-spacing:-1.5px}.privacy-home-copy>p{font-size:12px}.privacy-home-points{gap:9px}.privacy-home-point{padding:11px;gap:8px}.privacy-home-point small{font-size:8px}.privacy-home-visual{min-height:305px}.privacy-home-orbit{width:230px;height:230px;box-shadow:0 0 0 19px #dceaff55,0 0 0 38px #e7f1ff80}.privacy-phone{width:185px}.privacy-chip-one{right:0;top:25px}.privacy-chip-two{left:0;bottom:25px}}
     @media(max-width:390px){.privacy-home-points{grid-template-columns:1fr}.privacy-home-visual{min-height:285px}}
-  </style>
+  
+    .privacy-home{background:radial-gradient(circle at 12% 20%,#cfe4ff 0,transparent 30%),linear-gradient(135deg,#e7f1ff 0%,#f8fbff 48%,#e2efff 100%)}
+    .privacy-home:before{content:"";position:absolute;z-index:-1;inset:12px;border:1px solid #ffffffa8;border-radius:26px;pointer-events:none}
+    .privacy-home-copy>.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #a9c9f0;border-radius:30px;background:#ffffffb8;color:#1765c4;font-size:9px;font-weight:900;letter-spacing:1.25px;box-shadow:0 8px 22px #2869ad12}
+    .privacy-home-copy>.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:#1e9bdb;box-shadow:0 0 0 5px #1e9bdb1c,0 0 14px #1e9bdb}
+    .privacy-home-copy h2{max-width:560px}
+    .privacy-home-visual{filter:drop-shadow(0 15px 28px #2367ad12)}
+    .privacy-phone{animation:privacy-float 5s ease-in-out infinite}
+    .privacy-shield{animation:privacy-glow 3s ease-in-out infinite}
+    .privacy-device-chip{animation:privacy-chip-float 4.5s ease-in-out infinite}
+    .privacy-chip-two{animation-delay:-2.2s}
+    .privacy-discover-cta{position:relative;display:grid;grid-template-columns:42px minmax(0,1fr);align-items:center;gap:12px;margin-top:24px;padding:16px 17px;border:1px solid #83b7f0;border-radius:17px;background:linear-gradient(110deg,#ffffff,#edf6ff);box-shadow:0 13px 30px #176be41c,0 0 0 4px #d9eaff80;color:#173b68;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+    .privacy-discover-cta:after{content:"";position:absolute;inset:-4px;border:1px solid #3c91e833;border-radius:20px;animation:privacy-cta-ring 2.8s ease-out infinite;pointer-events:none}
+    .privacy-discover-cta:hover{transform:translateY(-3px);border-color:#438fe2;box-shadow:0 18px 38px #176be42b,0 0 0 5px #d9eaff}
+    .privacy-cta-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#176be4,#19a7bf);color:white;font-size:20px;box-shadow:0 8px 18px #176be43d}
+    .privacy-discover-cta>span:nth-child(2){display:grid;gap:5px}
+    .privacy-discover-cta b{font:800 12px Manrope;color:#15375f}
+    .privacy-discover-cta small{font-size:10px;line-height:1.55;color:#6f829d}
+    .privacy-discover-cta>strong{grid-column:2;display:flex;align-items:center;gap:6px;color:#176be4;font-size:10px;font-weight:900}
+    .privacy-discover-cta>strong i{font-style:normal;font-size:14px;transition:transform .2s}
+    .privacy-discover-cta:hover>strong i{transform:translate(3px,-2px)}
+    @keyframes privacy-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+    @keyframes privacy-glow{0%,100%{box-shadow:0 0 25px #2c91f833}50%{box-shadow:0 0 42px #2c91f877}}
+    @keyframes privacy-chip-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    @keyframes privacy-cta-ring{0%{opacity:.8;transform:scale(.985)}100%{opacity:0;transform:scale(1.035)}}
+    @media(max-width:760px){.privacy-discover-cta{grid-template-columns:36px minmax(0,1fr);gap:10px;padding:14px}.privacy-cta-icon{width:36px;height:36px}.privacy-discover-cta b{font-size:11px}.privacy-discover-cta small{font-size:9px}.privacy-discover-cta>strong{font-size:9px}}
+    @media(prefers-reduced-motion:reduce){.privacy-phone,.privacy-shield,.privacy-device-chip,.privacy-discover-cta:after{animation:none!important}.privacy-discover-cta{transition:none}}
+</style>
 
 </head>
 <body>
@@ -189,7 +216,8 @@
             <div class="privacy-home-point"><i>↗</i><span><b>Backup on your terms</b><small>You choose when and where to create or restore a backup file.</small></span></div>
             <div class="privacy-home-point"><i>▣</i><span><b>You stay in control</b><small>Keep your backup file private and share it only when you choose.</small></span></div>
           </div>
-          <p class="privacy-home-note">Privacy note: Local storage reduces routine cloud exposure, but it cannot guarantee that a device or manually shared backup is completely risk-free. Keep your phone and backup files secure.</p>
+          <a class="privacy-discover-cta" href="privacy-security.html"><span class="privacy-cta-icon">✦</span><span><b>Curious how ApnaKhata protects your khata?</b><small>Explore the privacy approach and see how the storage models compare.</small></span><strong>Discover how it works <i>↗</i></strong></a>
+          <p class="privacy-home-note">Your records are designed to stay on your device. Local storage reduces routine cloud exposure, but device security and backup handling still matter.</p>
         </div>
         <div class="privacy-home-visual" aria-label="Illustration showing khata records protected on your phone">
           <div class="privacy-home-orbit"></div>
