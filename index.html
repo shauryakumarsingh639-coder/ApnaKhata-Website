@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=10">  <style id="download-layout-fix">
+  <link rel="stylesheet" href="styles.css?v=11">  <style id="download-layout-fix">
     .download-section{position:relative;isolation:isolate;overflow:hidden;padding:92px 28px;background:linear-gradient(135deg,#edf5ff 0%,#f8fbff 52%,#e9f2ff 100%);border-top:1px solid #e1ebf8;border-bottom:1px solid #e1ebf8}
     .download-inner{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(280px,.85fr);align-items:center;gap:64px;max-width:1120px;margin:auto}
     .download-copy{max-width:570px}.download-copy h2{margin:15px 0 17px;color:#10264a;font:800 clamp(34px,4.2vw,53px)/1.12 Manrope,sans-serif;letter-spacing:-2px}.download-copy h2 span{background:linear-gradient(100deg,#176be4,#22a8c1);-webkit-background-clip:text;background-clip:text;color:transparent}.download-copy>p{max-width:520px;margin:0;color:#70819a;font-size:15px;line-height:1.85}
@@ -135,6 +135,19 @@
     @media(max-width:760px){.explore-hub{padding:54px 18px 60px}.explore-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.explore-card{gap:9px;padding:13px 11px}.explore-icon{flex-basis:34px;width:34px;height:34px;border-radius:10px;font-size:16px}.explore-card b{font-size:10px}.explore-card small{font-size:8px}}
     @media(max-width:390px){.explore-grid{grid-template-columns:1fr}.explore-card{padding:13px}}
     @media(prefers-reduced-motion:reduce){.explore-card,.explore-card>i{transition:none}}
+
+  
+    /* Smooth cross-page navigation where the browser supports View Transitions. */
+    @view-transition { navigation: auto; }
+    ::view-transition-old(root) { animation: apna-page-out .22s ease both; }
+    ::view-transition-new(root) { animation: apna-page-in .38s cubic-bezier(.2,.75,.25,1) both; }
+    @keyframes apna-page-out { to { opacity: 0; transform: translateY(-7px) scale(.995); } }
+    @keyframes apna-page-in { from { opacity: 0; transform: translateY(12px) scale(.992); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    .explore-card:active { transform: translateY(-1px) scale(.985); }
+    @media (prefers-reduced-motion: reduce) {
+      ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; }
+      .explore-card:active { transform: none; }
+    }
 
   </style>
 
