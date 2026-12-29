@@ -14,7 +14,7 @@
     .faq-section:before{content:"";position:absolute;width:430px;height:430px;right:-220px;top:40px;border-radius:50%;background:#c9e2ff66;filter:blur(8px);pointer-events:none}
     .faq-inner{position:relative;max-width:900px;margin:0 auto}
     .faq-heading{margin-bottom:34px}
-    .faq-heading h2 span{color:#2876cf}
+    .faq-heading :is(h1,h2) span{color:#2876cf}
     .faq-list{display:grid;gap:12px}
     .faq-item{overflow:hidden;border:1px solid #dce8f7;border-radius:16px;background:#ffffffd9;box-shadow:0 8px 24px #174a8509;transition:border-color .22s ease,box-shadow .22s ease,transform .22s ease}
     .faq-item:hover{border-color:#a9c9ed;box-shadow:0 12px 28px #174a8514;transform:translateY(-1px)}
@@ -48,7 +48,7 @@
       <div class="faq-inner">
         <div class="section-heading faq-heading">
           <div class="eyebrow">GOOD TO KNOW</div>
-          <h2 id="faqTitle">Questions? <span>We've got answers.</span></h2>
+          <h1 id="faqTitle">Questions? <span>We've got answers.</span></h1>
           <p>Quick, clear answers about using ApnaKhata and keeping your khata records in your control.</p>
         </div>
         <div class="faq-list">
