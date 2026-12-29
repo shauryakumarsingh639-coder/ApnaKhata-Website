@@ -259,6 +259,103 @@
       .top-search-strip .site-search-hint{font-size:8px;line-height:1.5}
     }
   </style>
+
+  <style id="premium-integrated-search">
+    /* Keep website search visually inside the landing-page hero atmosphere. */
+    .top-search-strip{
+      position:relative;
+      z-index:8;
+      padding:18px 30px 0;
+      background:linear-gradient(180deg,#f8fbff 0%,#f7faff 100%);
+      border:0;
+    }
+    .top-search-strip .site-search{
+      width:min(100%,900px);
+      max-width:900px;
+      margin:0 auto;
+      text-align:left;
+    }
+    .top-search-strip .site-search-label{
+      margin:0 0 8px 5px;
+      color:#6f86a5;
+      font-size:9px;
+      font-weight:800;
+      letter-spacing:1.45px;
+    }
+    .top-search-strip .site-search-box{
+      min-height:56px;
+      gap:13px;
+      padding:6px 10px 6px 19px;
+      border:1px solid rgba(186,207,235,.78);
+      border-radius:18px;
+      background:rgba(255,255,255,.88);
+      box-shadow:0 9px 28px rgba(30,76,132,.075),inset 0 1px 0 rgba(255,255,255,.96);
+      backdrop-filter:blur(16px);
+      -webkit-backdrop-filter:blur(16px);
+      transition:border-color .22s ease,box-shadow .22s ease,transform .22s ease,background .22s ease;
+    }
+    .top-search-strip .site-search-box:hover{
+      border-color:#a9c7eb;
+      box-shadow:0 12px 32px rgba(30,76,132,.10),inset 0 1px 0 #fff;
+    }
+    .top-search-strip .site-search-box:focus-within{
+      transform:translateY(-1px);
+      border-color:#75a9e5;
+      background:#fff;
+      box-shadow:0 0 0 4px rgba(91,153,225,.11),0 14px 34px rgba(30,76,132,.12),inset 0 1px 0 #fff;
+    }
+    .top-search-strip .site-search-icon{
+      display:grid;
+      place-items:center;
+      width:24px;
+      height:24px;
+      flex:0 0 24px;
+      color:#397fc8;
+      font-size:23px;
+    }
+    .top-search-strip .site-search-box input{
+      padding:13px 0;
+      color:#173657;
+      font-size:13px;
+      font-weight:600;
+    }
+    .top-search-strip .site-search-box input::placeholder{color:#91a1b6;font-weight:500}
+    .top-search-strip .site-search-box button{
+      width:35px;
+      height:35px;
+      flex:0 0 35px;
+      border:1px solid #e3edf9;
+      border-radius:11px;
+      background:#f3f7fd;
+      color:#55789f;
+      transition:background .2s ease,color .2s ease;
+    }
+    .top-search-strip .site-search-box button:hover{background:#e7f1ff;color:#176be4}
+    .top-search-strip .site-search-hint{
+      margin:7px 0 0 5px;
+      color:#91a0b3;
+      font-size:9px;
+      letter-spacing:.05px;
+    }
+    .top-search-strip .site-search-results{
+      margin-top:10px;
+      border-color:#dce8f7;
+      border-radius:17px;
+      box-shadow:0 20px 48px rgba(18,54,92,.16);
+    }
+    @media(max-width:760px){
+      .top-search-strip{padding:13px 18px 0}
+      .top-search-strip .site-search{width:100%;max-width:620px}
+      .top-search-strip .site-search-box{min-height:51px;padding-left:14px;border-radius:15px}
+      .top-search-strip .site-search-box input{font-size:12px}
+      .top-search-strip .site-search-hint{font-size:8px;margin-top:6px}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .top-search-strip .site-search-box,.top-search-strip .site-search-box button{transition:none}
+      .top-search-strip .site-search-box:focus-within{transform:none}
+    }
+  </style>
+
 </head>
 <body>
   <header class="site-header">
