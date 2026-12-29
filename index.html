@@ -178,6 +178,17 @@
     @media(max-width:390px){.visitor-journey-grid{grid-template-columns:1fr}.visitor-journey-card:last-child{grid-column:auto}.visitor-journey-card{padding:17px}}
     @media(prefers-reduced-motion:reduce){.visitor-journey-card,.visitor-journey-link b{transition:none}}
   </style>
+\n
+  <style id="google-play-launch-cta-styles">
+    .play-store-cta{display:inline-flex;align-items:center;gap:12px;min-width:255px;margin:22px 0 3px;padding:11px 13px;border:1px solid #ffffff35;border-radius:13px;background:linear-gradient(135deg,#ffffff16,#ffffff0b);box-shadow:0 10px 28px #00163824}
+    .play-store-badge{display:grid;place-items:center;width:35px;height:35px;flex:0 0 35px;border-radius:9px;background:#fff}
+    .play-store-badge svg{width:25px;height:25px;display:block}
+    .play-store-copy{display:grid;gap:3px;min-width:0;flex:1}
+    .play-store-copy small{color:#a9c4e6;font-size:8px;font-weight:800;letter-spacing:1px}
+    .play-store-copy b{color:#fff;font:800 13px Manrope,sans-serif}
+    .play-store-coming{padding:7px 9px;border:1px solid #e9c77b66;border-radius:7px;background:#e9c77b1a;color:#ffdc91;font-size:8px;font-weight:900;letter-spacing:.65px;white-space:nowrap}
+    @media(max-width:650px){.play-store-cta{min-width:0;width:min(100%,300px);margin-top:19px}}
+  </style>
 \n</head>
 <body>
   <header class="site-header">
@@ -346,7 +357,14 @@
           <h2 id="playLaunchTitle">ApnaKhata is<br><span>coming to Play Store.</span></h2>
           <p>Your everyday khata companion is getting ready for its official Google Play debut. A simpler way to manage customer records, credit and payments is on the way.</p>
           <div class="play-launch-date"><span class="play-launch-date-icon">▦</span><span><small>PLANNED LAUNCH DATE</small><b>20 March 2027</b></span></div>
-          <div class="play-launch-bottom"><i>✓</i> Official Play Store link will appear here after publication.</div>
+          <div class="play-store-cta" aria-label="Google Play download availability: coming soon">
+            <span class="play-store-badge" aria-hidden="true">
+              <svg viewBox="0 0 48 48" role="img" focusable="false"><path fill="#00D6A1" d="M7.2 5.9c-.8.8-1.2 2-1.2 3.6v29c0 1.6.4 2.8 1.2 3.6l.3.3 16.3-18.2v-.4L7.5 5.6z"/><path fill="#4285F4" d="m29.2 30.3-5.4-6.1v-.4l5.4-6.1.2.1 6.5 3.7c1.9 1.1 1.9 2.9 0 4l-6.5 3.7z"/><path fill="#EA4335" d="m7.2 5.9 22 12.6-5.4 5.3z"/><path fill="#FBBC04" d="m7.2 42.1 16.6-18.3 5.4 6.5z"/></svg>
+            </span>
+            <span class="play-store-copy"><small>AVAILABLE ON</small><b>Google Play</b></span>
+            <span class="play-store-coming">COMING SOON</span>
+          </div>
+          <div class="play-launch-bottom"><i>✓</i> The official download button will be activated when the app is published.</div>
         </div>
         <div class="play-launch-visual" aria-label="Countdown to the planned ApnaKhata Google Play launch">
           <div class="play-launch-visual-head">
