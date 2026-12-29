@@ -26,6 +26,31 @@
     .home-updates-inner{max-width:1080px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:22px}
     .home-updates-copy .eyebrow{margin-bottom:7px}.home-updates-copy h2{margin:0;color:#153153;font:800 23px Manrope,sans-serif;letter-spacing:-.6px}.home-updates-copy h2 span{color:#2676ce}.home-updates-copy p{margin:7px 0 0;color:#71839b;font-size:12px;line-height:1.7}
     @media(max-width:620px){.home-updates{padding:27px 18px}.home-updates-inner{align-items:flex-start;flex-direction:column;gap:16px}.home-updates-copy h2{font-size:21px}.home-updates-inner>.button{width:100%;justify-content:center}}
+
+    .play-launch-section{position:relative;isolation:isolate;overflow:hidden;padding:88px 22px;background:radial-gradient(circle at 14% 18%,#1d5cae55 0,transparent 31%),radial-gradient(circle at 88% 82%,#13a6bd35 0,transparent 28%),linear-gradient(135deg,#061638 0%,#0b2857 54%,#071a3d 100%);color:#fff}
+    .play-launch-section:before,.play-launch-section:after{content:"";position:absolute;z-index:-1;border:1px solid #9ac8ff24;border-radius:50%;pointer-events:none}
+    .play-launch-section:before{width:440px;height:440px;top:-280px;right:-100px}.play-launch-section:after{width:350px;height:350px;bottom:-260px;left:-100px}
+    .play-launch-inner{position:relative;max-width:1080px;margin:auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);align-items:center;gap:58px}
+    .play-launch-copy{max-width:570px}.play-launch-kicker{display:inline-flex;align-items:center;gap:9px;padding:8px 12px;border:1px solid #9bc8ff3b;border-radius:30px;background:#ffffff0d;color:#c5dcff;font-size:9px;font-weight:800;letter-spacing:1.35px}
+    .play-launch-pulse{width:7px;height:7px;border-radius:50%;background:#55e0b0;box-shadow:0 0 0 5px #55e0b01c,0 0 16px #55e0b0}
+    .play-launch-copy h2{margin:20px 0 13px;color:#fff;font:800 clamp(35px,4.5vw,53px)/1.1 Manrope,sans-serif;letter-spacing:-2px}
+    .play-launch-copy h2 span{background:linear-gradient(100deg,#8fc7ff,#65e3df);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .play-launch-copy>p{max-width:480px;margin:0;color:#b5c8e4;font-size:13px;line-height:1.9}
+    .play-launch-date{display:flex;align-items:center;gap:12px;margin-top:24px}.play-launch-date-icon{display:grid;place-items:center;width:43px;height:43px;border:1px solid #9bc8ff36;border-radius:13px;background:#ffffff12;color:#9fd5ff;font-size:20px}
+    .play-launch-date span:last-child{display:grid;gap:3px}.play-launch-date small{color:#8faed3;font-size:9px;font-weight:700;letter-spacing:1px}.play-launch-date b{color:#fff;font:800 16px Manrope}
+    .play-launch-visual{position:relative;padding:25px;border:1px solid #a6ceff35;border-radius:25px;background:linear-gradient(145deg,#ffffff17,#ffffff08);box-shadow:0 25px 70px #020b1e66,inset 0 1px 0 #ffffff1c;backdrop-filter:blur(18px)}
+    .play-launch-visual:before{content:"";position:absolute;inset:1px;border-radius:24px;background:linear-gradient(130deg,#ffffff0c,transparent 42%);pointer-events:none}
+    .play-launch-visual-head{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:20px}
+    .play-launch-brand{display:flex;align-items:center;gap:10px}.play-launch-brand img{width:39px;height:39px;border-radius:11px;box-shadow:0 7px 18px #0003}.play-launch-brand span{display:grid;gap:2px}.play-launch-brand b{color:#fff;font:800 14px Manrope}.play-launch-brand small{color:#9fb7d7;font-size:9px}
+    .play-launch-status{padding:7px 9px;border:1px solid #f4c87940;border-radius:20px;background:#f2b94b17;color:#ffd68a;font-size:8px;font-weight:800;letter-spacing:.7px}
+    .play-countdown-label{position:relative;margin:0 0 12px;color:#9fb7d7;font-size:9px;font-weight:800;letter-spacing:1.25px;text-align:center}
+    .play-countdown{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+    .play-count-unit{min-width:0;padding:17px 5px 14px;border:1px solid #b5d6ff24;border-radius:13px;background:linear-gradient(180deg,#ffffff15,#ffffff08);text-align:center}
+    .play-count-unit strong{display:block;color:#fff;font:800 clamp(24px,3.2vw,35px)/1 Manrope;font-variant-numeric:tabular-nums;letter-spacing:-1px}
+    .play-count-unit span{display:block;margin-top:8px;color:#9fb7d7;font-size:8px;font-weight:800;letter-spacing:1px}
+    .play-count-foot{position:relative;margin:17px 0 0;padding-top:14px;border-top:1px solid #b5d6ff20;color:#91aaca;font-size:9px;line-height:1.65;text-align:center}
+    .play-launch-bottom{display:flex;align-items:center;gap:9px;margin-top:22px;color:#9eb8da;font-size:10px}.play-launch-bottom i{display:grid;place-items:center;width:23px;height:23px;border-radius:7px;background:#ffffff12;color:#8de5d0;font-style:normal}
+    @media(max-width:760px){.play-launch-section{padding:65px 18px}.play-launch-inner{grid-template-columns:minmax(0,1fr);gap:30px}.play-launch-copy h2{font-size:clamp(36px,10vw,48px);letter-spacing:-1.5px}.play-launch-copy>p{font-size:12px}.play-launch-visual{padding:19px;border-radius:20px}.play-count-unit{padding:15px 3px 12px}.play-count-unit strong{font-size:clamp(23px,7vw,31px)}.play-count-unit span{font-size:7px}}
   </style>
 
 </head>
@@ -39,6 +64,7 @@
       <a href="#features">Features</a>
       <a href="#how-it-works">How it works</a>
       <a href="updates.html">What's New</a>
+      <a href="#play-store">Play Store</a>
       <a href="contact.html">Support</a>
     </nav>
   </header>
@@ -137,6 +163,33 @@
       </div>
     </section>
 
+
+    <section class="play-launch-section" id="play-store" aria-labelledby="playLaunchTitle">
+      <div class="play-launch-inner">
+        <div class="play-launch-copy">
+          <div class="play-launch-kicker"><span class="play-launch-pulse"></span> COMING SOON ON GOOGLE PLAY</div>
+          <h2 id="playLaunchTitle">ApnaKhata is<br><span>coming to Play Store.</span></h2>
+          <p>Your everyday khata companion is getting ready for its official Google Play debut. A simpler way to manage customer records, credit and payments is on the way.</p>
+          <div class="play-launch-date"><span class="play-launch-date-icon">▦</span><span><small>PLANNED LAUNCH DATE</small><b>20 March 2027</b></span></div>
+          <div class="play-launch-bottom"><i>✓</i> Official Play Store link will appear here after publication.</div>
+        </div>
+        <div class="play-launch-visual" aria-label="Countdown to the planned ApnaKhata Google Play launch">
+          <div class="play-launch-visual-head">
+            <div class="play-launch-brand"><img src="assets/apnakhata-icon.svg" alt=""><span><b>ApnaKhata</b><small>Your Khata. Your Control.</small></span></div>
+            <span class="play-launch-status">COMING SOON</span>
+          </div>
+          <p class="play-countdown-label">LAUNCH COUNTDOWN</p>
+          <div class="play-countdown" role="timer" aria-live="off">
+            <div class="play-count-unit"><strong id="launchDays">--</strong><span>DAYS</span></div>
+            <div class="play-count-unit"><strong id="launchHours">--</strong><span>HOURS</span></div>
+            <div class="play-count-unit"><strong id="launchMinutes">--</strong><span>MINUTES</span></div>
+            <div class="play-count-unit"><strong id="launchSeconds">--</strong><span>SECONDS</span></div>
+          </div>
+          <p class="play-count-foot" id="launchCountdownMessage">Counting down to 20 March 2027. The official listing will be shared here once it is live.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="closing-section">
       <div class="closing-glow"></div>
       <div class="closing-content">
@@ -182,6 +235,33 @@
   </footer>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+    // Countdown to the planned Google Play launch date (India Standard Time).
+    (() => {
+      const launchAt = new Date('2027-03-20T00:00:00+05:30').getTime();
+      const parts = {
+        days: document.getElementById('launchDays'),
+        hours: document.getElementById('launchHours'),
+        minutes: document.getElementById('launchMinutes'),
+        seconds: document.getElementById('launchSeconds')
+      };
+      const message = document.getElementById('launchCountdownMessage');
+      const updateCountdown = () => {
+        const remaining = launchAt - Date.now();
+        if (remaining <= 0) {
+          Object.values(parts).forEach(part => { part.textContent = '00'; });
+          message.textContent = 'The planned launch date has arrived. Check back here for the official Google Play listing.';
+          return;
+        }
+        const totalSeconds = Math.floor(remaining / 1000);
+        parts.days.textContent = String(Math.floor(totalSeconds / 86400)).padStart(2, '0');
+        parts.hours.textContent = String(Math.floor((totalSeconds % 86400) / 3600)).padStart(2, '0');
+        parts.minutes.textContent = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, '0');
+        parts.seconds.textContent = String(totalSeconds % 60).padStart(2, '0');
+      };
+      updateCountdown();
+      window.setInterval(updateCountdown, 1000);
+    })();
+
 
     // Open the matching real app screenshot from each feature card.
     (() => {
