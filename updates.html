@@ -45,6 +45,19 @@
     .history-card p{margin:9px 0 0;color:#6c7e95;font-size:12px;line-height:1.75}
     .updates-footnote{margin-top:24px;padding:17px 19px;border:1px solid #e0eaf7;border-radius:13px;background:#f5f9ff;color:#71839b;font-size:11px;line-height:1.8}
     @media(max-width:620px){.updates-page{padding:40px 14px 60px}.latest-release{padding:23px 18px;border-radius:19px}.release-title-row{gap:12px}.release-title-row h2{font-size:23px}.release-icon{flex-basis:54px;width:54px;height:54px}.release-icon img{width:36px;height:36px}.release-list{grid-template-columns:minmax(0,1fr)}.release-item{font-size:11px}.release-actions{align-items:stretch;flex-direction:column}.release-actions .button{justify-content:center;width:100%}.history-card{padding:18px}.updates-hero p{font-size:12px}}
+  
+    /* Smooth cross-page navigation where the browser supports View Transitions. */
+    @view-transition { navigation: auto; }
+    ::view-transition-old(root) { animation: apna-page-out .22s ease both; }
+    ::view-transition-new(root) { animation: apna-page-in .38s cubic-bezier(.2,.75,.25,1) both; }
+    @keyframes apna-page-out { to { opacity: 0; transform: translateY(-7px) scale(.995); } }
+    @keyframes apna-page-in { from { opacity: 0; transform: translateY(12px) scale(.992); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    .explore-card:active { transform: translateY(-1px) scale(.985); }
+    @media (prefers-reduced-motion: reduce) {
+      ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; }
+      .explore-card:active { transform: none; }
+    }
+
   </style>
 </head>
 <body>
