@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071b43">
+  <meta name="description" content="Follow the ApnaKhata development, testing and planned Google Play launch roadmap.">
+  <title>ApnaKhata Launch Roadmap — ApnaKhata</title>
+  <link rel="icon" href="assets/apnakhata-icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=11">
+  <style>
+    .roadmap-page{min-height:70vh;padding:65px 20px 88px;background:radial-gradient(circle at 8% 8%,#d9eaff 0,transparent 28%),linear-gradient(180deg,#f1f7ff 0,#fbfdff 420px,#fff 100%)}
+    .roadmap-wrap{max-width:940px;margin:auto}
+    .roadmap-hero{max-width:690px;margin:0 auto 42px;text-align:center}
+    .roadmap-kicker{display:inline-flex;padding:8px 12px;border:1px solid #c8ddf6;border-radius:30px;background:#ffffffc9;color:#2874c8;font-size:9px;font-weight:900;letter-spacing:1.5px}
+    .roadmap-hero h1{margin:17px 0 13px;color:#10264a;font:800 clamp(35px,5vw,52px)/1.12 Manrope,sans-serif;letter-spacing:-1.8px}
+    .roadmap-hero h1 span{background:linear-gradient(100deg,#176be4,#20a8bd);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .roadmap-hero p{margin:0;color:#71839b;font-size:13px;line-height:1.9}
+    .roadmap-date{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:12px 16px;border:1px solid #d7e6f8;border-radius:14px;background:#fff;box-shadow:0 10px 28px #174a850c;color:#496580;font-size:10px}
+    .roadmap-date b{color:#17385f;font:800 12px Manrope}
+    .roadmap-list{position:relative;display:grid;gap:15px;max-width:790px;margin:auto}
+    .roadmap-list:before{content:"";position:absolute;top:32px;bottom:32px;left:25px;width:2px;background:linear-gradient(#4b9be9,#d5e5f7 78%,#e6eef8)}
+    .roadmap-item{position:relative;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:start}
+    .roadmap-marker{position:relative;z-index:1;display:grid;place-items:center;width:52px;height:52px;border:5px solid #f3f8ff;border-radius:17px;background:#e3efff;color:#2876cf;font:800 13px Manrope;box-shadow:0 5px 16px #1c5b9c12}
+    .roadmap-item.current .roadmap-marker{background:linear-gradient(145deg,#176be4,#20a8bd);color:#fff;box-shadow:0 8px 22px #176be43b}
+    .roadmap-item.future .roadmap-marker{background:#f0f4fa;color:#8a9bb0}
+    .roadmap-card{padding:21px 23px;border:1px solid #dfe9f6;border-radius:18px;background:#ffffffeb;box-shadow:0 10px 28px #174a8509}
+    .roadmap-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .roadmap-card h2{margin:0;color:#19395e;font:800 17px Manrope}
+    .roadmap-status{padding:6px 9px;border-radius:20px;background:#e8f7ef;color:#21845b;font-size:8px;font-weight:900;letter-spacing:.65px}
+    .roadmap-item.current .roadmap-status{background:#e8f2ff;color:#246fc5}
+    .roadmap-item.future .roadmap-status{background:#f1f4f8;color:#7b8da4}
+    .roadmap-card p{margin:9px 0 0;color:#6e8098;font-size:11px;line-height:1.8}
+    .roadmap-card ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;margin:14px 0 0;padding:0;list-style:none}
+    .roadmap-card li{position:relative;padding-left:17px;color:#526b87;font-size:10px;line-height:1.6}
+    .roadmap-card li:before{content:"✓";position:absolute;left:0;color:#299b77;font-weight:900}
+    .roadmap-note{max-width:790px;margin:24px auto 0;padding:16px 18px;border:1px solid #e1eaf5;border-radius:13px;background:#f6f9fd;color:#7b8ba0;font-size:10px;line-height:1.8}
+    .roadmap-actions{display:flex;justify-content:center;gap:11px;flex-wrap:wrap;margin-top:27px}
+    .roadmap-actions a{display:inline-flex;align-items:center;justify-content:center;padding:11px 15px;border-radius:11px;text-decoration:none;font-size:10px;font-weight:800}
+    .roadmap-primary{background:linear-gradient(110deg,#176be4,#258fce);color:#fff;box-shadow:0 8px 20px #176be42b}
+    .roadmap-secondary{border:1px solid #d6e5f7;background:#fff;color:#286fbd}
+    @media(max-width:620px){.roadmap-page{padding:42px 14px 62px}.roadmap-hero{margin-bottom:30px}.roadmap-hero p{font-size:11px}.roadmap-list{gap:12px}.roadmap-list:before{left:19px}.roadmap-item{grid-template-columns:40px minmax(0,1fr);gap:10px}.roadmap-marker{width:40px;height:40px;border-width:4px;border-radius:13px;font-size:11px}.roadmap-card{padding:17px 15px;border-radius:15px}.roadmap-card h2{font-size:14px}.roadmap-card ul{grid-template-columns:1fr;gap:6px}.roadmap-card p{font-size:10px}.roadmap-note{font-size:9px}}
+    @view-transition { navigation: auto; }
+    ::view-transition-old(root){animation:apna-page-out .22s ease both}
+    ::view-transition-new(root){animation:apna-page-in .38s cubic-bezier(.2,.75,.25,1) both}
+    @keyframes apna-page-out{to{opacity:0;transform:translateY(-7px) scale(.995)}}
+    @keyframes apna-page-in{from{opacity:0;transform:translateY(12px) scale(.992)}to{opacity:1;transform:translateY(0) scale(1)}}
+    @media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none!important}}
+  </style>
+</head>
+<body>
+  <header class="page-top"><a class="page-brand" href="index.html"><img src="assets/apnakhata-icon.svg" alt="">ApnaKhata</a><a class="page-back" href="index.html#explore">← Back to Explore</a></header>
+  <main class="roadmap-page">
+    <div class="roadmap-wrap">
+      <header class="roadmap-hero">
+        <span class="roadmap-kicker">THE JOURNEY TO LAUNCH</span>
+        <h1>Our road to <span>ApnaKhata.</span></h1>
+        <p>A clear look at the key stages as we refine the app, prepare for Google Play and work towards the public launch.</p>
+        <div class="roadmap-date"> <span aria-hidden="true">▦</span> Planned Google Play launch <b>20 March 2027</b></div>
+      </header>
+      <section class="roadmap-list" aria-label="ApnaKhata launch stages">
+        <article class="roadmap-item">
+          <div class="roadmap-marker">01</div>
+          <div class="roadmap-card"><div class="roadmap-card-top"><h2>Core app experience</h2><span class="roadmap-status">FOUNDATION BUILT</span></div><p>The essential khata workflow and supporting tools are in place for ongoing refinement.</p><ul><li>Customer and transaction records</li><li>Dashboard and account summaries</li><li>Credit, payments and Red List</li><li>Backup and restore features</li></ul></div>
+        </article>
+        <article class="roadmap-item current">
+          <div class="roadmap-marker">02</div>
+          <div class="roadmap-card"><div class="roadmap-card-top"><h2>Testing &amp; refinement</h2><span class="roadmap-status">CURRENT FOCUS</span></div><p>Polishing the everyday experience and checking important flows before the public release.</p><ul><li>UI and navigation improvements</li><li>Backup and restore checks</li><li>Bug fixes and stability</li><li>Website and help content updates</li></ul></div>
+        </article>
+        <article class="roadmap-item future">
+          <div class="roadmap-marker">03</div>
+          <div class="roadmap-card"><div class="roadmap-card-top"><h2>Google Play preparation</h2><span class="roadmap-status">UP NEXT</span></div><p>Prepare the store listing and complete the required release-readiness steps.</p><ul><li>Store listing and app assets</li><li>Privacy and Data Safety details</li><li>Release testing and checks</li><li>Final publication preparation</li></ul></div>
+        </article>
+        <article class="roadmap-item future">
+          <div class="roadmap-marker">04</div>
+          <div class="roadmap-card"><div class="roadmap-card-top"><h2>Public launch</h2><span class="roadmap-status">PLANNED · 20 MAR 2027</span></div><p>Make the official Google Play listing available and share the installation link on this website once publication is complete.</p></div>
+        </article>
+      </section>
+      <p class="roadmap-note">Roadmap stages and dates are plans, not guarantees. The launch date may change if testing, policy reviews or publication requirements take longer than expected. This page will be updated as milestones are reached.</p>
+      <div class="roadmap-actions"><a class="roadmap-primary" href="updates.html">View app updates ↗</a><a class="roadmap-secondary" href="contact.html">Contact support</a></div>
+    </div>
+  </main>
+  <div class="page-bottom"><a href="index.html#explore">← Explore more ApnaKhata pages</a></div>
+  <footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="index.html"><img class="brand-mark" src="assets/apnakhata-icon.svg" alt="" width="37" height="37"><span>ApnaKhata</span></a><p>Your Khata. Your Control.</p><div class="footer-links"><a href="index.html#features">Features</a><a href="updates.html">What's New</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="contact.html">Contact &amp; Support</a></div></div><div class="footer-bottom"><span>© 2026 ApnaKhata. All rights reserved.</span><span>Made to keep your khata clear.</span></div></footer>
+</body>
+</html>
