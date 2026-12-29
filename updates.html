@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=12">
   <style>
     .updates-page{min-height:70vh;padding:62px 20px 86px;background:linear-gradient(180deg,#eef5ff 0,#f8fbff 360px,#fff 100%)}
     .updates-wrap{max-width:1000px;margin:auto}
@@ -44,6 +44,19 @@
     .history-head span{color:#8998aa;font-size:10px}
     .history-card p{margin:9px 0 0;color:#6c7e95;font-size:12px;line-height:1.75}
     .updates-footnote{margin-top:24px;padding:17px 19px;border:1px solid #e0eaf7;border-radius:13px;background:#f5f9ff;color:#71839b;font-size:11px;line-height:1.8}
+    .release-section-title{display:flex;align-items:center;gap:9px;margin:27px 0 13px;color:#1b3a60;font:800 14px Manrope,sans-serif}
+    .release-section-title:before{content:"";width:4px;height:17px;border-radius:5px;background:linear-gradient(#2379e8,#35b3c5)}
+    .release-group{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+    .release-item{min-height:65px}
+    .release-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px}
+    .meta-chip{padding:6px 9px;border:1px solid #dce8f7;border-radius:20px;background:#f7faff;color:#607995;font-size:9px;font-weight:800;letter-spacing:.3px}
+    .history-card{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+    .history-card:hover{transform:translateY(-2px);border-color:#cbdcf2;box-shadow:0 13px 30px #173f7410}
+    .version-tag{padding:5px 8px;border-radius:15px;background:#edf5ff;color:#3977bd;font-size:9px;font-weight:800}
+    .release-state{display:flex;align-items:flex-start;gap:11px;margin-top:22px;padding:13px 15px;border:1px solid #dce9f8;border-radius:13px;background:#f7faff;color:#647b96;font-size:11px;line-height:1.7}
+    .release-state strong{display:block;color:#315d8d;font-size:11px;margin-bottom:2px}
+    .release-state .state-dot{flex:0 0 8px;width:8px;height:8px;margin-top:5px;border-radius:50%;background:#e3a63a;box-shadow:0 0 0 4px #fff1d7}
+    @media(max-width:620px){.release-group{grid-template-columns:minmax(0,1fr)}.history-card:hover{transform:none}}
     @media(max-width:620px){.updates-page{padding:40px 14px 60px}.latest-release{padding:23px 18px;border-radius:19px}.release-title-row{gap:12px}.release-title-row h2{font-size:23px}.release-icon{flex-basis:54px;width:54px;height:54px}.release-icon img{width:36px;height:36px}.release-list{grid-template-columns:minmax(0,1fr)}.release-item{font-size:11px}.release-actions{align-items:stretch;flex-direction:column}.release-actions .button{justify-content:center;width:100%}.history-card{padding:18px}.updates-hero p{font-size:12px}}
   
     /* Smooth cross-page navigation where the browser supports View Transitions. */
@@ -69,28 +82,35 @@
     <div class="updates-wrap">
       <header class="updates-hero"><div class="updates-kicker">APNAKHATA · RELEASE NOTES</div><h1>What's new in <span>ApnaKhata?</span></h1><p>Explore the latest improvements, app features and release history. Keep your digital khata experience up to date.</p></header>
       <section class="latest-release" aria-labelledby="latestVersionTitle">
-        <div class="release-top"><span class="release-label">LATEST APP VERSION</span><span class="release-badge">LATEST VERSION</span></div>
-        <div class="release-title-row"><div class="release-icon"><img src="assets/apnakhata-icon.svg" alt="ApnaKhata icon"></div><div><h2 id="latestVersionTitle">ApnaKhata v1.0.5</h2><p>Android · Published 28 December 2026</p></div></div>
-        <p class="release-summary">This release focuses on a clearer dashboard, smoother navigation and improved backup management, while preserving existing customer records and transaction history.</p>
-        <div class="release-list">
-          <div class="release-item"><i>01</i><span>Improved Dashboard UI with a full-width Total Credit card.</span></div>
-          <div class="release-item"><i>02</i><span>Improved Back Navigation across app screens.</span></div>
-          <div class="release-item"><i>03</i><span>Added a Logout option in the More section.</span></div>
-          <div class="release-item"><i>04</i><span>Logout returns users to the New User / Existing User screen.</span></div>
-          <div class="release-item"><i>05</i><span>Manual Backup now updates the existing JSON backup file instead of creating unnecessary new files.</span></div>
-          <div class="release-item"><i>06</i><span>Complete Backup &amp; Restore support.</span></div>
-          <div class="release-item"><i>07</i><span>Automatic Daily Backup and Weekly Backup Reminder.</span></div>
-          <div class="release-item"><i>08</i><span>Premium Glass UI refinements and improved backup management experience.</span></div>
+        <div class="release-top"><span class="release-label">LATEST DEVELOPMENT BUILD</span><span class="release-badge">LATEST UPDATE</span></div>
+        <div class="release-title-row"><div class="release-icon"><img src="assets/apnakhata-icon.svg" alt="ApnaKhata icon"></div><div><h2 id="latestVersionTitle">ApnaKhata v1.0.5</h2><p>Android · Development build · 28 December 2026</p></div></div>
+        <p class="release-summary">The latest recorded development update brings together dashboard and navigation refinements with a more organised backup experience. Here’s what changed in this build.</p>
+        <h3 class="release-section-title">Features &amp; functionality</h3>
+        <div class="release-group">
+          <div class="release-item"><i>01</i><span>Added a Logout option in the More section.</span></div>
+          <div class="release-item"><i>02</i><span>Logout returns users to the New User / Existing User screen.</span></div>
+          <div class="release-item"><i>03</i><span>Complete Backup &amp; Restore support.</span></div>
+          <div class="release-item"><i>04</i><span>Automatic Daily Backup and Weekly Backup Reminder.</span></div>
         </div>
+        <h3 class="release-section-title">Improvements</h3>
+        <div class="release-group">
+          <div class="release-item"><i>05</i><span>Improved Dashboard UI with a full-width Total Credit card.</span></div>
+          <div class="release-item"><i>06</i><span>Improved Back Navigation across app screens.</span></div>
+          <div class="release-item"><i>07</i><span>Premium Glass UI refinements and improved backup management experience.</span></div>
+        </div>
+        <h3 class="release-section-title">Backup management</h3>
+        <div class="release-group"><div class="release-item"><i>08</i><span>Manual Backup now updates the existing JSON backup file instead of creating unnecessary new files.</span></div></div>
+        <div class="release-meta"><span class="meta-chip">ANDROID</span><span class="meta-chip">BACKUP &amp; RESTORE</span><span class="meta-chip">UI IMPROVEMENTS</span></div>
+        <div class="release-state"><span class="state-dot"></span><div><strong>Play Store release: Coming soon</strong>This is the latest development build recorded for ApnaKhata. It is not being presented as a publicly available Play Store release.</div></div>
         <p class="release-note">The official Google Play download link will be added here after ApnaKhata is published on the Play Store.</p>
       </section>
-      <h2 class="history-heading">Previous releases</h2>
+      <h2 class="history-heading">Update history</h2>
       <div class="history-list">
-        <article class="history-card"><div class="history-head"><h3>ApnaKhata v1.0.4</h3><span>27 December 2026</span></div><p>Premium Glass UI improvements, refined dialogs and popups, smoother navigation, interface enhancements, and bug fixes.</p></article>
-        <article class="history-card"><div class="history-head"><h3>ApnaKhata v1.0.3</h3><span>27 December 2026</span></div><p>Redesigned customer transaction chat, latest transactions at the bottom, colour-coded credit and payments, improved customer details, app icon restoration, and UI improvements.</p></article>
-        <article class="history-card"><div class="history-head"><h3>ApnaKhata v1.0.2</h3><span>26 December 2026</span></div><p>Automatic update test release.</p></article>
+        <article class="history-card"><div class="history-head"><h3>ApnaKhata v1.0.4</h3><span class="version-tag">27 December 2026</span></div><p>Premium Glass UI improvements, refined dialogs and popups, smoother navigation, interface enhancements, and bug fixes.</p></article>
+        <article class="history-card"><div class="history-head"><h3>ApnaKhata v1.0.3</h3><span class="version-tag">27 December 2026</span></div><p>Redesigned customer transaction chat, latest transactions at the bottom, colour-coded credit and payments, improved customer details, app icon restoration, and UI improvements.</p></article>
+        <article class="history-card"><div class="history-head"><h3>ApnaKhata v1.0.2</h3><span class="version-tag">26 December 2026</span></div><p>Automatic update test release.</p></article>
       </div>
-      <div class="updates-footnote">The official Google Play listing and installation link will be added here after publication.</div>
+      <div class="updates-footnote"><strong>Release note transparency:</strong> This page records development updates shared for ApnaKhata. Dates and version numbers refer to the project’s development history, not necessarily a public store release. The Play Store listing and installation link will appear here after publication.</div>
     </div>
   </main>
   <footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="index.html"><img class="brand-mark" src="assets/apnakhata-icon.svg" alt="" width="37" height="37"><span>ApnaKhata</span></a><p>Your Khata. Your Control.</p><div class="footer-links"><a href="index.html#features">Features</a><a href="updates.html">What's New</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="contact.html">Contact &amp; Support</a></div></div><div class="footer-bottom"><span>© <span id="updatesYear">2026</span> ApnaKhata. All rights reserved.</span><span>Made to keep your khata clear.</span></div></footer>
