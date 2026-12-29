@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071b43">
+<meta name="description" content="Search the ApnaKhata Help Centre for step-by-step guidance on customers, transactions, backups, privacy and app support.">
+<title>Help Centre — ApnaKhata</title>
+<link rel="icon" href="assets/apnakhata-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=11">
+<style>
+@view-transition{navigation:auto}::view-transition-old(root){animation:help-out .2s ease both}::view-transition-new(root){animation:help-in .35s cubic-bezier(.2,.75,.25,1) both}
+@keyframes help-out{to{opacity:0;transform:translateY(-6px)}}@keyframes help-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.help-hero{position:relative;isolation:isolate;overflow:hidden;padding:83px 22px 76px;background:radial-gradient(circle at 12% 10%,#cfe4ff 0,transparent 31%),radial-gradient(circle at 88% 80%,#c9f0f3 0,transparent 28%),linear-gradient(135deg,#edf5ff,#f9fbff 55%,#eaf4ff);text-align:center}
+.help-hero:after{content:"";position:absolute;z-index:-1;inset:14px;border:1px solid #ffffffa8;border-radius:26px;pointer-events:none}
+.help-kicker{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #b7d2f2;border-radius:30px;background:#ffffffb8;color:#216ac2;font-size:9px;font-weight:900;letter-spacing:1.2px}
+.help-kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:#1b9ac0;box-shadow:0 0 0 5px #1b9ac01c}
+.help-hero h1{margin:18px 0 12px;color:#10284c;font:800 clamp(37px,5.5vw,58px)/1.12 Manrope;letter-spacing:-2px}.help-hero h1 span{background:linear-gradient(100deg,#176be4,#20a8bd);-webkit-background-clip:text;background-clip:text;color:transparent}
+.help-hero p{max-width:590px;margin:0 auto;color:#6d819b;font-size:13px;line-height:1.85}
+.help-search-wrap{position:relative;max-width:650px;margin:27px auto 0}
+.help-search{display:flex;align-items:center;gap:12px;padding:7px 8px 7px 17px;border:1px solid #c9dcf3;border-radius:17px;background:#fff;box-shadow:0 16px 42px #174a8515,0 0 0 5px #dceaff80}
+.help-search-icon{color:#5e86b6;font-size:21px}.help-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:#193657;font:600 13px 'DM Sans';padding:12px 0}.help-search input::placeholder{color:#9aa9bb}
+.help-search button{padding:12px 17px;border:0;border-radius:11px;background:linear-gradient(120deg,#176be4,#168fb8);color:#fff;font:800 10px Manrope;cursor:pointer}
+.help-search-hint{margin-top:13px;color:#8799af;font-size:9px}.help-search-hint button{padding:0;border:0;background:none;color:#2674cc;font:700 9px 'DM Sans';cursor:pointer}
+.help-main{max-width:1080px;margin:auto;padding:55px 22px 80px}
+.help-section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}.help-section-head h2{margin:0;color:#173657;font:800 24px Manrope;letter-spacing:-.7px}.help-section-head p{margin:6px 0 0;color:#8292a7;font-size:10px}
+.help-count{color:#8192a8;font-size:10px;font-weight:700;white-space:nowrap}
+.help-categories{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:44px}
+.help-category{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-width:0;padding:17px 14px;border:1px solid #dce8f7;border-radius:16px;background:linear-gradient(150deg,#fff,#f7faff);box-shadow:0 8px 22px #174a8508;color:#28496d;text-align:left;cursor:pointer;transition:transform .22s,border-color .22s,box-shadow .22s}
+.help-category:hover,.help-category.active{transform:translateY(-3px);border-color:#8bb9ed;box-shadow:0 13px 28px #176be417}.help-category.active{background:linear-gradient(145deg,#f0f7ff,#fff)}
+.help-cat-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#e8f2ff;color:#176be4;font-size:18px}.help-category:nth-child(2) .help-cat-icon{background:#e7f8f0;color:#15966b}.help-category:nth-child(3) .help-cat-icon{background:#f0ecff;color:#805bd9}.help-category:nth-child(4) .help-cat-icon{background:#fff2e6;color:#d47a32}.help-category:nth-child(5) .help-cat-icon{background:#e5f7fa;color:#168da8}
+.help-category b{font:800 10px Manrope}.help-category small{color:#8494a9;font-size:8px;line-height:1.5}
+.help-results{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:25px;align-items:start}
+.help-articles{display:grid;gap:11px}.help-article{overflow:hidden;border:1px solid #dce8f7;border-radius:15px;background:#ffffffdf;box-shadow:0 7px 20px #174a8508;transition:border-color .2s,box-shadow .2s}.help-article[open]{border-color:#9bbfe9;box-shadow:0 12px 28px #176be414}
+.help-article[hidden]{display:none}.help-article summary{display:flex;align-items:center;gap:13px;padding:17px 18px;list-style:none;cursor:pointer;color:#1c3c60;font:800 11px Manrope}.help-article summary::-webkit-details-marker{display:none}
+.help-article summary:focus-visible{outline:3px solid #77ade8;outline-offset:-3px;border-radius:14px}
+.help-article summary .article-type{flex:0 0 auto;padding:5px 7px;border-radius:7px;background:#edf4ff;color:#3978bd;font:800 7px 'DM Sans';letter-spacing:.4px;text-transform:uppercase}
+.help-article summary .article-title{flex:1}.help-article summary .article-plus{display:grid;place-items:center;width:25px;height:25px;border-radius:8px;background:#eaf3ff;color:#176be4;font:500 18px 'DM Sans';transition:transform .2s}
+.help-article[open] summary .article-plus{transform:rotate(45deg)}
+.help-answer{padding:0 19px 18px 56px;color:#6c8099;font-size:10px;line-height:1.85}.help-answer p{margin:0 0 9px}.help-answer ol,.help-answer ul{margin:7px 0 10px;padding-left:18px}.help-answer li{padding:2px 0}.help-answer strong{color:#294b70}.help-answer a{color:#176be4;font-weight:800;text-decoration:none}.help-answer a:hover{text-decoration:underline}
+.help-empty{display:none;padding:28px;border:1px dashed #cbdcf0;border-radius:16px;background:#f8fbff;text-align:center;color:#71849e}.help-empty.show{display:block}.help-empty b{display:block;margin-bottom:6px;color:#25476c;font:800 13px Manrope}.help-empty p{margin:0;font-size:10px;line-height:1.7}
+.help-aside{position:sticky;top:22px;display:grid;gap:13px}.help-side-card{padding:19px;border:1px solid #dce8f7;border-radius:16px;background:linear-gradient(150deg,#fff,#f5f9ff);box-shadow:0 9px 24px #174a8509}.help-side-icon{display:grid;place-items:center;width:37px;height:37px;margin-bottom:12px;border-radius:12px;background:#e8f2ff;color:#176be4;font-size:18px}.help-side-card h3{margin:0 0 7px;color:#1c3c60;font:800 13px Manrope}.help-side-card p{margin:0;color:#788ba3;font-size:9px;line-height:1.75}.help-side-card a{display:inline-flex;margin-top:13px;color:#176be4;font-size:9px;font-weight:900;text-decoration:none}
+.help-disclaimer{margin-top:35px;padding:15px 17px;border:1px solid #dce8f7;border-radius:13px;background:#f7faff;color:#788ba3;font-size:9px;line-height:1.75}.help-disclaimer strong{color:#36577b}
+@media(max-width:850px){.help-categories{grid-template-columns:repeat(3,minmax(0,1fr))}.help-results{grid-template-columns:1fr}.help-aside{position:static;grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.help-hero{padding:65px 18px 59px}.help-hero h1{letter-spacing:-1.3px}.help-hero p{font-size:11px}.help-search{gap:8px;padding-left:12px}.help-search input{font-size:11px}.help-search button{padding:11px 12px;font-size:9px}.help-main{padding:40px 16px 60px}.help-categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-bottom:34px}.help-category{padding:13px 11px;gap:9px}.help-section-head h2{font-size:20px}.help-results{gap:18px}.help-article summary{padding:14px 12px;gap:8px;font-size:10px}.help-article summary .article-type{font-size:6px}.help-answer{padding:0 13px 15px 13px;font-size:9px}.help-aside{grid-template-columns:1fr}.help-count{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.help-article,.help-category,.help-article summary .article-plus{transition:none}::view-transition-old(root),::view-transition-new(root){animation:none!important}}
+</style>
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="index.html" aria-label="ApnaKhata home"><img class="brand-mark" src="assets/apnakhata-icon.svg" alt="" width="37" height="37"><span>ApnaKhata</span></a>
+<nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#features">Features</a><a href="faq.html">FAQs</a><a class="active" href="help-centre.html">Help Centre</a></nav>
+<a class="header-cta" href="contact.html">Contact support ↗</a>
+</header>
+<main>
+<section class="help-hero">
+<div class="help-kicker">APNAKHATA HELP CENTRE</div>
+<h1>How can we <span>help you?</span></h1>
+<p>Search clear answers, explore quick guides and find practical steps for using ApnaKhata with confidence.</p>
+<div class="help-search-wrap"><form class="help-search" id="helpSearchForm" role="search"><span class="help-search-icon" aria-hidden="true">⌕</span><input id="helpSearch" type="search" placeholder="Search backup, payments, customers..." aria-label="Search help articles"><button type="submit">Search</button></form><div class="help-search-hint">Popular: <button type="button" data-query="backup">Backup</button> · <button type="button" data-query="payment">Payments</button> · <button type="button" data-query="customer">Customers</button> · <button type="button" data-query="privacy">Privacy</button></div></div>
+</section>
+<section class="help-main">
+<div class="help-section-head"><div><h2>Browse by topic</h2><p>Choose a category to narrow down the help articles.</p></div><span class="help-count" id="helpCount" aria-live="polite">10 helpful guides</span></div>
+<div class="help-categories" aria-label="Help categories">
+<button class="help-category active" type="button" data-category="all"><span class="help-cat-icon">⌂</span><span><b>All topics</b><small>Browse every guide</small></span></button>
+<button class="help-category" type="button" data-category="getting-started"><span class="help-cat-icon">↗</span><span><b>Getting started</b><small>First steps and basics</small></span></button>
+<button class="help-category" type="button" data-category="customers"><span class="help-cat-icon">♙</span><span><b>Customers &amp; entries</b><small>Accounts and payments</small></span></button>
+<button class="help-category" type="button" data-category="backup"><span class="help-cat-icon">▣</span><span><b>Backup &amp; restore</b><small>Protect your records</small></span></button>
+<button class="help-category" type="button" data-category="privacy"><span class="help-cat-icon">⌑</span><span><b>Privacy &amp; support</b><small>Data and troubleshooting</small></span></button>
+</div>
+<div class="help-section-head"><div><h2>Help articles</h2><p>Open a guide to see its step-by-step answer.</p></div><span class="help-count" id="resultCount">Showing 10</span></div>
+<div class="help-results">
+<div>
+<div class="help-articles" id="helpArticles">
+<details class="help-article" data-category="getting-started" data-search="what is apnakhata app shopkeeper digital khata overview"><summary><span class="article-type">Getting started</span><span class="article-title">What is ApnaKhata?</span><span class="article-plus">+</span></summary><div class="help-answer"><p>ApnaKhata is a digital khata app designed to help shopkeepers organise customer accounts, credit entries, received payments and business records in one place.</p><p>Explore the <a href="how-it-works.html">How it works guide</a> or try the <a href="interactive-demo.html">interactive sample demo</a>.</p></div></details>
+<details class="help-article" data-category="getting-started" data-search="how start first use setup shop profile dashboard"><summary><span class="article-type">Getting started</span><span class="article-title">How do I get started?</span><span class="article-plus">+</span></summary><div class="help-answer"><ol><li>Open ApnaKhata on your Android device.</li><li>Review the shop profile and dashboard.</li><li>Add a customer before recording their credit or payment entries.</li><li>Review the customer account and dashboard totals to keep track of activity.</li></ol><p>For a visual walkthrough, visit <a href="how-it-works.html">How it works</a>.</p></div></details>
+<details class="help-article" data-category="customers" data-search="add customer name phone customer management"><summary><span class="article-type">Customers</span><span class="article-title">How do I add and manage a customer?</span><span class="article-plus">+</span></summary><div class="help-answer"><ol><li>Open Customer Management in the app.</li><li>Choose the add-customer action.</li><li>Enter the details requested by the app and save.</li><li>Open the customer's account to review their entries and balance.</li></ol><p>Only enter customer information you are authorised to keep, and check details before saving.</p></div></details>
+<details class="help-article" data-category="customers" data-search="credit udhaar payment received transaction record balance"><summary><span class="article-type">Customers</span><span class="article-title">How do I record credit or a received payment?</span><span class="article-plus">+</span></summary><div class="help-answer"><ol><li>Open the relevant customer's account.</li><li>Choose the appropriate credit or payment entry.</li><li>Enter the amount and any requested note or details.</li><li>Review the entry and save it.</li></ol><p>Check the updated customer balance and transaction history after saving. If an entry looks incorrect, review it carefully before making another entry.</p></div></details>
+<details class="help-article" data-category="customers" data-search="red list pending due outstanding customer balance"><summary><span class="article-type">Customers</span><span class="article-title">What is the Red List?</span><span class="article-plus">+</span></summary><div class="help-answer"><p>The Red List helps you review customers with pending dues so you can quickly identify accounts that may need attention. Always open the customer account and verify the latest entries before contacting a customer about a balance.</p></div></details>
+<details class="help-article" data-category="backup" data-search="create backup export save file restore transfer phone data"><summary><span class="article-type">Backup</span><span class="article-title">How do I create a backup?</span><span class="article-plus">+</span></summary><div class="help-answer"><ol><li>Open Backup &amp; Restore in the app.</li><li>Choose the backup or export option shown in your app version.</li><li>Save the generated backup file in a location you control.</li><li>Keep the file private and make an additional safe copy if needed.</li></ol><p>Anyone who obtains an unprotected backup file may be able to access its contents. Store it securely.</p></div></details>
+<details class="help-article" data-category="backup" data-search="restore backup import file phone missing data"><summary><span class="article-type">Backup</span><span class="article-title">How do I restore a backup?</span><span class="article-plus">+</span></summary><div class="help-answer"><ol><li>Locate the backup file you previously created.</li><li>Open Backup &amp; Restore in ApnaKhata.</li><li>Select the restore/import option and choose the correct file.</li><li>Read the confirmation carefully before proceeding, then verify customer accounts and balances.</li></ol><p>Do not delete the original backup until you have confirmed that the restored records are correct.</p></div></details>
+<details class="help-article" data-category="backup" data-search="new phone transfer desktop laptop sync cloud local storage"><summary><span class="article-type">Backup</span><span class="article-title">Can I see the same records on another device?</span><span class="article-plus">+</span></summary><div class="help-answer"><p>ApnaKhata's current khata records are stored locally on the Android device. Automatic cloud sync or a desktop companion view is not currently available. You can use the app's manual backup and restore workflow to move records between supported app installations. A future cross-device sync feature would need a separate secure service.</p></div></details>
+<details class="help-article" data-category="privacy" data-search="where data stored local device internet privacy security"><summary><span class="article-type">Privacy</span><span class="article-title">Where are my khata records stored?</span><span class="article-plus">+</span></summary><div class="help-answer"><p>Customer and transaction records are stored locally on the Android device using the app's local storage. This does not mean every app function is offline: separate functions, such as checking for app updates, may use the internet.</p><p>Read <a href="privacy-security.html">Privacy &amp; Security</a> and <a href="data-safety.html">Data Safety</a> for more detail.</p></div></details>
+<details class="help-article" data-category="privacy" data-search="app error problem crash issue troubleshoot contact support email"><summary><span class="article-type">Support</span><span class="article-title">What should I do if something is not working?</span><span class="article-plus">+</span></summary><div class="help-answer"><ol><li>Close and reopen the app, then check whether the issue remains.</li><li>Check that you are using the latest version available to you.</li><li>Note the screen and steps that led to the issue.</li><li>Contact support with a clear description and screenshots only after hiding customer names, phone numbers and balances.</li></ol><p>Use the <a href="contact.html">official support page</a> to reach the team. Never email passwords or private backup files.</p></div></details>
+</div>
+<div class="help-empty" id="helpEmpty"><b>No matching help articles</b><p>Try a shorter keyword or browse another category. If you still need help, contact our support team.</p></div>
+</div>
+<aside class="help-aside">
+<div class="help-side-card"><span class="help-side-icon">✉</span><h3>Still need a hand?</h3><p>Tell us what happened and which step you were trying to complete. Avoid sharing private customer details.</p><a href="contact.html">Contact ApnaKhata support ↗</a></div>
+<div class="help-side-card"><span class="help-side-icon">◎</span><h3>Want a quick walkthrough?</h3><p>See the app workflow and explore a sample shop without using real customer data.</p><a href="how-it-works.html">View the guide ↗</a><br><a href="interactive-demo.html">Try the demo ↗</a></div>
+</aside>
+</div>
+<div class="help-disclaimer"><strong>Helpful note:</strong> These guides describe the current documented ApnaKhata workflow. Exact labels can vary between app versions. Never share passwords, private backup files or unmasked customer information when requesting support.</div>
+</section>
+</main>
+<footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="index.html"><img class="brand-mark" src="assets/apnakhata-icon.svg" alt="" width="37" height="37"><span>ApnaKhata</span></a><p>Your Khata. Your Control.</p><div class="footer-links"><a href="index.html#features">Features</a><a href="faq.html">FAQs</a><a href="updates.html">What's New</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="contact.html">Contact &amp; Support</a></div></div><div class="footer-bottom">© 2026 ApnaKhata. All rights reserved.</div></footer>
+<script>
+(function(){
+ const input=document.getElementById('helpSearch'),articles=[...document.querySelectorAll('.help-article')],categoryButtons=[...document.querySelectorAll('.help-category')],count=document.getElementById('resultCount'),total=document.getElementById('helpCount'),empty=document.getElementById('helpEmpty');
+ let category='all';
+ function filter(){const q=input.value.trim().toLowerCase();let shown=0;articles.forEach(article=>{const matchesCategory=category==='all'||article.dataset.category===category;const hay=(article.textContent+' '+article.dataset.search).toLowerCase();const matchesQuery=!q||hay.includes(q);const visible=matchesCategory&&matchesQuery;article.hidden=!visible;if(!visible)article.open=false;else shown++;});count.textContent='Showing '+shown;empty.classList.toggle('show',shown===0);total.textContent=shown+' helpful '+(shown===1?'guide':'guides');}
+ categoryButtons.forEach(button=>button.addEventListener('click',()=>{category=button.dataset.category;categoryButtons.forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button));});filter();}));
+ document.getElementById('helpSearchForm').addEventListener('submit',event=>{event.preventDefault();filter();document.getElementById('helpArticles').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});});
+ input.addEventListener('input',filter);
+ document.querySelectorAll('[data-query]').forEach(button=>button.addEventListener('click',()=>{input.value=button.dataset.query;category='all';categoryButtons.forEach(b=>{b.classList.toggle('active',b.dataset.category==='all');b.setAttribute('aria-pressed',String(b.dataset.category==='all'));});filter();document.getElementById('helpArticles').scrollIntoView({behavior:'smooth',block:'start'});}));
+ filter();
+})();
+</script>
+</body></html>
